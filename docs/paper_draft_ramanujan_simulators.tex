@@ -17,7 +17,7 @@
 \maketitle
 
 \begin{abstract}
-We ask whether parts of Ramanujan's discovery process can be written as runnable programs and scored like any other predictive model. Three hypotheses are implemented as simulators that do not read their targets: table-pattern mining with analogy (H1), structural constraints with exact integer-relation detection (H2), and an Eulerian-series grammar with triage (H3). On five held-out formulas, H2 regenerates 4, H1 regenerates 2 (plus 1 by brute force only), and H3 regenerates 1. A blind sweep by H2 regenerates all 16 of Ramanujan's rational series for $1/\pi$ and 13 further valid series; all 13 are already in the literature. Every attempt to go further failed its pre-registered standard. A sign-flip generator restricted to pre-1920 identities recovered 6 of 17 mock theta functions with 61 candidates, against a standard of at least 12 with at most 25. A bivariate generator recovered 15 of 17, but with 133 candidates. All 24 residual identities and all 116 unreduced series were examined; none is new. The program succeeds in the program sense and not in the epistemological sense: the targets were known in advance and the search space was designed with the answers in view. No new theorem is claimed.
+We ask whether parts of Ramanujan's discovery process can be written as runnable programs and scored like any other predictive model. Three hypotheses are implemented as simulators that do not read their targets: table-pattern mining with analogy (H1), structural constraints with exact integer-relation detection (H2), and an Eulerian-series grammar with triage (H3). On five held-out formulas, H2 regenerates 4, H1 regenerates 2 (plus 1 by brute force only), and H3 regenerates 1. A blind sweep by H2 regenerates all 16 of Ramanujan's rational series for $1/\pi$ and 13 further valid series; all 13 are already in the literature. Every attempt to go further failed its pre-registered standard. A sign-flip generator restricted to pre-1920 identities recovered 6 of 17 mock theta functions with 61 candidates, against a standard of at least 12 with at most 25. A bivariate generator recovered 15 of 17, but with 133 candidates. All 24 residual identities and all 116 unreduced series were examined; none is new. A second-family validation, pre-registered before the run, applied the cusp-expansion filter frozen on the first family to 480 base-changed Rogers--Ramanujan sums: it accepted all 30 known (mock) modular members and nothing else. Matched-compute baselines (stage-1 triage: 265 accepted for 29 targets; product recognition: 24 for 20) and an ablation (removing the filter raises the accepted set from 29 to 265) show the filter is the component doing the work; it abstains on 123 of the triage's false accepts, so it does not decide every case. The program succeeds in the program sense and not in the epistemological sense: the targets were known in advance and the search space was designed with the answers in view. No new theorem is claimed.
 \end{abstract}
 
 \section{Introduction}
@@ -36,7 +36,7 @@ This paper reports three simulators, two later generator hypotheses that were te
 
 \textbf{What is and is not claimed.} We claim that, in a frozen and small search space, these formulas can be generated mechanically with a countable number of false positives. We do not claim a new theorem or a new identity. We do not claim that Ramanujan used these procedures, and we do not claim that a designer ignorant of the answers would have chosen this search space. Section~6 explains why the second kind of claim is out of reach of this design.
 
-\textbf{Contributions.} (i) Three hypotheses about discovery, implemented as simulators and scored on a 20-case test set with 5 held-out targets. (ii) Pass marks fixed before the generator runs, with all failures reported. (iii) A complete audit of by-products against the literature and against exact and numerical tests. (iv) A statement of designer leakage as the limiting factor, and a necessary-condition test that could serve as a filter in future work.
+\textbf{Contributions.} (i) Three hypotheses about discovery, implemented as simulators and scored on a 20-case test set with 5 held-out targets. (ii) Pass marks fixed before the generator runs, with all failures reported. (iii) A complete audit of by-products against the literature and against exact and numerical tests. (iv) A statement of designer leakage as the limiting factor, and a necessary-condition test that could serve as a filter in future work. (v) A pre-registered second-family validation of that filter, with matched-compute baselines and an ablation, reported in Section~5.7.
 
 \section{Related Work}
 \textbf{Historical reconstruction.} Andrews [7] asks what would have led Ramanujan to consider mock theta functions at all and offers what its abstract calls a plausible answer: Ramanujan's study of Heine's transformation of Eulerian series, which produces functions with closed exponential asymptotics at roots of unity, suggested functions that behave like theta functions near the unit circle without being theta functions. Reconstructions of this kind are arguments from the mathematical record. They are not executed and are not scored on held-out material.
@@ -104,7 +104,7 @@ For series left without any representation we tested three necessary conditions 
 Known mock theta functions and Rogers--Ramanujan series serve as controls; they pass with $|c_2| < 10^{-63}$ at every cusp tested.
 
 \subsection{Implementation}
-All programs are pure Python using only the standard library. Series identities are checked in exact integer or rational arithmetic. Every number in Section~5 is copied from a log written by an executed script. The repository is \url{github.com/PhoenixYin13/ramanujan-reverse-engineering}. All scripts for the later stages --- the audit of R1--R24, the pre-1920 H3$'$ run, the bivariate generator, the Weber completion, the check of the additional $1/\pi$ series and the 116-series check --- are committed in that repository.
+All programs are pure Python using only the standard library. Series identities are checked in exact integer or rational arithmetic. Every number in Section~5 is copied from a log written by an executed script. The repository is \url{github.com/PhoenixYin13/ramanujan-reverse-engineering}. All scripts for the later stages --- the audit of R1--R24, the pre-1920 H3$'$ run, the bivariate generator, the Weber completion, the check of the additional $1/\pi$ series and the 116-series check --- are committed in that repository. The second-family validation (pre-registration, scripts, logs and per-expression results for Tasks 1--3) is committed in \texttt{docs/second-family/}, \texttt{src/} and \texttt{logs/} of the same repository.
 
 \section{Results}
 \subsection{Hold-out}
@@ -202,6 +202,31 @@ The 30 reductions are exact, verified to $q^{579}$ (the two product recognitions
 
 \emph{Proof attempt.} A proof by Bailey pairs was attempted for the cleanest series not found, A34 $=\sum q^{2n^2}(q;q^2)_n$. The Bailey-inverse sequence $\alpha_n$ was computed for 19 weightings. None has a closed form. There is no pair to insert in Bailey's lemma and no right-hand side to prove, so the attempt failed at its first step. No pair was invented.
 
+\subsection{Second-family validation}
+The 116-series check left a circularity: ``fails modularity'' had no ground truth other than the filter itself. A second family, with labels fixed by a theorem and by Ramanujan's letter before the run, tests whether the filter frozen on the first family separates known (mock) modular members from the rest. The grammar is $U(s,d,a,b)=\sum_{n\ge0} q^{(an^2+bn)/2}/(sq^d;q^d)_n$ with $s=\pm1$, $d=1,\dots,4$, $a=1,\dots,8$, $-a\le b\le 2a$, $b\equiv a\pmod 2$: 480 expressions. The hold-out has 30 members: 20 dilations of the seven modular rank-one Nahm sums of Zagier's classification (Theorem~3.3 of Vlasenko and Zwegers [8], attributed there to Zagier \cite{zagier2007}) and 10 dilations of the fifth-order functions $f_0$, $f_1$ and the third-order function $\phi$ of the last letter. The pre-registered pass mark was $R\ge27$ and $F\le3$ (at most 33 accepted), with $R$ the hold-out members accepted and $F$ the others accepted. The filter's twelve numerical functions were copied verbatim from the 116-series script, thresholds unchanged. The pre-registration, its SHA-256 and the run log are in the repository; the pre-registration hash is unchanged by the later tasks.
+
+\begin{table}[h]
+\centering
+\caption{Matched-compute baselines on the second family (480 expressions, 30 hold-out members).}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Accepted & $R$ & $F$ & Precision & Recall \\
+\midrule
+Cusp filter & 30 & 30 & 0 & 1.000 & 1.000 \\
+Stage-1 triage (B1) & 265 & 29 & 236 & 0.109 & 0.967 \\
+Product recognition (B2) & 24 & 20 & 4 & 0.833 & 0.667 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Task 1: the filter passes its pass mark.} It accepted exactly 30 expressions, all 30 hold-out members and nothing else ($R=30/30$, $F=0$), in 111~s. The cleanest stratum, base $d=3$, which shares no base with the first study, has 120 expressions: 6 of 6 hold-out members accepted, 0 others. The verdicts do not depend on the thresholds: the largest $|c_2|$ among passing fits is $2.3\times10^{-64}$ and the smallest among failing fits is $2.1\times10^{-3}$. No candidate passed without being in the hold-out, so no literature search and no Bailey attempt was triggered, and no new identity results. The outcome was predicted by theory before the run, and the pre-registration said so; it is a check that the filter and its implementation do what they should, not a discovery. Twelve of the 116 series belong to this family; every verdict agrees with the 116 run.
+
+Two expectations in the pre-registration were wrong, and both are reported. First, exact product recognition does not reproduce the hold-out in the unflipped arm: 24 expressions are infinite products, but only 20 are hold-out members. The other four are one-sided Euler products, $(-q;q^3)_\infty$, $(-q^2;q^3)_\infty$, $(-q;q^4)_\infty$ and $(-q^3;q^4)_\infty$, verified to $q^{600}$; a product over one residue class is not a modular form, and the filter rejects all four. Second, the filter abstains often in the flipped arm: 137 of 476 scored candidates (28.8\%), all in that arm, are NOT TESTABLE.
+
+\textbf{Task 2: matched-compute baselines.} On the same 480 expressions and the same hold-out, the stage-1 triage of the first study (classes P and M) accepted 265 expressions for 29 targets, and exact product recognition accepted 24 for 20 targets (Table~4). The triage misses one hold-out member, $(+;q^3)$: $(3,-3)$, which it puts in class J; the reason was not investigated. Product recognition finds none of the 10 mock theta members, by construction, and its four false positives are the Euler products above, counted as such and not redefined away. The filter is 40 to 70 times slower than the baselines (111~s against 1.6~s and 2.6~s); all three finished inside the 111~s limit.
+
+\textbf{Task 3: ablation.} Removing the cusp filter from the pipeline ``grammar $\to$ triage $\to$ cusp filter'' raises the accepted set from 29 to 265 with no gain in targets. Of the triage's 236 false accepts, the filter rejects 113 (FAIL 101, RULED OUT 12) and abstains on 123; with no filter at all the number is 446. The 123 undecided survivors are all in the flipped arm: none reduces to a known member, none has a closed-form Bailey inverse, and none was searched in the literature one by one, so their status is undecided --- neither shown to be junk nor suggested to be interesting. The triage as a first stage also loses one target and saves no time (the filter took 107.9~s on the 265 survivors against 111~s on all 480). All 265 recomputed cusp verdicts agree with the registered Task~1 run.
+
 \section{Discussion}
 \textbf{Program sense and epistemological sense.} In the program sense the project succeeds: the hypotheses were made executable, the programs ran without reading their targets, and H2 in particular regenerates most of what it was asked for, with no false relations and a small, fully identified surplus. In the epistemological sense it does not succeed, and this design cannot make it succeed.
 
@@ -217,6 +242,8 @@ The bivariate generator fails in the opposite way: recall without precision. A m
 
 The audit also exposed a weakness in our own triage. The class-M label is not stable under $q \to q^m$, and it admitted 80 series that the cusp tests reject. The all-orders expansion separated the one mock-modular pair from the rest and passed every control. We suggest it as a filter for future generators. We make no claim for it beyond this data set.
 
+The second-family validation strengthens that suggestion modestly and states its limits in the same breath. On a family whose labels come from a theorem and from the letter rather than from the filter, the frozen filter accepted all 30 known members and nothing else, and the baselines and the ablation show it is the component doing the work. But it abstains on 123 of the triage's false accepts, the triage in front of it loses a target, and the outcome was predicted by theory. The filter is a sieve with a known abstention rate, not a decider.
+
 \section{Limitations}
 \begin{enumerate}[leftmargin=1.5em]
 \item \textbf{Designer leakage.} Targets were known in advance; variables, tables and grid ranges were chosen with the answers in mind. The hold-out scores do not support any claim about how Ramanujan worked.
@@ -229,12 +256,16 @@ The audit also exposed a weakness in our own triage. The class-M label is not st
 \item \textbf{Unread sources.} Several sources were used only through secondary references or abstracts; each is marked as such in the reference list. In particular the statement that all 24 residual identities are known rests partly on reductions by standard transformations, not on locating each identity in print.
 \item \textbf{Weber completion.} The claim that the additional modular relations are consistent with classical theory is stated without a verified degree bound; no bound is claimed.
 \item \textbf{Single designer, AI-assisted code.} The programs were written with an AI system used as a tool and have not been independently audited. Hand feasibility of the H2 computations has not been measured; see Limitations.
+\item \textbf{Second-family labels.} The grid was built to contain every dilation of Zagier's seven triples up to base $q^4$, so containing the hold-out is by construction. Zagier's list was read through Vlasenko and Zwegers [8], not from Zagier's paper, and the flipped-arm list is from memory; no extra candidate passed, but that is not a completeness proof.
+\item \textbf{Undecided survivors.} In the second family, 123 candidates accepted by the triage were neither rejected nor accepted by the filter. They were not searched in the literature one by one; the Bailey inverse was computed before, not after, a literature result, departing from the order fixed in the addendum; and a tool's reading of two functions in Hickerson and Mortenson [2], $\psi_0$ and $\psi_1$, is flagged for a check against the PDF. Their status is undecided.
 \end{enumerate}
 
 \section{Conclusion}
 Hypotheses about how Ramanujan found his formulas can be turned into programs and scored. One of them, structural constraints with exact relation detection, regenerates four of five held-out formulas and 29 of 36 known rational series for $1/\pi$. That is a result about what a small frozen search space can produce. It is not a result about Ramanujan, because the space was designed by someone who knew the answers.
 
 The attempts to explain the mock theta functions by a generator failed their pass marks, and the audit of every by-product found nothing new. We report these failures in full because they are the informative part: a single operation can be strongly associated with a class of objects without generating it, and recall is easy to buy with candidates.
+
+A second-family validation, pre-registered before the run, shows the one component that does work: the cusp-expansion filter, frozen on the first family, accepted all 30 known (mock) modular members of 480 base-changed Rogers--Ramanujan sums and nothing else, while the triage it replaces accepted 265 for 29 targets and product recognition 24 for 20. Removing the filter raises the accepted set from 29 to 265. The filter abstains on 123 candidates, so it is a sieve, not a decider, and it found nothing new.
 
 This is a methods paper with negative results. It contributes a protocol (frozen search space, held-out targets, candidate budgets fixed in advance, positive controls, a complete audit) and an honest account of where that protocol stops. No new theorem is claimed.
 
