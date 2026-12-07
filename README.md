@@ -68,8 +68,22 @@ src/
   ramanujan_second_sieve.py  # second sieve for the 60 unnamed class-M members
   ramanujan_check_116.py     # 116-series check (1,290 lines)
   make_report_116.py         # builds REPORT_116.md from the 116 log
+  ramanujan_r1_and_residuals.py  # R1 proof + R1-R24 resolution
+  ramanujan_bivariate_generator.py  # bivariate generator (FAILED 15/17)
+  ramanujan_bivariate_generator_tightened.py  # tightened, still FAILED
+  ramanujan_candidate_composition.py  # two-term composition check
+  ramanujan_h3prime_pre1920.py  # H3' pre-1920 re-run (FAILED 6/17)
+  ramanujan_h2_weber.py      # H2 Weber completion
+  ramanujan_pi_extras_check.py  # 13 extra 1/pi values
+  ramanujan_reduce_candidates.py  # open-items two-term reduction
 docs/
   REPORT.md                  # full report: evidence, hold-out table, confidence, open problems
+  tasks-1-3/
+    REPORT_tasks_1-3.md      # R1 = Slater (38)+(39); R1-R24 all known; bivariate FAILED 15/17
+  pi-extras/
+    REPORT_pi_extras.md      # 13 extra 1/pi series: all FOUND in Guillera, none new; 29/36 total
+  open-items/
+    REPORT_open_items.md     # 118 NOT REDUCED (corrected to 86 by the 116 check); H2 Weber; tightening FAILED
   116/
     REPORT_116.md            # 116-series check: 30 found, 80 fail modularity, 4 untestable
     ramanujan_116_list.txt   # the 116 series in full
@@ -78,6 +92,14 @@ docs/
 logs/
   ramanujan_hypotheses_log.txt
   ramanujan_hecke_probe_log.txt
+  ramanujan_r1_and_residuals_log.txt
+  ramanujan_bivariate_generator_log.txt
+  ramanujan_bivariate_generator_tightened_log.txt
+  ramanujan_candidate_composition_log.txt
+  ramanujan_h3prime_pre1920_log.txt
+  ramanujan_h2_weber_log.txt
+  ramanujan_pi_extras_check_log.txt
+  ramanujan_reduce_candidates_log.txt
   ramanujan_check_116_log.txt
   verification_*.txt         # independent re-run, 2026-12-06 (see below)
 ```

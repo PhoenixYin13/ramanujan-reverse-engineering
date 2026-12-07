@@ -1,0 +1,170 @@
+== Task 1: two-term reduction of the generator's unlabelled candidates and of grammar A's unmatched class-M series ==
+  generator: 78 parents, 302 neighbours, 133 class-M candidates, 81 of them unlabelled   (expected 78 / 302 / 133 / 81)   (3s)
+  grammar A: class M 69, labelled 21, sparse (false-theta type) 2, unmatched 46   (expected 69 / 21 / 2 / 46)   (4s)
+  targets: 127 (81 generator + 46 grammar A);  identical series listed twice: [('A26', 'G35')]
+  probe log: 24 residuals, 79 labelled series, 12 eta-quotient multiples, 7 partial thetas
+  known objects: 45 named, 301 before closure, 455 after closure under q -> -q (all) and q -> +-q^2 (named)  {'named': 149, 'product': 181, 'labelled': 73, 'eta-multiple': 12, 'partial theta': 8, 'residual': 32}   (65s)
+  check of one added definition (Watson's relation 2 rho + omega = 3 psi(q^3)^2/(q^2;q^2)_inf): 2 rho(q) + omega(q) is 3 times
+     a periodic product: True
+  hashing done: 455 known objects, 1046 keys   (65s)
+
+  G01 LABELLED  sum q^((2 n^2 +0 n)/2) (q;q)_n / (q^3;q^3)_n   <- root x=exp(2 pi i/3) in (q;q)_n^2 [parent 2.1.6]
+        = [gamma (6th)]      (exact to q^600)
+  G06 LABELLED  sum q^((4 n^2 +4 n)/2) (-q;q^2)_{n+1} / (q;q^2)_{n+1}(q^4;q^4)_{n+1}   <- half half-shift [parent 2.3.4]
+        = (2) [class-P neighbour: sum q^((4 n^2 +4 n)/2) (-q;q^2)_n / (q;q^2)_{n+1}(q^4;q^4)_n]  + (-1)      (exact to q^600)
+  G08 LABELLED  sum q^((4 n^2 +4 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 2.4.7]
+        = (2) [sum q^(n^2+n) (-q^2;q^2)_n / (q^2;q^2)_n]  + (-1)      (exact to q^600)
+  G20 LABELLED  sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q^4;q^4)_n   <- flip x=-1 in (-q;q^2)_n [parent 2.6.2]
+        = [eta-quotient x nu (3rd)(q): sum q^(n^2+2n) (q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n]      (exact to q^600)
+  G71 LABELLED  sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (q^4;q^4)_n   <- flip x=-1 in (-q;q^2)_n [parent 2.6.2(-q)]
+        = [eta-quotient x nu (3rd)(-q): sum (-1)^n q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n]      (exact to q^600)
+  A15 REDUCED   sum q^(n^2+n) 1 / (-q;q)_n(q;q^2)_n   <- grammar A
+        = - [F0 (7th)]
+          + q [F1 (7th)]  + (2)      (exact to q^600)
+  A20 REDUCED   sum q^(n^2+n) (-q^2;q^2)_n / (q;q^2)_n   <- grammar A
+        = [T1 (8th)(-q): sum q^(n^2+n) (-q^2;q^2)_n / (q;q^2)_{n+1}]
+          + - q^-1 [[T0 (8th)](-q)]      (exact to q^600)
+  A22 REDUCED   sum q^(n^2+n) (-q^2;q^2)_n / (-q;q^2)_n   <- grammar A
+        = [T1 (8th)]
+          + q^-1 [T0 (8th)]      (exact to q^600)
+  A26 SAME SERIES as G35   sum q^(n(n+1)/2) (-q;q)_n(-q;q^2)_n
+  (91s)
+
+  (117s)
+
+  NOT REDUCED (no two-term relation to objects of the pool; stage-4 = exact lookup of U x eta-quotient in the Hecke-type /
+  Appell-Lerch / f_{a,b,c} tables of the probe, to q^600):
+  G02 NOT REDUCED  sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n         <- root x=exp(pi i/3) in (q^2;q^2)_n^2 [parent 2.1.10]  mirror image of G61
+  G03 NOT REDUCED  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                        <- flip x=-1 in (q;q)_n [parent 2.3.3]           
+  G04 NOT REDUCED  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n                                <- remove x=0 in (q;q)_n [parent 2.3.3]          
+  G05 NOT REDUCED  sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1}                            <- remove x=0 in (q;q)_n [parent 2.3.4]          
+  G07 NOT REDUCED  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n                 <- flip x=-1 in (q;q)_{2n} [parent 2.3.6]          mirror image of G62
+  G09 NOT REDUCED  sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                              <- remove x=0 in (-q;q^2)_n [parent 2.5.5]         mirror image of G64
+  G10 NOT REDUCED  sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n                               <- remove x=0 in (q^4;q^4)_n [parent 2.5.5]        mirror image of G66
+  G11 NOT REDUCED  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q^4;q^4)_n                              <- remove x=0 in (-q;q^2)_{n+1} [parent 2.5.6]   
+  G12 NOT REDUCED  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n               <- flip x=-1 in (q^4;q^4)_n [parent 2.5.6]       
+  G13 NOT REDUCED  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}                           <- remove x=0 in (q^4;q^4)_n [parent 2.5.6]      
+  G14 NOT REDUCED  sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                              <- remove x=0 in (-q;q^2)_n [parent 2.5.7]         mirror image of G67
+  G15 NOT REDUCED  sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (-q;q^2)_n                               <- remove x=0 in (q^4;q^4)_n [parent 2.5.7]        mirror image of G68
+  G16 NOT REDUCED  sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                                    <- flip x=-1 in (q^4;q^4)_n [parent 2.5.8]         mirror image of G69
+  G17 NOT REDUCED  sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^8)_{n+1}                                <- half half-shift [parent 2.5.8]                
+  G18 NOT REDUCED  sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                                    <- flip x=-1 in (q^4;q^4)_n [parent 2.5.9]         mirror image of G70
+  G19 NOT REDUCED  sum q^((4 n^2 +4 n)/2) 1 / (q^4;q^8)_{n+1}                                 <- half half-shift [parent 2.5.9]                
+  G21 NOT REDUCED  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n                           <- flip x=-1 in (q^4;q^4)_n [parent 2.6.2]         mirror image of G72
+  G22 NOT REDUCED  sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1}                     <- half half-shift [parent 2.6.2]                
+  G23 NOT REDUCED  sum q^((4 n^2 +4 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1}                      <- half half-shift [parent 2.6.3]                
+  G24 NOT REDUCED  sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1}                            <- remove x=0 in (q;q)_n [parent 2.6.5]          
+  G25 NOT REDUCED  sum q^((4 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1}       <- half half-shift [parent 2.6.5]                
+  G26 NOT REDUCED  sum q^((4 n^2 +8 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 2.6.12]               
+  G27 NOT REDUCED  sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_{n+1}(-q^2;q^4)_{n+1} <- half half-shift [parent 2.7.1]                
+  G28 NOT REDUCED  sum q^((4 n^2 +4 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n                          <- remove x=0 in (q^2;q^2)_n [parent 2.7.2]        mirror image of G74
+  G29 NOT REDUCED  sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1}    <- half half-shift [parent 2.7.2]                
+  G30 NOT REDUCED  sum q^((8 n^2 +8 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1}     <- half half-shift [parent 2.7.3]                
+  G31 NOT REDUCED  sum q^((1 n^2 +3 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n        <- flip x=-1 in (-q;q^2)_n [parent 2.8.5]        
+  G32 NOT REDUCED  sum q^((1 n^2 +1 n)/2) (-q^2;q^2)_n / (q;q^2)_{n+1}                        <- remove x=0 in (q;q)_n [parent 2.8.6]          
+  G33 NOT REDUCED  sum q^((2 n^2 +4 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1}     <- half half-shift [parent 2.8.6]                
+  G34 NOT REDUCED  sum q^((1 n^2 +1 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n        <- flip x=-1 in (-q;q^2)_n [parent 2.8.7]        
+  G35 NOT REDUCED  sum q^((1 n^2 +1 n)/2) (-q;q^2)_n(-q;q)_n                                  <- remove x=0 in (q;q)_{2n+1} [parent 2.8.7]     
+  G36 NOT REDUCED  sum q^((1 n^2 +1 n)/2) (-1;q^2)_n / (q;q^2)_n                              <- remove x=0 in (q;q)_n [parent 2.8.8]          
+  G37 NOT REDUCED  sum q^((1 n^2 +3 n)/2) (-q;q)_n / (q;q)_n                                  <- remove x=0 in (q;q^2)_{n+1} [parent 2.10.1]   
+  G38 NOT REDUCED  sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                        <- flip x=-1 in (q;q)_n [parent 2.10.3]          
+  G39 NOT REDUCED  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                           <- flip x=-1 in (q;q)_n [parent 2.10.4]          
+  G40 NOT REDUCED  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}                                   <- remove x=0 in (q;q)_n [parent 2.10.4]         
+  G41 NOT REDUCED  sum q^((6 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                   <- half half-shift [parent 2.10.4]               
+  G42 NOT REDUCED  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n                               <- flip x=-1 in (q;q)_n [parent 2.10.5]          
+  G43 NOT REDUCED  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n                                       <- remove x=0 in (q;q)_n [parent 2.10.5]         
+  G44 NOT REDUCED  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                           <- flip x=-1 in (q;q)_n [parent 2.10.6]          
+  G45 NOT REDUCED  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}                                   <- remove x=0 in (q;q)_n [parent 2.10.6]         
+  G46 NOT REDUCED  sum q^((6 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                    <- half half-shift [parent 2.10.6]               
+  G47 NOT REDUCED  sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n                <- flip x=-1 in (-q;q^2)_n [parent 2.12.2]         mirror image of G75
+  G48 NOT REDUCED  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n             <- flip x=-1 in (q;q)_{2n+1} [parent 2.12.2]       mirror image of G76
+  G49 NOT REDUCED  sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}      <- half half-shift [parent 2.12.2]               
+  G50 NOT REDUCED  sum q^((2 n^2 +4 n)/2) 1 / (q;q)_n                                         <- remove x=0 in (q;q^2)_{n+1} [parent 2.14.1]   
+  G51 NOT REDUCED  sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                   <- half half-shift [parent 2.14.1]               
+  G52 NOT REDUCED  sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                    <- half half-shift [parent 2.14.2]               
+  G53 NOT REDUCED  sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}                 <- half half-shift [parent 2.20.1]               
+  G54 NOT REDUCED  sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}                  <- half half-shift [parent 2.20.5]               
+  G55 NOT REDUCED  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n             <- flip x=-1 in (q^2;q^2)_{2n} [parent 2.24.2]     mirror image of G77
+  G56 NOT REDUCED  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n                                        <- remove x=0 in (q^2;q^2)_{2n} [parent 2.24.2]    mirror image of G78
+  G57 NOT REDUCED  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q;q^2)_n                             <- remove x=0 in (q^2;q^2)_{2n} [parent 2.36.6]    mirror image of G79
+  G58 NOT REDUCED  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n                <- remove x=0 in (q;q^2)_n [parent 2.36.6]         mirror image of G80
+  G59 NOT REDUCED  sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}     <- half half-shift [parent 3.21.2]               
+  G60 NOT REDUCED  sum q^((2 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}     <- half half-shift [parent 3.21.3]               
+  G61 NOT REDUCED  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n               <- root x=exp(pi i/3) in (q^2;q^2)_n^2 [parent 2.1.10(-q)]  mirror image of G02
+  G62 NOT REDUCED  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n                  <- flip x=-1 in (q;q)_{2n} [parent 2.3.6(-q)]      mirror image of G07
+  G63 NOT REDUCED  sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n                                 <- remove x=0 in (q;q)_{2n+1} [parent 2.4.7(-q)] 
+  G64 NOT REDUCED  sum q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                                     <- remove x=0 in (-q;q^2)_n [parent 2.5.5(-q)]     mirror image of G09
+  G65 NOT REDUCED  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n                           <- flip x=-1 in (q^4;q^4)_n [parent 2.5.5(-q)]   
+  G66 NOT REDUCED  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n                                       <- remove x=0 in (q^4;q^4)_n [parent 2.5.5(-q)]    mirror image of G10
+  G67 NOT REDUCED  sum q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                                     <- remove x=0 in (-q;q^2)_n [parent 2.5.7(-q)]     mirror image of G14
+  G68 NOT REDUCED  sum q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n                                       <- remove x=0 in (q^4;q^4)_n [parent 2.5.7(-q)]    mirror image of G15
+  G69 NOT REDUCED  sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                             <- flip x=-1 in (q^4;q^4)_n [parent 2.5.8(-q)]     mirror image of G16
+  G70 NOT REDUCED  sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                             <- flip x=-1 in (q^4;q^4)_n [parent 2.5.9(-q)]     mirror image of G18
+  G72 NOT REDUCED  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n                     <- flip x=-1 in (q^4;q^4)_n [parent 2.6.2(-q)]     mirror image of G21
+  G73 NOT REDUCED  sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(q^4;q^4)_{n+1}(-q^2;q^4)_{n+1} <- half half-shift [parent 2.7.1(-q)]            
+  G74 NOT REDUCED  sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n                           <- remove x=0 in (q^2;q^2)_n [parent 2.7.2(-q)]    mirror image of G28
+  G75 NOT REDUCED  sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n       <- flip x=-1 in (-q;q^2)_n [parent 2.12.2(-q)]     mirror image of G47
+  G76 NOT REDUCED  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n        <- flip x=-1 in (q;q)_{2n+1} [parent 2.12.2(-q)]   mirror image of G48
+  G77 NOT REDUCED  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n       <- flip x=-1 in (q^2;q^2)_{2n} [parent 2.24.2(-q)]  mirror image of G55
+  G78 NOT REDUCED  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n                                  <- remove x=0 in (q^2;q^2)_{2n} [parent 2.24.2(-q)]  mirror image of G56
+  G79 NOT REDUCED  sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (-q;q^2)_n                           <- remove x=0 in (q^2;q^2)_{2n} [parent 2.36.6(-q)]  mirror image of G57
+  G80 NOT REDUCED  sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n               <- remove x=0 in (q;q^2)_n [parent 2.36.6(-q)]     mirror image of G58
+  G81 NOT REDUCED  sum q^((8 n^2 +8 n)/2) (-q^12;q^12)_n / (q^8;q^8)_n(q^4;q^8)_{n+1}(-q^4;q^4)_n <- half half-shift [parent 2.36.6(-q)]           
+  A01 NOT REDUCED  sum q^(n^2) (q;q)_n / (-q^2;q^2)_n                                         <- grammar A                                     
+  A02 NOT REDUCED  sum q^(n^2) (-q;q^2)_n / (-q;q)_n                                          <- grammar A                                     
+  A03 NOT REDUCED  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n                                       <- grammar A                                     
+  A04 NOT REDUCED  sum q^(n^2) (-q;q)_n / (q;q^2)_n                                           <- grammar A                                     
+  A05 NOT REDUCED  sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n                                         <- grammar A                                     
+  A06 NOT REDUCED  sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n                                        <- grammar A                                     
+  A07 NOT REDUCED  sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n                                       <- grammar A                                     
+  A08 NOT REDUCED  sum q^(n^2) (q;q^2)_n(-q;q^2)_n                                            <- grammar A                                     
+  A09 NOT REDUCED  sum q^(n^2+n) 1 / (q;q^2)_n                                                <- grammar A                                       mirror image of A11
+  A10 NOT REDUCED  sum q^(n^2+n) (q;q^2)_n                                                    <- grammar A                                       mirror image of A12
+  A11 NOT REDUCED  sum q^(n^2+n) 1 / (-q;q^2)_n                                               <- grammar A                                       mirror image of A09
+  A12 NOT REDUCED  sum q^(n^2+n) (-q;q^2)_n                                                   <- grammar A                                       mirror image of A10
+  A13 NOT REDUCED  sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n                                       <- grammar A                                     
+  A14 NOT REDUCED  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n                                         <- grammar A                                     
+  A16 NOT REDUCED  sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n                                        <- grammar A                                     
+  A17 NOT REDUCED  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n                                     <- grammar A                                     
+  A18 NOT REDUCED  sum q^(n^2+n) (-q;q)_n / (q;q^2)_n                                         <- grammar A                                     
+  A19 NOT REDUCED  sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n                                       <- grammar A                                       mirror image of A21
+  A21 NOT REDUCED  sum q^(n^2+n) (q;q^2)_n / (-q;q^2)_n                                       <- grammar A                                       mirror image of A19
+  A23 NOT REDUCED  sum q^(n(n+1)/2) (-q;q^2)_n                                                <- grammar A                                     
+  A24 NOT REDUCED  sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n                                          <- grammar A                                     
+  A25 NOT REDUCED  sum q^(n(n+1)/2) (-q;q)_n / (q;q^2)_n                                      <- grammar A                                     
+  A27 NOT REDUCED  sum q^(n(n+1)/2) (-q;q)_n(-q^2;q^2)_n                                      <- grammar A                                     
+  A28 NOT REDUCED  sum q^(n(n+1)/2) (-q;q^2)_n / (q;q^2)_n                                    <- grammar A                                     
+  A29 NOT REDUCED  sum q^(n(n+1)/2) (-q^2;q^2)_n / (q;q^2)_n                                  <- grammar A                                     
+  A30 NOT REDUCED  sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n                                       <- grammar A                                     
+  A31 NOT REDUCED  sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n                                <- grammar A                                     
+  A32 NOT REDUCED  sum q^(n(n+1)/2) (-q;q^2)_n(-q^2;q^2)_n                                    <- grammar A                                     
+  A33 NOT REDUCED  sum q^(2n^2) 1 / (-q;q)_n                                                  <- grammar A                                     
+  A34 NOT REDUCED  sum q^(2n^2) (q;q^2)_n                                                     <- grammar A                                       mirror image of A35
+  A35 NOT REDUCED  sum q^(2n^2) (-q;q^2)_n                                                    <- grammar A                                       mirror image of A34
+  A36 NOT REDUCED  sum q^(2n^2) (-q^2;q^2)_n                                                  <- grammar A                                     
+  A37 NOT REDUCED  sum q^(2n^2) (q;q)_n(q;q)_n                                                <- grammar A                                     
+  A38 NOT REDUCED  sum q^(2n^2) (q;q)_n / (-q;q^2)_n                                          <- grammar A                                     
+  A39 NOT REDUCED  sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n                                        <- grammar A                                     
+  A40 NOT REDUCED  sum q^(2n^2) 1 / (-q;q)_n(q;q^2)_n                                         <- grammar A                                     
+  A41 NOT REDUCED  sum q^(2n^2) (-q;q^2)_n / (-q;q)_n                                         <- grammar A                                     
+  A42 NOT REDUCED  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n                                      <- grammar A                                     
+  A43 NOT REDUCED  sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n                                        <- grammar A                                       mirror image of A45
+  A44 NOT REDUCED  sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n                                      <- grammar A                                       mirror image of A46
+  A45 NOT REDUCED  sum q^(2n^2) 1 / (-q;q^2)_n(-q;q^2)_n                                      <- grammar A                                       mirror image of A43
+  A46 NOT REDUCED  sum q^(2n^2) (-q;q^2)_n / (-q^2;q^2)_n                                     <- grammar A                                       mirror image of A44
+
+  SUPPLEMENTARY PASS on the NOT REDUCED targets:  r(q) U = c q^s K + p(q),  r in {1 +- q^j, j = 1..4},  deg p < 13
+  A09 RATIONAL MULTIPLE  sum q^(n^2+n) 1 / (q;q^2)_n
+        (1 + q) U = q [nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1}]  + (1)      (exact to q^600)
+  A11 RATIONAL MULTIPLE  sum q^(n^2+n) 1 / (-q;q^2)_n
+        (1 - q) U = - q [nu (3rd)]  + (1)      (exact to q^600)
+  supplementary pass: 2 of the 118 NOT REDUCED targets are a rational multiple of one known object (plus a rational function)
+
+  SUMMARY generator, G01-G81:  labelled (one known object) 5;  reduced (two known objects) 0;  linked to another target 0;  same series as an earlier target 0;  NOT REDUCED 76   (total 81)
+  SUMMARY grammar A, A01-A46:  labelled (one known object) 0;  reduced (two known objects) 3;  linked to another target 0;  same series as an earlier target 1;  NOT REDUCED 42   (total 46)
+  NOT REDUCED in total: 118 of 127;  of these, mirror pairs U_i(q) ~ U_j(-q): 22;  with a stage-4 table hit: 0
+  after the supplementary pass: rational multiples of a known object 2 (G: 0, A: 2);  left with no relation of any kind tested here: 116 (G: 76, A: 40)
+  left with no relation: G02, G03, G04, G05, G07, G09, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G21, G22, G23, G24, G25, G26, G27, G28, G29, G30, G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G47, G48, G49, G50, G51, G52, G53, G54, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, A01, A02, A03, A04, A05, A06, A07, A08, A10, A12, A13, A14, A16, A17, A18, A19, A21, A23, A24, A25, A27, A28, A29, A30, A31, A32, A33, A34, A35, A36, A37, A38, A39, A40, A41, A42, A43, A44, A45, A46
+  kinds of the two known objects in the reductions: {'labelled+named': 1, 'named+named': 2}
+
+  total 120s

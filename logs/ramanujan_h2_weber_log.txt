@@ -1,0 +1,68 @@
+== Task 2: H2 with the Weber-Schlaefli pair  u = (16/(alpha(1-alpha)))^(1/24),  v = (16/(beta(1-beta)))^(1/24) ==
+   old set: P, Q, R (weight <= 4);   expanded set: R and one new variable S = (beta(1-beta)/(alpha(1-alpha)))^(1/24),
+   through u v = 1/R, u/v = S;   search space for degree n: monomials u^i v^j with 0 <= i, j <= n+1
+  degree  5 [control]: relation with 4 monomials, largest |coefficient| 4, class (i + 5 j) mod 24 = 6;
+      solved mod 2^127-1 on 64 coefficients, integer relation re-checked exactly on 145: True   (49 monomials in the box, 0s)
+      - u^5v^5 + v^6 + u^6 + 4uv = 0
+      fixed point u = v: polynomial of degree 10 in x = 2^(1/4) G with 3 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_5 to 40 digits: True;  x = G^4:  x^2 - x - 1 = 0
+  degree  7 [control]: relation with 5 monomials, largest |coefficient| 8, class (i + 7 j) mod 24 = 8;
+      solved mod 2^127-1 on 65 coefficients, integer relation re-checked exactly on 146: True   (81 monomials in the box, 0s)
+      - u^7v^7 + v^8 + 7u^4v^4 + u^8 - 8uv = 0
+      fixed point u = v: polynomial of degree 14 in x = 2^(1/4) G with 3 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_7 to 40 digits: True;  x = 2^(-1/4)G:  x - 1 = 0
+  degree 11 [control]: relation with 8 monomials, largest |coefficient| 88, class (i + 11 j) mod 24 = 12;
+      solved mod 2^127-1 on 68 coefficients, integer relation re-checked exactly on 149: True   (169 monomials in the box, 0s)
+      - u^11v^11 + 11u^9v^9 - 44u^7v^7 + v^12 + u^12 + 88u^5v^5 - 88u^3v^3 + 32uv = 0
+      fixed point u = v: polynomial of degree 22 in x = 2^(1/4) G with 7 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_11 to 40 digits: True;  x = 2^(1/4)G:  x^3 - 2x^2 + 2x - 2 = 0
+  degree 13 [OPEN   ]: relation with 10 monomials, largest |coefficient| 78, class (i + 13 j) mod 24 = 14;
+      solved mod 2^127-1 on 71 coefficients, integer relation re-checked exactly on 152: True   (225 monomials in the box, 0s)
+      - u^13v^13 + v^14 + 13u^2v^12 + 52u^4v^10 + 78u^6v^8 + 78u^8v^6 + 52u^10v^4 + 13u^12v^2 + u^14 + 64uv = 0
+      fixed point u = v: polynomial of degree 26 in x = 2^(1/4) G with 3 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_13 to 40 digits: True;  x = G^4:  x^2 - 3x - 1 = 0
+  degree 17 [OPEN   ]: relation with 15 monomials, largest |coefficient| 544, class (i + 17 j) mod 24 = 18;
+      solved mod 2^127-1 on 76 coefficients, integer relation re-checked exactly on 157: True   (361 monomials in the box, 0s)
+      - u^17v^17 + 17u^10v^16 + 34u^13v^13 + 17u^16v^10 + v^18 - 34u^3v^15 + 119u^6v^12 + 340u^9v^9 + 119u^12v^6 - 34u^15v^3 + u^18 + 272u^2v^8 + 544u^5v^5 + 272u^8v^2 - 256uv = 0
+      fixed point u = v: polynomial of degree 34 in x = 2^(1/4) G with 5 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_17 to 40 digits: True;  x = G^4:  x^4 - 5x^3 + 4x^2 - 5x + 1 = 0
+  degree 19 [OPEN   ]: relation with 18 monomials, largest |coefficient| 1216, class (i + 19 j) mod 24 = 20;
+      solved mod 2^127-1 on 79 coefficients, integer relation re-checked exactly on 160: True   (441 monomials in the box, 0s)
+      - u^19v^19 + 19u^14v^18 + 19u^18v^14 - 95u^9v^17 - 38u^13v^13 - 95u^17v^9 + v^20 + 114u^4v^16 - 95u^8v^12 - 95u^12v^8 + 114u^16v^4 + u^20 + 760u^3v^11 + 304u^7v^7 + 760u^11v^3 + 1216u^2v^6 + 1216u^6v^2 + 512uv = 0
+      fixed point u = v: polynomial of degree 38 in x = 2^(1/4) G with 7 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_19 to 40 digits: True;  x = 2^(1/4)G:  x^3 - 2x - 2 = 0
+  degree 23 [control]: relation with 25 monomials, largest |coefficient| 6401728, class (i + 23 j) mod 24 = 0;
+      solved mod 2^127-1 on 87 coefficients, integer relation re-checked exactly on 168: True   (625 monomials in the box, 0s)
+      - u^23v^23 + 23u^22v^22 - 253u^21v^21 + 1794u^20v^20 - 9292u^19v^19 + 37605u^18v^18 - 123832u^17v^17 + 340584u^16v^16 - 796168u^15v^15 + 1600432u^14v^14 - 2787232u^13v^13 + v^24 ... (13 more terms) = 0
+      fixed point u = v: polynomial of degree 46 in x = 2^(1/4) G with 23 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_23 to 40 digits: True;  x = 2^(-1/4)G:  x^3 - x - 1 = 0
+  degree 29 [OPEN   ]: relation with 34 monomials, largest |coefficient| 207872, class (i + 29 j) mod 24 = 6;
+      solved mod 2^127-1 on 102 coefficients, integer relation re-checked exactly on 183: True   (961 monomials in the box, 0s)
+      - u^29v^29 + 203u^25v^25 + 667u^20v^26 + 667u^26v^20 + 783u^15v^27 - 1334u^21v^21 + 783u^27v^15 + 261u^10v^28 - 5713u^16v^22 - 5713u^22v^16 + 261u^28v^10 + 29u^5v^29 ... (22 more terms) = 0
+      fixed point u = v: polynomial of degree 58 in x = 2^(1/4) G with 13 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_29 to 40 digits: True;  x = G^4:  x^6 - 9x^5 + 5x^4 + 2x^3 - 5x^2 - 9x - 1 = 0
+  degree 31 [control]: relation with 43 monomials, largest |coefficient| 1263808, class (i + 31 j) mod 24 = 8;
+      solved mod 2^127-1 on 107 coefficients, integer relation re-checked exactly on 188: True   (1089 monomials in the box, 0s)
+      - u^31v^31 + 93u^28v^28 + 403u^21v^29 - 1984u^25v^25 + 403u^29v^21 + 248u^14v^30 - 6355u^18v^26 + 19747u^22v^22 - 6355u^26v^18 + 248u^30v^14 + 31u^7v^31 - 7936u^11v^27 ... (31 more terms) = 0
+      fixed point u = v: polynomial of degree 62 in x = 2^(1/4) G with 11 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_31 to 40 digits: True;  x = 2^(-1/4)G:  x^3 - x^2 - 1 = 0
+  degree 47 [control]: relation with 93 monomials, largest |coefficient| 690219867136, class (i + 47 j) mod 24 = 0;
+      solved mod 2^127-1 on 161 coefficients, integer relation re-checked exactly on 242: True   (2401 monomials in the box, 0s)
+      - u^47v^47 + 94u^45v^45 + 235u^44v^44 - 3431u^43v^43 - 17719u^42v^42 + 37929u^41v^41 + 491667u^40v^40 + 793454u^39v^39 - 4887342u^38v^38 - 24011548u^37v^37 - 17953671u^36v^36 + 47u^23v^47 ... (81 more terms) = 0
+      fixed point u = v: polynomial of degree 94 in x = 2^(1/4) G with 45 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_47 to 40 digits: True;  x = 2^(-1/4)G:  x^5 - x^3 - 2x^2 - 2x - 1 = 0
+  degree 71 [control]: relation with 213 monomials, largest |coefficient| 544770971377153327104, class (i + 71 j) mod 24 = 0;
+      solved mod 2^127-1 on 283 coefficients, integer relation re-checked exactly on 364: True   (5329 monomials in the box, 3s)
+      - u^71v^71 + 71u^70v^70 - 2343u^69v^69 + 48067u^68v^68 - 693670u^67v^67 + 7577972u^66v^66 - 66041715u^65v^65 + 478504784u^64v^64 - 2979420570u^63v^63 + 16352992498u^62v^62 - 80588969468u^61v^61 + 361262881529u^60v^60 ... (201 more terms) = 0
+      fixed point u = v: polynomial of degree 142 in x = 2^(1/4) G with 71 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_71 to 40 digits: True;  x = 2^(-1/4)G:  x^7 - 2x^6 - x^5 + x^4 + x^3 + x^2 - x - 1 = 0
+  degree 79 [extra  ]: relation with 263 monomials, largest |coefficient| 288068763452964864, class (i + 79 j) mod 24 = 8;
+      solved mod 2^127-1 on 335 coefficients, integer relation re-checked exactly on 416: True   (6561 monomials in the box, 4s)
+      - u^79v^79 + 1422u^76v^76 + 24727u^69v^77 - 452275u^73v^73 + 24727u^77v^69 + 12403u^62v^78 + 8721995u^66v^74 + 15262089u^70v^70 + 8721995u^74v^66 + 12403u^78v^62 + 79u^55v^79 - 30288600u^59v^75 ... (251 more terms) = 0
+      fixed point u = v: polynomial of degree 158 in x = 2^(1/4) G with 27 terms;  real roots G in (1, 3): 1;  one of them equals the product value of G_79 to 40 digits: True;  x = 2^(-1/4)G:  x^5 - 3x^4 + 2x^3 - x^2 + x - 1 = 0
+
+  SUMMARY (old set = record of ramanujan_hypotheses_log.txt;  new set = this run)
+    degree   old set P,Q,R (weight <= 4)   new set u,v (box n+1)        class invariant G_n from the new relation
+       5     relation                    relation, 4 monomials, verified  generated:  x = G^4, x^2 - x - 1 = 0
+       7     relation                    relation, 5 monomials, verified  generated:  x = 2^(-1/4)G, x - 1 = 0
+      11     relation                    relation, 8 monomials, verified  generated:  x = 2^(1/4)G, x^3 - 2x^2 + 2x - 2 = 0
+      13     no relation                 relation, 10 monomials, verified generated:  x = G^4, x^2 - 3x - 1 = 0
+      17     no relation                 relation, 15 monomials, verified generated:  x = G^4, x^4 - 5x^3 + 4x^2 - 5x + 1 = 0
+      19     no relation                 relation, 18 monomials, verified generated:  x = 2^(1/4)G, x^3 - 2x - 2 = 0
+      23     relation                    relation, 25 monomials, verified generated:  x = 2^(-1/4)G, x^3 - x - 1 = 0
+      29     no relation                 relation, 34 monomials, verified generated:  x = G^4, x^6 - 9x^5 + 5x^4 + 2x^3 - 5x^2 - 9x - 1 = 0
+      31     relation                    relation, 43 monomials, verified generated:  x = 2^(-1/4)G, x^3 - x^2 - 1 = 0
+      47     relation                    relation, 93 monomials, verified generated:  x = 2^(-1/4)G, x^5 - x^3 - 2x^2 - 2x - 1 = 0
+      71     relation                    relation, 213 monomials, verified generated:  x = 2^(-1/4)G, x^7 - 2x^6 - x^5 + x^4 + x^3 + x^2 - x - 1 = 0
+      79     not run                     relation, 263 monomials, verified generated:  x = 2^(-1/4)G, x^5 - 3x^4 + 2x^3 - x^2 + x - 1 = 0
+
+  total 95s

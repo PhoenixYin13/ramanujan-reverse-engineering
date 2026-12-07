@@ -1,0 +1,108 @@
+== the 1/pi series of the H2 sweep: exact list, values, literature rows ==
+  log: ramanujan_hypotheses_log.txt
+  rows in the section 'H2(d) blind sweep for 1/pi series': 29;  marked as Ramanujan 1914: 16;  unmarked (the extras): 13
+  arithmetic: exact rationals for the terms, sums carried to 135 digits; pi from Machin's formula; demanded agreement: 110 digits
+  series form:  sum_{k>=0} s_k (A + B k) X^k = C/pi,   s_k = (1/2)_k (1/r)_k (1-1/r)_k / k!^3
+
+  -- the 13 extra series (in the order of the log) --
+  E1  r=2  s=(1/2,1/2,1/2)  q=-e^(-pi sqrt(4))   X = -1/8   A + Bk = 1 + 6k   C = (2) sqrt(2)
+      series sum = 0.900316316157106069555199191006740582664574149955220625571437
+      C/pi       = 0.900316316157106069555199191006740582664574149955220625571437
+      |sum - C/pi| < 1e-133   (160 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #2: z_0 = -1/8, a_0 = 1, a_1 = 6, v_0 = 1, chi_0 = -8
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E2  r=3  s=(1/2,1/3,2/3)  q=+e^(-pi sqrt(8/3))   X = 1/2   A + Bk = 1 + 6k   C = (3) sqrt(3)
+      series sum = 1.653986686265376148533979494938908324192159441099921958398098
+      C/pi       = 1.653986686265376148533979494938908324192159441099921958398098
+      |sum - C/pi| < 1e-132   (481 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #28: z_0 = 1/2, a_0 = 1, a_1 = 6, v_0 = 3, chi_0 = -3
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E3  r=3  s=(1/2,1/3,2/3)  q=-e^(-pi sqrt(3))   X = -9/16   A + Bk = 1 + 5k   C = (4/3) sqrt(3)
+      series sum = 0.735105193895722732681768664417292588529848640488854203732488
+      C/pi       = 0.735105193895722732681768664417292588529848640488854203732488
+      |sum - C/pi| < 1e-132   (580 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #22: z_0 = -9/16, a_0 = 3, a_1 = 15, v_0 = 4, chi_0 = -3
+         same identity as the log's (a_0, a_1 = 3 x (A, B); v_0 sqrt(-chi_0) = 3 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E4  r=4  s=(1/2,1/4,3/4)  q=+e^(-pi sqrt(4))   X = 32/81   A + Bk = 1 + 7k   C = 9/2
+      series sum = 1.432394487827058021919953870352629258310136811664108038729006
+      C/pi       = 1.432394487827058021919953870352629258310136811664108038729006
+      |sum - C/pi| < 1e-132   (359 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #14: z_0 = 32/81, a_0 = 4, a_1 = 28, v_0 = 9, chi_0 = -4
+         same identity as the log's (a_0, a_1 = 4 x (A, B); v_0 sqrt(-chi_0) = 4 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E5  r=4  s=(1/2,1/4,3/4)  q=-e^(-pi sqrt(7))   X = -256/3969   A + Bk = 8 + 65k   C = (9) sqrt(7)
+      series sum = 7.579519188260263017135587651330255598486567777330892925321018
+      C/pi       = 7.579519188260263017135587651330255598486567777330892925321018
+      |sum - C/pi| < 1e-133   (122 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #9: z_0 = -256/3969, a_0 = 8, a_1 = 65, v_0 = 9, chi_0 = -7
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E6  r=6  s=(1/2,1/6,5/6)  q=+e^(-pi sqrt(8))   X = 27/125   A + Bk = 3 + 28k   C = (5) sqrt(5)
+      series sum = 3.558812717085885292383813382019015325177775119249581976964984
+      C/pi       = 3.558812717085885292383813382019015325177775119249581976964984
+      |sum - C/pi| < 1e-133   (218 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #41: z_0 = 27/125, a_0 = 6, a_1 = 56, v_0 = 5, chi_0 = -20
+         same identity as the log's (a_0, a_1 = 2 x (A, B); v_0 sqrt(-chi_0) = 2 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E7  r=6  s=(1/2,1/6,5/6)  q=+e^(-pi sqrt(16))   X = 8/1331   A + Bk = 5 + 63k   C = (11/4) sqrt(33)
+      series sum = 5.028515476036731865669395755014884173104947845887501387743710
+      C/pi       = 5.028515476036731865669395755014884173104947845887501387743710
+      |sum - C/pi| < 1e-133   (66 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #43: z_0 = 8/1331, a_0 = 40, a_1 = 504, v_0 = 11, chi_0 = -132
+         same identity as the log's (a_0, a_1 = 8 x (A, B); v_0 sqrt(-chi_0) = 8 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E8  r=6  s=(1/2,1/6,5/6)  q=-e^(-pi sqrt(7))   X = -64/125   A + Bk = 8 + 63k   C = (5) sqrt(15)
+      series sum = 6.164044440614998055649690943434775450011635407504741823188627
+      C/pi       = 6.164044440614998055649690943434775450011635407504741823188627
+      |sum - C/pi| < 1e-132   (502 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #34: z_0 = -64/125, a_0 = 8, a_1 = 63, v_0 = 5, chi_0 = -15
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E9  r=6  s=(1/2,1/6,5/6)  q=-e^(-pi sqrt(11))   X = -27/512   A + Bk = 15 + 154k   C = (32) sqrt(2)
+      series sum = 14.405061058513697112883187056107849322633186399283530009142999
+      C/pi       = 14.405061058513697112883187056107849322633186399283530009142999
+      |sum - C/pi| < 1e-133   (114 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #35: z_0 = -27/512, a_0 = 15, a_1 = 154, v_0 = 16, chi_0 = -8
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E10 r=6  s=(1/2,1/6,5/6)  q=-e^(-pi sqrt(19))   X = -1/512   A + Bk = 25 + 342k   C = (32) sqrt(6)
+      series sum = 24.950297639477635452987777608744216350190942929062183267487516
+      C/pi       = 24.950297639477635452987777608744216350190942929062183267487516
+      |sum - C/pi| < 1e-133   (54 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #36: z_0 = -1/512, a_0 = 25, a_1 = 342, v_0 = 16, chi_0 = -24
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E11 r=6  s=(1/2,1/6,5/6)  q=-e^(-pi sqrt(27))   X = -9/64000   A + Bk = 31 + 506k   C = (160/9) sqrt(30)
+      series sum = 30.994756433735851848143837959022514700332036951310117293548938
+      C/pi       = 30.994756433735851848143837959022514700332036951310117293548938
+      |sum - C/pi| < 1e-133   (38 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #37: z_0 = -9/64000, a_0 = 279, a_1 = 4554, v_0 = 80, chi_0 = -120
+         same identity as the log's (a_0, a_1 = 9 x (A, B); v_0 sqrt(-chi_0) = 9 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E12 r=6  s=(1/2,1/6,5/6)  q=-e^(-pi sqrt(43))   X = -1/512000   A + Bk = 263 + 5418k   C = (640/3) sqrt(15)
+      series sum = 262.999229466239917041053480253217085867163110720202317789381431
+      C/pi       = 262.999229466239917041053480253217085867163110720202317789381431
+      |sum - C/pi| < 1e-133   (26 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #38: z_0 = -1/512000, a_0 = 789, a_1 = 16254, v_0 = 640, chi_0 = -15
+         same identity as the log's (a_0, a_1 = 3 x (A, B); v_0 sqrt(-chi_0) = 3 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+  E13 r=6  s=(1/2,1/6,5/6)  q=-e^(-pi sqrt(67))   X = -1/85184000   A + Bk = 10177 + 261702k   C = (1760) sqrt(330)
+      series sum = 10176.999778356429180811273108379715791074518770992559907147605047
+      C/pi       = 10176.999778356429180811273108379715791074518770992559907147605047
+      |sum - C/pi| < 1e-132   (19 terms; agreement to 110 digits: True)
+      Guillera, arXiv:1908.05123, Tables 1-2, row #39: z_0 = -1/85184000, a_0 = 10177, a_1 = 261702, v_0 = 880, chi_0 = -1320
+         same identity as the log's (a_0, a_1 = 1 x (A, B); v_0 sqrt(-chi_0) = 1 x C): True;   row as printed sums to v_0 sqrt(-chi_0)/pi to 110 digits: True
+
+  all 13 extras: numerical agreement to 110 digits and identification with a table row: True
+
+  -- control: the 16 rows the log marks as Ramanujan 1914 --
+  (28)  r=2  X = 1/4            A + Bk = 1 + 6k   C = 4                sum = 1.273239544735162686151070106980...   |sum - C/pi| < 1e-132  True
+  (29)  r=2  X = 1/64           A + Bk = 5 + 42k   C = 16               sum = 5.092958178940650744604280427920...   |sum - C/pi| < 1e-133  True
+  (31)  r=3  X = 2/27           A + Bk = 2 + 15k   C = 27/4             sum = 2.148591731740587032879930805528...   |sum - C/pi| < 1e-133  True
+  (32)  r=3  X = 4/125          A + Bk = 4 + 33k   C = (15/2) sqrt(3)   sum = 4.134966715663440371334948737347...   |sum - C/pi| < 1e-133  True
+  (40)  r=4  X = 1/9            A + Bk = 1 + 8k   C = (2) sqrt(3)      sum = 1.102657790843584099022652996625...   |sum - C/pi| < 1e-133  True
+  (41)  r=4  X = 1/81           A + Bk = 1 + 10k   C = (9/4) sqrt(2)    sum = 1.012855855676744328249599089882...   |sum - C/pi| < 1e-133  True
+  (42)  r=4  X = 1/2401         A + Bk = 3 + 40k   C = (49/9) sqrt(3)   sum = 3.001679541740867825117222046370...   |sum - C/pi| < 1e-133  True
+  (43)  r=4  X = 1/9801         A + Bk = 19 + 280k   C = (18) sqrt(11)    sum = 19.002860271582586612459520718602...   |sum - C/pi| < 1e-133  True
+  (44)  r=4  X = 1/96059601     A + Bk = 1103 + 26390k   C = (9801/4) sqrt(2) sum = 1103.000026831974573463813408882133...   |sum - C/pi| < 1e-133  True
+  (35)  r=4  X = -1/4           A + Bk = 3 + 20k   C = 8                sum = 2.546479089470325372302140213960...   |sum - C/pi| < 1e-132  True
+  (36)  r=4  X = -1/48          A + Bk = 3 + 28k   C = (16/3) sqrt(3)   sum = 2.940420775582890930727074657669...   |sum - C/pi| < 1e-133  True
+  (37)  r=4  X = -1/324         A + Bk = 23 + 260k   C = 72               sum = 22.918311805232928350719261925642...   |sum - C/pi| < 1e-133  True
+  (38)  r=4  X = -1/25920       A + Bk = 41 + 644k   C = (288/5) sqrt(5)  sum = 40.997522500829398568261530160859...   |sum - C/pi| < 1e-133  True
+  (39)  r=4  X = -1/777924      A + Bk = 1123 + 21460k   C = 3528             sum = 1122.997278456413489185243834356461...   |sum - C/pi| < 1e-133  True
+  (33)  r=6  X = 4/125          A + Bk = 1 + 11k   C = (5/6) sqrt(15)   sum = 1.027340740102499675941615157239...   |sum - C/pi| < 1e-133  True
+  (34)  r=6  X = 64/614125      A + Bk = 8 + 133k   C = (85/54) sqrt(255) sum = 8.001020504892007191773367770210...   |sum - C/pi| < 1e-133  True
+  all 16 controls agree to 110 digits: True
+
+  total 0.2s

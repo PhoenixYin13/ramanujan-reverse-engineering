@@ -1,0 +1,167 @@
+== PART A: R1, every step of the elementary proof checked to q^1500 (exact integers) ==
+  R1 as stated:   (q^2;q^2)_inf * sum q^(2n^2)/(q;q)_{2n+1} == sum_Z q^(4n^2+n)/(1-q^(2n+1)) :  True
+  step 1 (termwise):  sum q^(2n^2)/(q)_{2n+1} == sum q^(2n^2)/(q)_{2n} + q sum q^(2n^2+2n)/(q)_{2n+1} :  True
+  step 2a (Slater 39): (q^2;q^2)_inf * sum q^(2n^2)/(q)_{2n} == f(q^3,q^5) = sum_k q^(4k^2-k) :  True
+  step 2b (Slater 38): (q^2;q^2)_inf * sum q^(2n^2+2n)/(q)_{2n+1} == f(q,q^7) = sum_k q^(4k^2-3k) :  True
+  step 3 (lemma):     sum_Z q^(4n^2+5n+2)/(1-q^(2n+1)) == 0 :  True
+  conclusion:         sum_Z q^(4n^2+n)/(1-q^(2n+1)) == f(q^3,q^5) + q f(q,q^7) :  True
+  closed form:        sum q^(2n^2)/(q)_{2n+1} == ((1+q^(1/2))(-q^(1/2);q)_inf + (1-q^(1/2))(q^(1/2);q)_inf)/2 :  True
+  => the right-hand side of R1 is a degenerate Appell-Lerch sum (a sum of two theta functions);  the series is the Slater product (39)
+     plus q times the Slater product (38).  It is not a mock theta function and R1 is not a new identity.
+
+== PART B: R4 against the literature (Dhar, Goswami, Li, arXiv:2606.27702, eq. (4.22)) ==
+  sum q^(2n^2+n)/(q;q)_{2n} == (1/(q;q^2)_inf) * sum_{n>=0} (-1)^n q^(n^2)   [their (4.22)] :  True
+  equivalently        == ((-q;q)_inf + (q;q)_inf)/2   [even part of Euler's identity at z = q] :  True
+
+== PART C: reduction test for the residuals R1-R24 of ramanujan_hecke_probe_log.txt ==
+  read from the log: 24 residuals, 79 labelled series, 12 eta-quotient multiples, 7 partial thetas
+  grammar X: 22371 distinct series   (2s)
+  periodic products: 118 in grammar X + 8 further identities of the survey   (51s)
+  known objects: 224  {'product': 126, 'labelled': 79, 'eta-multiple': 12, 'partial theta': 7}
+  R1  REDUCED   sum q^(2n^2) 1 / (q^2;q^2)_n(q;q^2)_{n+1}
+        = [sum q^(2n^2) 1 / (q;q^2)_n(q^2;q^2)_n  = MSZ 2.8.10 [Jackson 1928; S.39 [post-1920 control]]]
+          + q [sum q^(2n^2+2n) 1 / (q^2;q^2)_n(q;q^2)_{n+1}  = MSZ 2.8.9 [Slater 38]]      (exact to q^600)
+  R2  REDUCED   sum q^(2n^2) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}
+        = [sum q^(2n^2) 1 / (-q;q^2)_n(q^2;q^2)_n]
+          + - q [sum q^(2n^2+2n) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}]      (exact to q^600)
+  R3  REDUCED   sum q^(2n^2) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}
+        = [sum q^(2n^2) 1 / (-q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n  = MSZ 2.7.3 [Rogers 1894; S.33]]
+          + - q [sum q^(2n^2+2n) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}  = MSZ 2.7.1 [Rogers 1917; S.31]]      (exact to q^600)
+  R4  REDUCED   sum q^(2n^2+n) 1 / (q;q^2)_n(q^2;q^2)_n
+        = (1/2) [sum q^(n(n+1)/2) 1 / (q;q)_n  = MSZ 2.3.1 [[E]; S.2] = MSZ 2.4.9 [Slater 9 = 84 (Jackson)] = MSZ 2.16.12 [Slater 85 (Starcher)]]
+          + (1/2) [sum (-1)^n q^(n(n+1)/2) 1 / (q;q)_n]      (exact to q^600)
+  R6  REDUCED   sum q^(2n^2-n) 1 / (q^2;q^2)_n(q;q^2)_{n+1}
+        = [sum q^(n(n+1)/2) 1 / (q;q)_n  = MSZ 2.3.1 [[E]; S.2] = MSZ 2.4.9 [Slater 9 = 84 (Jackson)] = MSZ 2.16.12 [Slater 85 (Starcher)]]
+          + q [sum q^(n(n+1)/2) 1 / (q;q)_n  = MSZ 2.3.1 [[E]; S.2] = MSZ 2.4.9 [Slater 9 = 84 (Jackson)] = MSZ 2.16.12 [Slater 85 (Starcher)]]      (exact to q^600)
+  R7  REDUCED   sum (-1)^n q^(2n^2-n) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}
+        = [sum (-1)^n q^(2n^2-n) 1 / (-q;q^2)_n(q^2;q^2)_n]
+          + - q [sum (-1)^n q^(2n^2-n) 1 / (-q;q^2)_n(q^2;q^2)_n]      (exact to q^600)
+  R8  REDUCED   sum (-1)^n q^(3n^2) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}
+        = [sum (-1)^n q^(3n^2) 1 / (-q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n  = MSZ 2.5.7 [Rogers 1894; S.19]]
+          + - q [sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n(q^4;q^4)_n  = MSZ 2.5.5 [Rogers 1917; S.15] = MSZ 2.5.6 [Ramanujan, LN-I (11.2.7)]]      (exact to q^600)
+  R9  REDUCED   sum q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(-q^2;q^2)_n
+        = [sum q^(n^2) (-q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n  = MSZ 2.6.3 [Ramanujan, LN-II Entry 4.2.7; S.25]]
+          + q [sum q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n  = MSZ 2.6.2 [Ramanujan, LN-II Entry 4.2.11]]      (exact to q^600)
+  R10 REDUCED   sum q^(n^2) (-q;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}
+        = [sum q^(n^2) (-q;q^2)_n / (q;q^2)_n(q^2;q^2)_n  = MSZ 2.6.14 [Ramanujan, LN-II Entry 5.3.2; S.29]]
+          + q [sum q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}  = MSZ 2.12.2 [Ramanujan, LN-II Entry 3.4.4; S.50]]      (exact to q^600)
+  R11 REDUCED   sum (-1)^n q^(n^2) (q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}
+        = [sum (-1)^n q^(n^2) (q;q^2)_n / (-q;q^2)_n(q^2;q^2)_n]
+          + - q [sum (-1)^n q^(n^2+2n) (q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}]      (exact to q^600)
+  R12 REDUCED   sum q^(n^2+n) (-q;q^2)_{n+1} / (q^2;q^2)_n(q;q^2)_{n+1}
+        = (2) [sum q^(n(n+1)/2) (-q;q)_n / (q;q)_n  = MSZ 2.4.3 [[L]; S.8] = MSZ 2.4.4 [[H]; S.51]]
+          + - [eta-quotient x phi (3rd)(-q): sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n(q^2;q^2)_n]      (exact to q^600)
+  R13 REDUCED   sum q^(n^2+n) (q;q^2)_{n+1} / (q^2;q^2)_n(-q;q^2)_{n+1}
+        = (2) [sum q^(n^2+n) (q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}]
+          + - [eta-quotient x phi (3rd)(q): sum q^(n^2+n) (q;q^2)_n / (-q;q^2)_n(q^2;q^2)_n]      (exact to q^600)
+  R15 REDUCED   sum (-1)^n q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(-q^2;q^2)_n
+        = [sum (-1)^n q^(n^2) (-q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n  = MSZ 2.2.2 [Ramanujan, LN-II Entry 5.3.6; S.4]]
+          + q [eta-quotient x nu (3rd)(-q): sum (-1)^n q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n]      (exact to q^600)
+
+  R14 LINKED    sum q^(n^2) (-q;q)_n / (q;q)_n(q;q^2)_n
+        = [sum q^(n^2) (-q;q)_n / (q;q)_n(q;q^2)_{n+1}  = MSZ 2.3.3 [Ramanujan, LN-II Entry 4.2.8; S.6c] = MSZ 2.3.4 [Ramanujan, LN-II Entry 4.2.9]]
+          + - q R16      (exact to q^600)   -- one object together with R16, modulo a known product
+  R19 LINKED    sum q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(q^2;q^2)_n
+        = [sum q^(n^2) (-q;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n]
+          + q R21      (exact to q^600)   -- one object together with R21, modulo a known product
+  R20 LINKED    sum (-1)^n q^(n^2) (q;q^2)_{n+1} / (q^2;q^2)_n(q^2;q^2)_n
+        = [sum (-1)^n q^(n^2) (q;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n  = MSZ 2.1.10 [Ramanujan, LN-II Entry 4.2.6]]
+          + - q R22      (exact to q^600)   -- one object together with R22, modulo a known product
+  R5  no two-term relation to known objects or to another residual:  sum (-1)^n q^(2n^2+n) 1 / (-q;q^2)_n(q^2;q^2)_n   [class M]
+  R16 no two-term relation to known objects or to another residual:  sum q^(n^2+2n) (-q;q)_n / (q;q)_n(q;q^2)_{n+1}   [class M]
+  R17 no two-term relation to known objects or to another residual:  sum q^(2n^2+2n) 1 / (q^2;q^2)_n(q^2;q^2)_n   [false-theta type, class M, in grammar A/B]
+  R18 no two-term relation to known objects or to another residual:  sum q^(n(n+1)/2) (-q;q)_n / (q;q)_n(q;q)_n   [false-theta type, class J]
+  R21 no two-term relation to known objects or to another residual:  sum q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n   [false-theta type, class J]
+  R22 no two-term relation to known objects or to another residual:  sum (-1)^n q^(n^2+2n) (q;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n   [false-theta type, class J]
+  R23 no two-term relation to known objects or to another residual:  sum q^(n^2+n) 1 / (q;q)_n(q;q)_n   [false-theta type, class M, in grammar A/B]
+  R24 no two-term relation to known objects or to another residual:  sum q^(n^2+n) (-q^2;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n   [false-theta type, class J]
+
+  span test: 673 generators (known objects times 1, q, q^2, and the constant), 1110 coefficients   (59s)
+  rank of the generators: 622   (92s)
+  R5  is NOT in the span of the known objects
+  R14 is NOT in the span of the known objects
+  R16 is NOT in the span of the known objects
+  R17 is NOT in the span of the known objects
+  R18 is NOT in the span of the known objects
+  R19 is NOT in the span of the known objects
+  R20 is NOT in the span of the known objects
+  R21 is NOT in the span of the known objects
+  R22 is NOT in the span of the known objects
+  R23 is NOT in the span of the known objects
+  R24 is NOT in the span of the known objects
+
+  SUMMARY of R1-R24:
+    reduced to two known objects (exact to q^600): 13  {'product+product': 10, 'eta-multiple+product': 3}   -> R1, R2, R3, R4, R6, R7, R8, R9, R10, R11, R12, R13, R15
+    linked to another residual modulo a known object: 3   -> R14, R19, R20
+    no relation found: 8   -> R5, R16, R17, R18, R21, R22, R23, R24
+    (93s)
+
+== PART D: the residuals PART C leaves over (R5, R14, R16-R24), every step checked exactly to q^600 ==
+  R5
+    True   R5 == R4 with q -> -q   (R4 = ((-q;q)_inf + (q;q)_inf)/2, PART B)
+  R14, R16
+    True   R14 of the log is  sum q^(n^2) (-q;q)_n^2 / (q;q)_{2n}
+    True   (q;q)_inf R14 == sum_{n>=0} sum_{m=0}^{n} (1 - q^(6n+6)) q^(2n^2+n-m(m+1)/2)   [Andrews 2012 (1.11), as quoted by Mortenson-Sahu (2.12)]
+    True           ... == f_{4,4,3}(-q^3,-q^2;q)   [Mortenson-Sahu (2.15)]
+    True           ... == f_{3,5,3}(-q^3,-q^2;q)   [the form printed by the probe]
+    True   folding lemma  f_{a,b,a}(q^d y, y; q) == f_{m,m,a}(q^d y, y; q),  m = (a+b)/2, d = (b-a)/2,  y a formal variable,
+           for (a,b) in [(1, 3), (3, 5), (1, 5), (2, 4), (3, 7), (2, 6), (1, 7), (5, 7), (4, 6), (3, 9), (5, 9), (3, 1), (5, 3), (7, 3)], to q^300
+    True   (q;q)_inf sum q^(n^2) (-q;q)_n^2/(q;q)_{2n+1} == f(q,q^2) = sum_{k in Z} q^(k(3k-1)/2)   [survey (2.3.4)]
+    True   R16 of the log is  sum q^(n^2+2n) (-q;q)_n^2 / (q;q)_{2n+1}
+    True   R14 == [that product] - q R16   (termwise: 1/(q;q)_{2n} = (1 - q^(2n+1))/(q;q)_{2n+1})
+    True   (q;q)_inf R16 == (1/2) f_{3,2,1}(-q^4,q^2;q)   [the probe's form: numerical only, NOT proved here]
+  R23, R17
+    True   (q;q)_inf R23 == sum_{n>=0} (-1)^n q^(n(n+1)/2)   [Heine (III.2) with a, b -> infinity, c = q, z = q^2]
+    True   R17 == R23 with q -> q^2
+  R18, R24
+    True   2 R18 == G0 + G1,  G_i = sum (-1;q)_n q^(n(n+1)/2 + i n)/(q;q)_n^2   (termwise: (-q;q)_n = (-1;q)_n (1 + q^n)/2)
+    True   (q;q)_inf G0 == (-q;q)_inf   [q-Gauss sum]
+    True   (q;q)_inf G1 == (-q;q)_inf * sum_n (-1;q)_n (-q)^n   [Heine (III.2): a -> infinity, b = -1, c = q, z = -q^2]
+    True   sum_n (-1;q)_n (-q)^n == 1 - 2q sum_n (-q;q)_n (-q)^n   (termwise)
+    True   sum_n (-q;q)_n (-q)^n == sum_{n>=0} q^(n(3n+5)/2) (1 - q^(n+1))   [Rogers-Fine: a = -1, b -> 0, t = -q]
+    True   => (q;q)_inf R18 == (-q;q)_inf * (1 - sum_{m>=1} q^(m(3m-1)/2) (1 - q^m))
+    True   R24 == R18 with q -> q^2
+  R21, R22, R19, R20
+    True   (q^2;q^2)_inf R21 == (-q;q^2)_inf * sum_n (-q;q^2)_n (-q)^n   [Heine (III.2), base q^2: a -> infinity, b = -q, c = q^2, z = -q^3]
+    True   sum_n (-q;q^2)_n (-q)^n == sum_{n>=0} q^(3n^2+2n) (1 - q^(2n+1))   [Rogers-Fine, base q^2: a = -1/q, b -> 0, t = -q]
+    True   R22 == R21 with q -> -q
+    True   (q^2;q^2)_inf sum q^(n^2) (-q;q^2)_n/(q^2;q^2)_n^2 == (-q;q^2)_inf   [q-Gauss sum]
+    True   R19 == [that product] + q R21   (termwise: (-q;q^2)_{n+1} = (-q;q^2)_n (1 + q^(2n+1)))
+    True   R20 == R19 with q -> -q
+  the identities 'series = eta-quotient x third order function' that PART C uses for R12, R13, R15
+    True   (q;q^2)_inf sum q^(n^2+n) (-q;q^2)_n/(q;q)_{2n} == (-q^2;q^2)_inf phi(-q),  phi(q) = sum q^(n^2)/(-q^2;q^2)_n   [Dhar-Goswami-Li (4.23)]
+    True   the series used for R13 is the previous one with q -> -q
+    True   (-q^2;q^2)_inf sum (-1)^n q^(n^2+2n) (-q;q^2)_n/(q^4;q^4)_n == (q;q^2)_inf sum_k q^k (-q;q^2)_k
+           [Heine (III.1), base q^2: a -> infinity, b = -q, c = -q^2, z = q^3; then Euler's sum 1/(t;q^2)_inf and a geometric series]
+    True   sum_k q^k (-q;q^2)_k == nu(-q),  nu(q) = sum q^(n^2+n)/(-q;q^2)_{n+1}   [second representation of nu: arXiv:1709.03213, Theorem 2, eq. (9) at z = 1, then q -> -q]
+
+  all 29 checks of PART D true: True
+
+  FINAL STATUS of the 24 residuals:
+    R1   sum q^(2n^2) 1 / (q^2;q^2)_n(q;q^2)_{n+1}                                      two-term combination of known objects: product+product (PART C)
+    R2   sum q^(2n^2) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}                                     two-term combination of known objects: product+product (PART C)
+    R3   sum q^(2n^2) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}                         two-term combination of known objects: product+product (PART C)
+    R4   sum q^(2n^2+n) 1 / (q;q^2)_n(q^2;q^2)_n                                        two-term combination of known objects: product+product (PART C)
+    R5   sum (-1)^n q^(2n^2+n) 1 / (-q;q^2)_n(q^2;q^2)_n                                R4 with q -> -q (PART D)
+    R6   sum q^(2n^2-n) 1 / (q^2;q^2)_n(q;q^2)_{n+1}                                    two-term combination of known objects: product+product (PART C)
+    R7   sum (-1)^n q^(2n^2-n) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}                            two-term combination of known objects: product+product (PART C)
+    R8   sum (-1)^n q^(3n^2) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}                  two-term combination of known objects: product+product (PART C)
+    R9   sum q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(-q^2;q^2)_n                           two-term combination of known objects: product+product (PART C)
+    R10  sum q^(n^2) (-q;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}                              two-term combination of known objects: product+product (PART C)
+    R11  sum (-1)^n q^(n^2) (q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}                       two-term combination of known objects: product+product (PART C)
+    R12  sum q^(n^2+n) (-q;q^2)_{n+1} / (q^2;q^2)_n(q;q^2)_{n+1}                        two-term combination of known objects: eta-multiple+product (PART C)
+    R13  sum q^(n^2+n) (q;q^2)_{n+1} / (q^2;q^2)_n(-q;q^2)_{n+1}                        two-term combination of known objects: eta-multiple+product (PART C)
+    R14  sum q^(n^2) (-q;q)_n / (q;q)_n(q;q^2)_n                                        Andrews 2012 (1.11); f_{3,5,3} form = f_{4,4,3} form by the folding lemma (PART D)
+    R15  sum (-1)^n q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(-q^2;q^2)_n                    two-term combination of known objects: eta-multiple+product (PART C)
+    R16  sum q^(n^2+2n) (-q;q)_n / (q;q)_n(q;q^2)_{n+1}                                 (f(q,q^2)/(q;q)_inf - R14)/q, termwise (PART D)
+    R17  sum q^(2n^2+2n) 1 / (q^2;q^2)_n(q^2;q^2)_n                                     R23 with q -> q^2 (PART D)
+    R18  sum q^(n(n+1)/2) (-q;q)_n / (q;q)_n(q;q)_n                                     product x false theta: Heine + Rogers-Fine (PART D)
+    R19  sum q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(q^2;q^2)_n                            q-Gauss product + q R21, termwise (PART D)
+    R20  sum (-1)^n q^(n^2) (q;q^2)_{n+1} / (q^2;q^2)_n(q^2;q^2)_n                      R19 with q -> -q (PART D)
+    R21  sum q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n                             product x false theta: Heine + Rogers-Fine (PART D)
+    R22  sum (-1)^n q^(n^2+2n) (q;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n                       R21 with q -> -q (PART D)
+    R23  sum q^(n^2+n) 1 / (q;q)_n(q;q)_n                                               product x partial theta: Heine (PART D)
+    R24  sum q^(n^2+n) (-q^2;q^2)_n / (q^2;q^2)_n(q^2;q^2)_n                            R18 with q -> q^2 (PART D)
+  residuals with no reduction or proof path: 0 of 24
+
+  total 93s

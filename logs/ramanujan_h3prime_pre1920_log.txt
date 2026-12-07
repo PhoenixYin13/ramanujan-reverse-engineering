@@ -1,0 +1,201 @@
+== H3' with historically attributed parents (survey: Mc Laughlin-Sills-Zimmer, arXiv:1901.00946) ==
+  tables built (2s)
+  the 17 target series are mutually distinct under the matching rule: True
+  not a single periodic product (class M), so not used as a parent: 2.2.3  sum q^((2 n^2 -2 n)/2) (-q;q^2)_n / (q;q^2)_n(q^2;q^2)_n   [[H]]
+  transcribed identities: 63;  validated as periodic products: 62 (tier 1: 52, tier 2: 3, tier 3: 6, control: 1)
+
+== MAIN TEST: tier 1 (explicit attribution to Euler, Rogers 1894/1917, Ramanujan), with q -> -q images ==
+  parents: 78;  distinct sign-flip neighbours: 272;  their stage-1 classes: {'M': 61, 'J': 169, 'P': 25, 'T0': 17}
+  candidates (neighbours in class M): 61;  with an exact stage-4 representation: 27;  labelled: 23
+  targets generated: 6 of 17  ->  F0 (7th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th)
+  targets not generated: phi (3rd), psi (3rd), chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), F0 (5th), phi1 (5th), psi1 (5th), chi1 (5th), F1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+    sum q^((2 n^2 +0 n)/2) 1 / (q;q^2)_n(-q;q)_n               <- 2.14.3                 [letter         ] F0 (7th)(q)                            stage-4: F
+    sum q^((2 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.14.1                 [letter         ] F1 (7th)(q)                            stage-4: F
+    sum q^((2 n^2 +2 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.14.2                 [letter         ] F2 (7th)(q)                            stage-4: F
+    sum q^((2 n^2 +0 n)/2) 1 / (-q;q)_n^2                      <- 2.1.6                  [letter         ] f (3rd)(q)                             stage-4: F
+    sum q^((2 n^2 +0 n)/2) 1 / (-q;q)_n                        <- 2.5.3                  [letter         ] f0 (5th)(q)                            stage-4: H
+    sum q^((2 n^2 +2 n)/2) 1 / (-q;q)_n                        <- 2.5.1                  [letter         ] f1 (5th)(q)                            stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q^2;q^2)_n     <- 2.8.4(-q)              [after Ramanujan] S0 (8th)(-q)                           stage-4: H
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (-q^2;q^2)_n           <- 2.8.4                  [after Ramanujan] S0 (8th)(q)                            stage-4: L
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^2;q^2)_n     <- 2.8.1(-q)              [after Ramanujan] S1 (8th)(-q)                           stage-4: H
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^2;q^2)_n           <- 2.8.1                  [after Ramanujan] S1 (8th)(q)                            stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q^4;q^4)_n     <- 2.2.2,2.6.3(-q)        [after Ramanujan] U0 (8th)(-q)                           stage-4: L
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (-q^4;q^4)_n           <- 2.2.2(-q),2.6.3        [after Ramanujan] U0 (8th)(q)                            stage-4: L
+    sum q^((2 n^2 +0 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n           <- 2.20.2                 [lost notebook  ] X (10th)(-q)                           stage-4: F
+    sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n   <- 2.20.2(-q)             [lost notebook  ] X (10th)(q)                            stage-4: H
+    sum q^((2 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q^2;q^2)_n       <- 2.20.1                 [lost notebook  ] chi (10th)(-q)                         stage-4: F
+    sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.20.1(-q)             [lost notebook  ] chi (10th)(q)                          stage-4: F
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (-q^2;q^2)_n^2         <- 2.1.10(-q)             [lost notebook  ] mu (2nd)(-q)                           stage-4: L
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q^2;q^2)_n^2   <- 2.1.10                 [lost notebook  ] mu (2nd)(q)                            stage-4: L
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (q;q^2)_n(-q^2;q^2)_n  <- 2.6.14                 [lost notebook  ] phi (6th)(-q)                          stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n <- 2.6.14(-q)             [lost notebook  ] phi (6th)(q)                           stage-4: H
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2                 [lost notebook  ] psi (6th)(-q)                          stage-4: F
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2(-q)             [lost notebook  ] psi (6th)(q)                           stage-4: F
+    sum q^((1 n^2 +1 n)/2) (q^2;q^2)_n / (q;q^2)_{n+1}(q;q)_n  <- 2.8.6                  [lost notebook  ] rho (6th)(q)                           stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n             <- 2.5.9(-q)              [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (q^4;q^4)_n     <- 2.6.2(-q)              [unlabelled     ] -                                      stage-4: H
+    sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n             <- 2.5.8(-q)              [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n     <- 2.6.2(-q)              [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: L
+    sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n    <- 2.5.5                  [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n    <- 2.5.7                  [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n <- 2.5.6                  [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q^4;q^4)_n <- 2.5.6                  [unlabelled     ] -                                      stage-4: none
+    sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n        <- 2.10.3                 [unlabelled     ] -                                      stage-4: none
+    sum q^((1 n^2 +1 n)/2) (q;q^2)_n(-q;q)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.8.7                  [unlabelled     ] -                                      stage-4: none
+    sum q^((1 n^2 +3 n)/2) (q;q^2)_n(-q;q)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.8.5                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-1;q)_n / (-q;q)_n(-q;q^2)_n       <- 2.3.3                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-1;q)_n / (-q;q)_n(q;q^2)_n        <- 2.3.3                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                    <- 2.5.9                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n <- 2.3.6,2.3.6(-q)        [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n  <- 2.3.6,2.3.6(-q)        [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: F
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n           <- 2.6.2                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                    <- 2.5.8                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q^4;q^4)_n             <- 2.6.2                  [unlabelled     ] -                                      stage-4: H
+    sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n               <- 2.10.5,2.10.8          [unlabelled     ] -                                      stage-4: none
+    sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.10.6                 [unlabelled     ] -                                      stage-4: none
+    sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.10.4,2.10.9          [unlabelled     ] -                                      stage-4: none
+    sum q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n(-q^4;q^4)_n          <- 2.5.5(-q)              [unlabelled     ] -                                      stage-4: none
+    sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n           <- 2.5.5(-q)              [unlabelled     ] -                                      stage-4: none
+    sum q^((6 n^2 +0 n)/2) 1 / (-q;q^2)_n(-q^4;q^4)_n          <- 2.5.7(-q)              [unlabelled     ] -                                      stage-4: none
+
+== variant: tier 1, identities exactly as written (no q -> -q images) ==
+  parents: 52;  distinct sign-flip neighbours: 211;  their stage-1 classes: {'M': 40, 'J': 138, 'P': 17, 'T0': 16}
+  candidates (neighbours in class M): 40;  with an exact stage-4 representation: 18;  labelled: 16
+  targets generated: 6 of 17  ->  F0 (7th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th)
+  targets not generated: phi (3rd), psi (3rd), chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), F0 (5th), phi1 (5th), psi1 (5th), chi1 (5th), F1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+
+== variant: tiers 1+2 (adds the survey's specialisations of Euler's identity) ==
+  parents: 82;  distinct sign-flip neighbours: 276;  their stage-1 classes: {'M': 63, 'J': 169, 'P': 25, 'T0': 19}
+  candidates (neighbours in class M): 63;  with an exact stage-4 representation: 29;  labelled: 25
+  targets generated: 7 of 17  ->  F0 (7th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th), phi (3rd)
+  targets not generated: psi (3rd), chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), F0 (5th), phi1 (5th), psi1 (5th), chi1 (5th), F1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+
+== variant: tiers 1+2+3 (adds specialisations of Lebesgue's and Heine's identities) ==
+  parents: 89;  distinct sign-flip neighbours: 294;  their stage-1 classes: {'M': 66, 'J': 176, 'P': 29, 'T0': 23}
+  candidates (neighbours in class M): 66;  with an exact stage-4 representation: 29;  labelled: 25
+  targets generated: 7 of 17  ->  F0 (7th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th), phi (3rd)
+  targets not generated: psi (3rd), chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), F0 (5th), phi1 (5th), psi1 (5th), chi1 (5th), F1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+    sum q^((2 n^2 +0 n)/2) 1 / (q;q^2)_n(-q;q)_n               <- 2.14.3                 [letter         ] F0 (7th)(q)                            stage-4: F
+    sum q^((2 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.14.1                 [letter         ] F1 (7th)(q)                            stage-4: F
+    sum q^((2 n^2 +2 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.14.2                 [letter         ] F2 (7th)(q)                            stage-4: F
+    sum q^((2 n^2 +0 n)/2) 1 / (-q;q)_n^2                      <- 2.1.6                  [letter         ] f (3rd)(q)                             stage-4: F
+    sum q^((2 n^2 +0 n)/2) 1 / (-q;q)_n                        <- 2.5.3                  [letter         ] f0 (5th)(q)                            stage-4: H
+    sum q^((2 n^2 +2 n)/2) 1 / (-q;q)_n                        <- 2.5.1                  [letter         ] f1 (5th)(q)                            stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^2;q^2)_n             <- 2.2.1                  [letter         ] phi (3rd)(-q)                          stage-4: H
+    sum q^((2 n^2 +0 n)/2) 1 / (-q^2;q^2)_n                    <- 2.2.1(-q)              [letter         ] phi (3rd)(q)                           stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q^2;q^2)_n     <- 2.8.4(-q)              [after Ramanujan] S0 (8th)(-q)                           stage-4: H
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (-q^2;q^2)_n           <- 2.8.4                  [after Ramanujan] S0 (8th)(q)                            stage-4: L
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^2;q^2)_n     <- 2.8.1(-q)              [after Ramanujan] S1 (8th)(-q)                           stage-4: H
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^2;q^2)_n           <- 2.8.1                  [after Ramanujan] S1 (8th)(q)                            stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q^4;q^4)_n     <- 2.2.2,2.6.3(-q)        [after Ramanujan] U0 (8th)(-q)                           stage-4: L
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (-q^4;q^4)_n           <- 2.4.2,2.6.3            [after Ramanujan] U0 (8th)(q)                            stage-4: L
+    sum q^((2 n^2 +0 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n           <- 2.20.2                 [lost notebook  ] X (10th)(-q)                           stage-4: F
+    sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n   <- 2.20.2(-q)             [lost notebook  ] X (10th)(q)                            stage-4: H
+    sum q^((2 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q^2;q^2)_n       <- 2.20.1                 [lost notebook  ] chi (10th)(-q)                         stage-4: F
+    sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.20.1(-q)             [lost notebook  ] chi (10th)(q)                          stage-4: F
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (-q^2;q^2)_n^2         <- 2.1.10(-q)             [lost notebook  ] mu (2nd)(-q)                           stage-4: L
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q^2;q^2)_n^2   <- 2.1.10                 [lost notebook  ] mu (2nd)(q)                            stage-4: L
+    sum q^((2 n^2 +0 n)/2) (-q;q^2)_n / (q;q^2)_n(-q^2;q^2)_n  <- 2.6.14                 [lost notebook  ] phi (6th)(-q)                          stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n <- 2.6.14(-q)             [lost notebook  ] phi (6th)(q)                           stage-4: H
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2                 [lost notebook  ] psi (6th)(-q)                          stage-4: F
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2(-q)             [lost notebook  ] psi (6th)(q)                           stage-4: F
+    sum q^((1 n^2 +1 n)/2) (q^2;q^2)_n / (q;q^2)_{n+1}(q;q)_n  <- 2.8.6                  [lost notebook  ] rho (6th)(q)                           stage-4: H
+    sum (-1)^n q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n             <- 2.5.9(-q)              [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (q^4;q^4)_n     <- 2.6.2(-q)              [unlabelled     ] -                                      stage-4: H
+    sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n             <- 2.5.8(-q)              [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n     <- 2.6.2(-q)              [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2(-q)             [unlabelled     ] -                                      stage-4: L
+    sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n    <- 2.5.5                  [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n    <- 2.5.7                  [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n <- 2.5.6                  [unlabelled     ] -                                      stage-4: none
+    sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q^4;q^4)_n <- 2.5.6                  [unlabelled     ] -                                      stage-4: none
+    sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n        <- 2.10.3                 [unlabelled     ] -                                      stage-4: none
+    sum q^((1 n^2 +1 n)/2) (q;q^2)_n(-q;q)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.8.7                  [unlabelled     ] -                                      stage-4: none
+    sum q^((1 n^2 +3 n)/2) (q;q^2)_n(-q;q)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.8.5                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-1;q)_n / (-q;q)_n(-q;q^2)_n       <- 2.3.3                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-1;q)_n / (-q;q)_n(q;q^2)_n        <- 2.3.3                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n  <- 2.4.8                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                    <- 2.5.9                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n <- 2.24.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n <- 2.3.6,2.3.6(-q)        [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n  <- 2.3.6,2.3.6(-q)        [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +2 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n <- 2.4.4,2.4.4(-q)        [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +2 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.4.4,2.4.4(-q)        [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: F
+    sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n           <- 2.6.2                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                    <- 2.5.8                  [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n <- 2.12.2                 [unlabelled     ] -                                      stage-4: none
+    sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q^4;q^4)_n             <- 2.6.2                  [unlabelled     ] -                                      stage-4: H
+    sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n               <- 2.10.5,2.10.8          [unlabelled     ] -                                      stage-4: none
+    sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.10.6                 [unlabelled     ] -                                      stage-4: none
+    sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n           <- 2.10.4,2.10.9          [unlabelled     ] -                                      stage-4: none
+    sum q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n(-q^4;q^4)_n          <- 2.5.5(-q)              [unlabelled     ] -                                      stage-4: none
+    sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n           <- 2.5.5(-q)              [unlabelled     ] -                                      stage-4: none
+    sum q^((6 n^2 +0 n)/2) 1 / (-q;q^2)_n(-q^4;q^4)_n          <- 2.5.7(-q)              [unlabelled     ] -                                      stage-4: none
+
+== variant: tier 1 plus Rogers' 1917 'sum of two products' series as parents ==
+  parents: 78;  distinct sign-flip neighbours: 272;  their stage-1 classes: {'M': 61, 'J': 169, 'P': 25, 'T0': 17}
+  candidates (neighbours in class M): 61;  with an exact stage-4 representation: 27;  labelled: 23
+  targets generated: 6 of 17  ->  F0 (7th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th)
+  targets not generated: phi (3rd), psi (3rd), chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), F0 (5th), phi1 (5th), psi1 (5th), chi1 (5th), F1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+
+== control (NOT part of the test): Jackson's 1928 identity, the parent of Andrews' 2012 function ==
+  parents: 1;  distinct sign-flip neighbours: 3;  their stage-1 classes: {'P': 1, 'M': 2}
+  candidates (neighbours in class M): 2;  with an exact stage-4 representation: 2;  labelled: 2
+  targets generated: 0 of 17  ->  none
+  targets not generated: f (3rd), phi (3rd), psi (3rd), chi (3rd), f0 (5th), phi0 (5th), psi0 (5th), chi0 (5th), F0 (5th), f1 (5th), phi1 (5th), psi1 (5th), chi1 (5th), F1 (5th), F0 (7th), F1 (7th), F2 (7th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+    sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n           <- 2.8.10                 [after Ramanujan] Andrews 2012 (1.14)(-q)                stage-4: H
+    sum q^((4 n^2 +0 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n          <- 2.8.10                 [after Ramanujan] Andrews 2012 (1.14)(q)                 stage-4: F
+
+  summary of the pre-registered test and its variants (targets of 17 / candidates):  T1: 6 / 61;  T1 as written: 6 / 40;  T2: 7 / 63;  T3: 7 / 66;  T1+sec3: 6 / 61
+
+##### EXPLORATORY (formulated after the test above; not part of it): add the half-shift of Gordon and McIntosh (2000) #####
+  half-shift of the Goellnitz-Gordon series:  sum q^((4 n^2 +4 n)/2) (-q^4;q^4)_n / (q^2;q^4)_{n+1}   -> label: T1 (8th)(-q^2)
+  half-shift of T1(q) itself:                 sum q^((4 n^2 +8 n)/2) (-q^2;q^4)_{n+1} / (-q^4;q^4)_{n+1}   -> label: S0 (8th)(q^2)
+  so  Goellnitz-Gordon --half-shift--> T1(-x) --(x -> -x)--> T1(x) --half-shift--> S0 :  on this family the sign flip of the
+  denominator symbol is a composition of the half-shift with a change of sign of the variable.
+
+== exploratory: tier 1, sign flips AND half-shift (with its sign flips) ==
+  parents: 78;  distinct sign-flip neighbours: 614;  their stage-1 classes: {'M': 173, 'J': 319, 'P': 48, 'T0': 74}
+  candidates (neighbours in class M): 173;  with an exact stage-4 representation: 35;  labelled: 40
+  targets generated: 8 of 17  ->  F0 (5th), F0 (7th), F1 (5th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th)
+  targets not generated: phi (3rd), psi (3rd), chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), phi1 (5th), psi1 (5th), chi1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+
+== exploratory: tiers 1+2, sign flips AND half-shift (with its sign flips) ==
+  parents: 82;  distinct sign-flip neighbours: 626;  their stage-1 classes: {'M': 179, 'J': 319, 'P': 48, 'T0': 80}
+  candidates (neighbours in class M): 179;  with an exact stage-4 representation: 40;  labelled: 46
+  targets generated: 10 of 17  ->  F0 (5th), F0 (7th), F1 (5th), F1 (7th), F2 (7th), f (3rd), f0 (5th), f1 (5th), phi (3rd), psi (3rd)
+  targets not generated: chi (3rd), phi0 (5th), psi0 (5th), chi0 (5th), phi1 (5th), psi1 (5th), chi1 (5th)
+  PRE-REGISTERED PASS MARK (>= 12 of 17 with <= 25 candidates): FAIL
+
+  exploratory summary (targets of 17 / candidates):  tier 1: 8 / 173;  tiers 1+2: 10 / 179
+  total 27s

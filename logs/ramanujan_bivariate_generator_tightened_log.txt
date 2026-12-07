@@ -1,0 +1,25 @@
+== Task 3: bivariate generator with ONE tightening rule (stage-1 flatness without growth allowance), run once ==
+  pass mark unchanged: >= 12 of 17 targets AND <= 25 candidates;  on record without the tightening: 15 of 17, 133 candidates -> FAIL
+
+== MAIN TEST: all tier-1 parents (Euler, Rogers 1894/1917, Ramanujan's lost notebook), with q -> -q images ==
+  parents: 78;  distinct neighbours: 302
+  frozen rule (k = 1), for the record:  candidates 133;  targets generated 15 of 17
+  TIGHTENED RULE (k = 0):               candidates 99;  targets generated 15 of 17
+     targets generated: f (3rd), phi (3rd), psi (3rd), chi (3rd), f0 (5th), phi0 (5th), psi0 (5th), F0 (5th), f1 (5th), phi1 (5th), psi1 (5th), F1 (5th), F0 (7th), F1 (7th), F2 (7th)
+     targets lost by the tightening: none
+     targets not generated under either rule: chi0 (5th), chi1 (5th)
+     candidates by operation (a candidate reachable in two ways counted twice): {'flip': 36, 'root': 7, 'half': 33, 'remove': 28};  labelled: 49;  unlabelled: 50
+  PRE-REGISTERED PASS MARK (>= 12 of 17 AND <= 25 candidates): FAIL   [targets >= 12: met;  candidates > 25: not met]
+
+== SECONDARY (same rule, parents attributed to Euler or Rogers only) ==
+  parents: 39;  distinct neighbours: 144
+  frozen rule (k = 1), for the record:  candidates 66;  targets generated 13 of 17
+  TIGHTENED RULE (k = 0):               candidates 51;  targets generated 13 of 17
+     targets generated: f (3rd), phi (3rd), psi (3rd), chi (3rd), f0 (5th), psi0 (5th), F0 (5th), f1 (5th), psi1 (5th), F1 (5th), F0 (7th), F1 (7th), F2 (7th)
+     targets lost by the tightening: none
+     targets not generated under either rule: phi0 (5th), chi0 (5th), phi1 (5th), chi1 (5th)
+     candidates by operation (a candidate reachable in two ways counted twice): {'flip': 10, 'root': 3, 'half': 19, 'remove': 19};  labelled: 26;  unlabelled: 25
+  PRE-REGISTERED PASS MARK (>= 12 of 17 AND <= 25 candidates): FAIL   [targets >= 12: met;  candidates > 25: not met]
+
+  summary (targets of 17 / candidates) under the tightened rule:  main test 15 / 99;  Euler+Rogers parents only 13 / 51
+  total 4s

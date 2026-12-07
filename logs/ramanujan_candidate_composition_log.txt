@@ -1,0 +1,110 @@
+== Task 3, post-hoc: composition of the generator's candidate set (information only; the pre-registered verdict is FAIL) ==
+  label library: the 17 functions of the letter, the mock theta library of ramanujan_hypotheses.py (32 names), 2 series of Andrews 2012
+
+== MAIN TEST candidate set (tier-1 parents with q -> -q images) ==
+  parents 78, distinct neighbours 302, class-M candidates 133   (generator log: 78 / 302 / 133)  -> agrees
+  candidates that are one of the letter's 17 functions (up to constant, scalar, power of q, q -> -q, q -> q^2): 24 series, 15 distinct functions
+      F0 (5th), F0 (7th), F1 (5th), F1 (7th), F2 (7th), chi (3rd), f (3rd), f0 (5th), f1 (5th), phi (3rd) x2, phi0 (5th) x2, phi1 (5th) x2, psi (3rd) x4, psi0 (5th) x3, psi1 (5th) x2
+  candidates that are another named function of the library: 28 series, 20 distinct functions, by where the function is documented:
+      lost notebook:   11 series: X (10th), chi (10th), mu (2nd) x2, phi (10th), phi (6th), psi (10th), psi (6th), rho (6th), sigma (6th) x2
+      Watson 1936:      3 series: nu (3rd) x2, omega (3rd)
+      after Ramanujan: 14 series: Andrews 2012 (1.14) x2, B (2nd), S0 (8th) x2, S1 (8th) x2, T0 (8th), T1 (8th), U0 (8th) x2, V1 (8th), companion q^(2n^2+2n)/(-q;q)_{2n+1} x2
+  candidates with no label: 81   (no label means 'not in this library', NOT 'new')
+  share of candidates carrying a label: 52 of 133 = 39%;  share that are letter functions: 24 of 133 = 18%
+  unlabelled candidates by operation (a candidate reachable in two ways counted twice): {'root': 3, 'flip': 25, 'remove': 30, 'half': 23}
+  the unlabelled candidates (first route found):
+      sum q^((2 n^2 +0 n)/2) (q;q)_n / (q^3;q^3)_n                                   <- root   x=exp(2 pi i/3) in (q;q)_n^2  [parent 2.1.6]
+      sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n             <- root   x=exp(pi i/3) in (q^2;q^2)_n^2  [parent 2.1.10]
+      sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                            <- flip   x=-1 in (q;q)_n  [parent 2.3.3]
+      sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n                                    <- remove x=0 in (q;q)_n  [parent 2.3.3]
+      sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1}                                <- remove x=0 in (q;q)_n  [parent 2.3.4]
+      sum q^((4 n^2 +4 n)/2) (-q;q^2)_{n+1} / (q;q^2)_{n+1}(q^4;q^4)_{n+1}           <- half   half-shift  [parent 2.3.4]
+      sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n                     <- flip   x=-1 in (q;q)_{2n}  [parent 2.3.6]
+      sum q^((4 n^2 +4 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}       <- half   half-shift  [parent 2.4.7]
+      sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                                  <- remove x=0 in (-q;q^2)_n  [parent 2.5.5]
+      sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n                                   <- remove x=0 in (q^4;q^4)_n  [parent 2.5.5]
+      sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q^4;q^4)_n                                  <- remove x=0 in (-q;q^2)_{n+1}  [parent 2.5.6]
+      sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n                   <- flip   x=-1 in (q^4;q^4)_n  [parent 2.5.6]
+      sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}                               <- remove x=0 in (q^4;q^4)_n  [parent 2.5.6]
+      sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                                  <- remove x=0 in (-q;q^2)_n  [parent 2.5.7]
+      sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (-q;q^2)_n                                   <- remove x=0 in (q^4;q^4)_n  [parent 2.5.7]
+      sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                                        <- flip   x=-1 in (q^4;q^4)_n  [parent 2.5.8]
+      sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^8)_{n+1}                                    <- half   half-shift  [parent 2.5.8]
+      sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                                        <- flip   x=-1 in (q^4;q^4)_n  [parent 2.5.9]
+      sum q^((4 n^2 +4 n)/2) 1 / (q^4;q^8)_{n+1}                                     <- half   half-shift  [parent 2.5.9]
+      sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q^4;q^4)_n                                 <- flip   x=-1 in (-q;q^2)_n  [parent 2.6.2]
+      sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n                               <- flip   x=-1 in (q^4;q^4)_n  [parent 2.6.2]
+      sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1}                         <- half   half-shift  [parent 2.6.2]
+      sum q^((4 n^2 +4 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1}                          <- half   half-shift  [parent 2.6.3]
+      sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1}                                <- remove x=0 in (q;q)_n  [parent 2.6.5]
+      sum q^((4 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1}           <- half   half-shift  [parent 2.6.5]
+      sum q^((4 n^2 +8 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}       <- half   half-shift  [parent 2.6.12]
+      sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_{n+1}(-q^2;q^4)_{n+1}    <- half   half-shift  [parent 2.7.1]
+      sum q^((4 n^2 +4 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n                              <- remove x=0 in (q^2;q^2)_n  [parent 2.7.2]
+      sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1}        <- half   half-shift  [parent 2.7.2]
+      sum q^((8 n^2 +8 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1}         <- half   half-shift  [parent 2.7.3]
+      sum q^((1 n^2 +3 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n            <- flip   x=-1 in (-q;q^2)_n  [parent 2.8.5]
+      sum q^((1 n^2 +1 n)/2) (-q^2;q^2)_n / (q;q^2)_{n+1}                            <- remove x=0 in (q;q)_n  [parent 2.8.6]
+      sum q^((2 n^2 +4 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1}         <- half   half-shift  [parent 2.8.6]
+      sum q^((1 n^2 +1 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n            <- flip   x=-1 in (-q;q^2)_n  [parent 2.8.7]
+      sum q^((1 n^2 +1 n)/2) (-q;q^2)_n(-q;q)_n                                      <- remove x=0 in (q;q)_{2n+1}  [parent 2.8.7]
+      sum q^((1 n^2 +1 n)/2) (-1;q^2)_n / (q;q^2)_n                                  <- remove x=0 in (q;q)_n  [parent 2.8.8]
+      sum q^((1 n^2 +3 n)/2) (-q;q)_n / (q;q)_n                                      <- remove x=0 in (q;q^2)_{n+1}  [parent 2.10.1]
+      sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                            <- flip   x=-1 in (q;q)_n  [parent 2.10.3]
+      sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                               <- flip   x=-1 in (q;q)_n  [parent 2.10.4]
+      sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}                                       <- remove x=0 in (q;q)_n  [parent 2.10.4]
+      sum q^((6 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                       <- half   half-shift  [parent 2.10.4]
+      sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n                                   <- flip   x=-1 in (q;q)_n  [parent 2.10.5]
+      sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n                                           <- remove x=0 in (q;q)_n  [parent 2.10.5]
+      sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                               <- flip   x=-1 in (q;q)_n  [parent 2.10.6]
+      sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}                                       <- remove x=0 in (q;q)_n  [parent 2.10.6]
+      sum q^((6 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                        <- half   half-shift  [parent 2.10.6]
+      sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n                    <- flip   x=-1 in (-q;q^2)_n  [parent 2.12.2]
+      sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n                 <- flip   x=-1 in (q;q)_{2n+1}  [parent 2.12.2]
+      sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}          <- half   half-shift  [parent 2.12.2]
+      sum q^((2 n^2 +4 n)/2) 1 / (q;q)_n                                             <- remove x=0 in (q;q^2)_{n+1}  [parent 2.14.1]
+      sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                       <- half   half-shift  [parent 2.14.1]
+      sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}                        <- half   half-shift  [parent 2.14.2]
+      sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}                     <- half   half-shift  [parent 2.20.1]
+      sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}                      <- half   half-shift  [parent 2.20.5]
+      sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n                 <- flip   x=-1 in (q^2;q^2)_{2n}  [parent 2.24.2]
+      sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n                                            <- remove x=0 in (q^2;q^2)_{2n}  [parent 2.24.2]
+      sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q;q^2)_n                                 <- remove x=0 in (q^2;q^2)_{2n}  [parent 2.36.6]
+      sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n                    <- remove x=0 in (q;q^2)_n  [parent 2.36.6]
+      sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}         <- half   half-shift  [parent 3.21.2]
+      sum q^((2 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}         <- half   half-shift  [parent 3.21.3]
+      sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n                   <- root   x=exp(pi i/3) in (q^2;q^2)_n^2  [parent 2.1.10(-q)]
+      sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n                      <- flip   x=-1 in (q;q)_{2n}  [parent 2.3.6(-q)]
+      sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n                                     <- remove x=0 in (q;q)_{2n+1}  [parent 2.4.7(-q)]
+      sum q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                                         <- remove x=0 in (-q;q^2)_n  [parent 2.5.5(-q)]
+      sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n                               <- flip   x=-1 in (q^4;q^4)_n  [parent 2.5.5(-q)]
+      sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n                                           <- remove x=0 in (q^4;q^4)_n  [parent 2.5.5(-q)]
+      sum q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                                         <- remove x=0 in (-q;q^2)_n  [parent 2.5.7(-q)]
+      sum q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n                                           <- remove x=0 in (q^4;q^4)_n  [parent 2.5.7(-q)]
+      sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                                 <- flip   x=-1 in (q^4;q^4)_n  [parent 2.5.8(-q)]
+      sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                                 <- flip   x=-1 in (q^4;q^4)_n  [parent 2.5.9(-q)]
+      sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (q^4;q^4)_n                         <- flip   x=-1 in (-q;q^2)_n  [parent 2.6.2(-q)]
+      sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n                         <- flip   x=-1 in (q^4;q^4)_n  [parent 2.6.2(-q)]
+      sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(q^4;q^4)_{n+1}(-q^2;q^4)_{n+1}     <- half   half-shift  [parent 2.7.1(-q)]
+      sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n                               <- remove x=0 in (q^2;q^2)_n  [parent 2.7.2(-q)]
+      sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n           <- flip   x=-1 in (-q;q^2)_n  [parent 2.12.2(-q)]
+      sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n            <- flip   x=-1 in (q;q)_{2n+1}  [parent 2.12.2(-q)]
+      sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n           <- flip   x=-1 in (q^2;q^2)_{2n}  [parent 2.24.2(-q)]
+      sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n                                      <- remove x=0 in (q^2;q^2)_{2n}  [parent 2.24.2(-q)]
+      sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (-q;q^2)_n                               <- remove x=0 in (q^2;q^2)_{2n}  [parent 2.36.6(-q)]
+      sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n                   <- remove x=0 in (q;q^2)_n  [parent 2.36.6(-q)]
+      sum q^((8 n^2 +8 n)/2) (-q^12;q^12)_n / (q^8;q^8)_n(q^4;q^8)_{n+1}(-q^4;q^4)_n <- half   half-shift  [parent 2.36.6(-q)]
+
+== SECONDARY candidate set (parents attributed to Euler or Rogers only) ==
+  parents 39, distinct neighbours 144, class-M candidates 66   (generator log: 39 / 144 / 66)  -> agrees
+  candidates that are one of the letter's 17 functions (up to constant, scalar, power of q, q -> -q, q -> q^2): 14 series, 13 distinct functions
+      F0 (5th), F0 (7th), F1 (5th), F1 (7th), F2 (7th), chi (3rd), f (3rd), f0 (5th), f1 (5th), phi (3rd), psi (3rd) x2, psi0 (5th), psi1 (5th)
+  candidates that are another named function of the library: 13 series, 10 distinct functions, by where the function is documented:
+      lost notebook:    7 series: X (10th), chi (10th), phi (10th), psi (10th), rho (6th), sigma (6th) x2
+      Watson 1936:      2 series: nu (3rd), omega (3rd)
+      after Ramanujan:  4 series: Andrews 2012 (1.14) x2, companion q^(2n^2+2n)/(-q;q)_{2n+1} x2
+  candidates with no label: 39   (no label means 'not in this library', NOT 'new')
+  share of candidates carrying a label: 27 of 66 = 41%;  share that are letter functions: 14 of 66 = 21%
+  unlabelled candidates by operation (a candidate reachable in two ways counted twice): {'root': 1, 'remove': 15, 'flip': 9, 'half': 14}
+
+  total 3s
