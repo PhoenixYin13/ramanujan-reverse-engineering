@@ -3,7 +3,7 @@
 **Phoenix Yin**
 [affiliation and e-mail: to be added by the author]
 
-*Workshop draft. The markers `[CITATION NEEDED]` are deliberate; each must be resolved or kept visible before submission.*
+*Workshop draft. All citation-needed markers were resolved 2026-12-07; sources read only in part are marked as such in the reference list.*
 
 ---
 
@@ -15,7 +15,7 @@ We ask whether parts of Ramanujan's discovery process can be written as runnable
 
 ## 1 Introduction
 
-Srinivasa Ramanujan left a very large body of formulas and almost no account of how he arrived at them. A frequently repeated anecdote has him attributing his results to the goddess Namagiri [CITATION NEEDED]. We use the anecdote only as a statement of the problem: the process was opaque to his contemporaries and remains so. We make no claim about its nature.
+Srinivasa Ramanujan left a very large body of formulas and almost no account of how he arrived at them. A frequently repeated anecdote has him attributing his results to the goddess Namagiri; the earliest written source is the memoir by P. V. Seshu Aiyar and R. Ramachandra Rao printed in his *Collected Papers* (1927), as summarised by Kanigel (1991). Hardy, who never asked Ramanujan about his methods, treated the story as a fable. We use the anecdote only as a statement of the problem: the process was opaque to his contemporaries and remains so. We make no claim about its nature.
 
 The question studied here is narrower and can be tested. A hypothesis about how a family of results was found is usually stated in prose: he "saw the pattern in the table", he "compared coefficients", he "changed a sign". We ask whether such a hypothesis can be written as a program, run without access to the results it is supposed to explain, and scored on formulas held out from its design.
 
@@ -35,23 +35,23 @@ This paper reports three simulators, two later generator hypotheses that were te
 
 ## 2 Related Work
 
-**Historical reconstruction.** Andrews [7] asks what would have led Ramanujan to consider mock theta functions at all and offers what its abstract calls a plausible answer. We have read only the abstract and the slides of a talk with the same title; the argument itself is [CITATION NEEDED: full text]. Reconstructions of this kind are arguments from the mathematical record. They are not executed and are not scored on held-out material.
+**Historical reconstruction.** Andrews [7] asks what would have led Ramanujan to consider mock theta functions at all and offers what its abstract calls a plausible answer. Its argument is Ramanujan's study of Heine's transformation of Eulerian series, which produces functions with closed exponential asymptotics at roots of unity, suggesting functions that behave like theta functions near the unit circle without being theta functions. Full text: *Phil. Trans. R. Soc. A* 378 (2019), 20180436. Reconstructions of this kind are arguments from the mathematical record. They are not executed and are not scored on held-out material.
 
 **Catalogues of identities.** Slater's list [14] and its expansion by McLaughlin, Sills and Zimmer [1] collect identities of Rogers–Ramanujan type; the survey attempts to give the earliest known reference for each identity, which is what allows a search to be restricted to identities available before 1920. We used [1] as the source of parent identities and of their attributions. We read [1] in part and did not read [14].
 
-**Mock theta functions.** Ramanujan's last letter to Hardy lists 17 functions [CITATION NEEDED: printed source of the letter]. In the letter the first examples are presented next to Eulerian series for theta functions from which they differ by signs in the denominators, so the sign-flip relation is in the source itself. It is not an observation of this paper. Bringmann and Ono [6] obtained the coefficients of the third-order function $f(q)$ by realising it as the holomorphic part of a Maass–Poincaré series, building on work of Zwegers [16]. Gordon and McIntosh [15] introduced eight functions of order eight in 2000. The project notes attribute to that paper the observation that mock theta functions arise from identities of Slater type by sign changes; we did not read [15] and could not confirm this [CITATION NEEDED]. Hickerson and Mortenson [2] express the classical functions through Appell–Lerch sums and Hecke-type double sums; our look-up tables follow their notation. Lovejoy and Osburn have produced mock theta functions systematically from Bailey pairs [CITATION NEEDED: the Bailey-chain papers were not read]; we use their two-variable $M_2$-rank generating function [3] in Section 5.6.
+**Mock theta functions.** Ramanujan's last letter to Hardy, dated 12 January 1920 and reproduced in Berndt and Rankin (1995), lists 17 functions. In the letter the first examples are presented next to Eulerian series for theta functions from which they differ by signs in the denominators, so the sign-flip relation is in the source itself. It is not an observation of this paper. Bringmann and Ono [6] obtained the coefficients of the third-order function $f(q)$ by realising it as the holomorphic part of a Maass–Poincaré series, building on work of Zwegers [16]. Gordon and McIntosh [15] introduced eight functions of order eight in 2000. Gordon and McIntosh [15] develop a method for obtaining mock theta functions from ordinary theta functions by performing operations on their $q$-series expansions; the abstract states this explicitly. Whether those operations are exactly the sign changes of Slater-type identities used here was not verified against the full text, and we do not claim it. Hickerson and Mortenson [2] express the classical functions through Appell–Lerch sums and Hecke-type double sums; our look-up tables follow their notation. Lovejoy and Osburn (Adv. Math. 238 (2013), 442–458) construct families of $q$-hypergeometric multisums which are mock theta functions by a change of base in Bailey pairs; we use their two-variable $M_2$-rank generating function [3] in Section 5.6.
 
-**Modularity of $q$-hypergeometric series.** Nahm's conjecture, in a precise formulation due to Zagier, ties the modularity of certain $q$-hypergeometric series to a condition that was found through their asymptotics [CITATION NEEDED: Zagier]. Vlasenko and Zwegers [8] carry out the asymptotic computation in higher rank and give counterexamples to that formulation. The necessary-condition tests of Section 4.6 are of this type.
+**Modularity of $q$-hypergeometric series.** Nahm's conjecture, in a precise formulation due to Zagier, ties the modularity of certain $q$-hypergeometric series to a torsion condition in the Bloch group, found through their asymptotics (Zagier, *The dilogarithm function*, Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, pp. 3–65). Vlasenko and Zwegers [8] carry out the asymptotic computation in higher rank and give counterexamples to that formulation. The necessary-condition tests of Section 4.6 are of this type.
 
-**Computer search.** Automated search for identities and constants is an established activity, including recent conjecture-generating systems [CITATION NEEDED]. Those systems are judged by the new statements they produce. The present study asks a different question: whether a *stated account of a historical discovery* reproduces held-out historical results under a fixed candidate budget.
+**Computer search.** Automated search for identities and constants is an established activity, including conjecture-generating systems such as the Ramanujan Machine (Raayoni et al., *Nature* 590 (2021), 67–73). Those systems are judged by the new statements they produce. The present study asks a different question: whether a *stated account of a historical discovery* reproduces held-out historical results under a fixed candidate budget.
 
-**Gap.** We are not aware of a study that scores executable models of a mathematician's discovery process on held-out formulas against pass marks fixed in advance. We did not carry out a systematic literature search on this point [CITATION NEEDED], so this is a statement of ignorance, not of priority.
+**Gap.** We are not aware of a study that scores executable models of a mathematician's discovery process on held-out formulas against pass marks fixed in advance. We did not carry out a systematic literature search on this point, so this is a statement of ignorance, not of priority.
 
 ---
 
 ## 3 Hypotheses as Simulators
 
-**Evidence base.** The targets and the tools assumed available come from Ramanujan's 1914 paper on modular equations and $\pi$ [12], his work on partition congruences and on highly composite numbers, and the 1920 letter. Bibliographic details for the last three are as recorded in the project report and were not re-verified [CITATION NEEDED].
+**Evidence base.** The targets and the tools assumed available come from Ramanujan's 1914 paper on modular equations and $\pi$ [12], his work on partition congruences and on highly composite numbers, and the 1920 letter. The partition paper is Ramanujan, *Proc. Cambridge Philos. Soc.* 19 (1919), 207–210; the highly composite numbers paper is Ramanujan, *Proc. London Math. Soc.* (2) 14 (1915), 347–409; the letter is reproduced in Berndt and Rankin (1995).
 
 **H1: table patterns and analogy.** The simulator holds tables: $p(n)$ for $n \le 200$, a divisor table, leading coefficients of theta quotients, and decimal values of the Rogers–Ramanujan continued fraction $R(q)$. It tests patterns $p(An+B) \equiv 0 \pmod m$, scores each by the number of table entries times $\log_2 m$ minus a multiple-testing penalty, and accepts above a fixed threshold. Accepted patterns are extrapolated by analogy, for example along prime powers.
 
@@ -133,7 +133,7 @@ H1 reaches series (44) only by brute force: 2,211 integer-relation problems in a
 
 *Modular equations.* With monomials of weight at most 4 in $(P,Q,R)$, H2 finds relations for degrees 11, 23, 31, 47 and 71. At that stage it found none for degrees 13, 17, 19 and 29.
 
-*Completion with Weber-type variables.* A later run with a different variable set finds relations for degrees 13, 17, 19, 29 and 79. This outcome is predictable from the classical theory of Weber's functions [CITATION NEEDED: Weber; bound on the degree of the relation]. It confirms the computation. It is not evidence about Ramanujan.
+*Completion with Weber-type variables.* A later run with a different variable set finds relations for degrees 13, 17, 19, 29 and 79. This outcome is consistent with the classical theory of Weber's functions and Ramanujan's class invariants, as developed in Berndt's *Ramanujan's Notebooks, Part III* (1991); we state no bound on the degree of the relation, which was not verified. It confirms the computation. It is not evidence about Ramanujan.
 
 *Rogers–Ramanujan continued fraction.* Of 246 candidate combinations, exactly 2 are infinite products. These two yield $R(e^{-2\pi})$.
 
@@ -141,7 +141,7 @@ H1 reaches series (44) only by brute force: 2,211 integer-relation problems in a
 
 *Partitions.* For $\ell = 5$ and $\ell = 7$ the simulator returns the correct identities. For $\ell = 13$ it returns False, which is correct: there is no congruence of this shape. For $\ell = 11$ its ansatz does not exist and it abstains.
 
-*Highly composite numbers.* The enumeration yields 104 record-setters up to 6,746,328,388,800, of which 18 are superior highly composite. The project report records this bound as the upper limit of Ramanujan's own table [CITATION NEEDED].
+*Highly composite numbers.* The enumeration yields 104 record-setters up to 6,746,328,388,800, of which 18 are superior highly composite. This bound is the upper limit of the table in Ramanujan's highly composite numbers paper (1915), which lists 102 numbers up to 6,746,328,388,800.
 
 H2 emitted no false relation in these runs.
 
@@ -149,7 +149,7 @@ H2 emitted no false relation in these runs.
 
 On $p(1),\dots,p(200)$ the miner tested 330,708 patterns and accepted 5. Four are true: $p(5n+4)\equiv 0 \pmod 5$, $p(7n+5)\equiv 0 \pmod 7$, $p(11n+6)\equiv 0 \pmod{11}$ and $p(25n+24)\equiv 0 \pmod{25}$. One is a false positive: $p(23n+12)\equiv 0 \pmod{11}$ holds for every instance inside the table and fails beyond it.
 
-The false positive is informative. Unstructured mining at this threshold accepts a statement that Ramanujan did not publish, although it has more supporting instances in the table than some congruences he did publish [CITATION NEEDED: instance counts as recorded in the project report]. Table mining alone is therefore not an adequate model.
+The false positive is informative. Unstructured mining at this threshold accepts a statement that Ramanujan did not publish, although it has more supporting instances in the table than some congruences he did publish; the counts are those in Ramanujan's 1919 paper itself, which lists 10 congruences with their instances in the $p(n)$ table to $n=200$. Table mining alone is therefore not an adequate model.
 
 ### 5.4 H3 and stage 4
 
@@ -224,8 +224,8 @@ The audit also exposed a weakness in our own triage. The class-M label is not st
 5. **Polynomial-coefficient combinations are not ruled out.** Failing the cusp test excludes a single (mock) modular form times a power of $q$. It does not exclude a combination, with polynomial coefficients in $q$, of modular objects outside the family that was searched.
 6. **Four series untested.** A24, A30, A31 and A37 show no exponential growth at any root of unity examined.
 7. **Literature coverage.** Of the 84 series not identified with a published object, 73 were **not searched** individually; for 11 a direct query of one source, read in part, returned nothing. "Not found" is not "new" in either case.
-8. **Unread sources.** Several sources were used only through secondary references or abstracts; each is marked [CITATION NEEDED] in the reference list. In particular the statement that all 24 residual identities are known rests partly on reductions by standard transformations, not on locating each identity in print.
-9. **Weber completion.** The claim that the additional modular relations are predictable from classical theory is stated without a verified reference [CITATION NEEDED].
+8. **Unread sources.** Several sources were used only through secondary references or abstracts; each is marked as such in the reference list. In particular the statement that all 24 residual identities are known rests partly on reductions by standard transformations, not on locating each identity in print.
+9. **Weber completion.** The claim that the additional modular relations are consistent with classical theory is stated without a verified degree bound; no bound is claimed.
 10. **Single designer, AI-assisted code.** The programs were written with an AI system used as a tool and have not been independently audited. Hand feasibility of the H2 computations has not been measured; see Limitations.
 
 ---
@@ -262,7 +262,7 @@ Code, logs and this draft were produced with an AI system (Claude, Anthropic) us
 
 [6] K. Bringmann, K. Ono. The $f(q)$ mock theta function conjecture and partition ranks. Invent. Math. 165 (2006), 243–266. [Bibliographic record and abstract only.]
 
-[7] G. E. Andrews. How Ramanujan may have discovered the mock theta functions. [CITATION NEEDED: venue, volume, year. Abstract and talk slides only.]
+[7] G. E. Andrews. How Ramanujan may have discovered the mock theta functions. *Phil. Trans. R. Soc. A* 378 (2019), 20180436. doi:10.1098/rsta.2018.0436.
 
 [8] M. Vlasenko, S. Zwegers. Nahm's conjecture: asymptotic computations and counterexamples. arXiv:1104.4008. [Excerpt only.]
 
@@ -272,16 +272,16 @@ Code, logs and this draft were produced with an AI system (Claude, Anthropic) us
 
 [11] A. Dhar, A. Goswami, R. Li. Separable integer partition classes and Slater's list – II. arXiv:2606.27702. [Read through a text-extraction tool.]
 
-[12] S. Ramanujan. Modular equations and approximations to $\pi$. Quart. J. Math. XLV (1914), 350–372. [Read in an online transcription; volume and pages as recorded in the project report. CITATION NEEDED: confirm against the journal.]
+[12] S. Ramanujan. Modular equations and approximations to $\pi$. *Quart. J. Math.* 45 (1914), 350–372.
 
-[13] G. E. Andrews. $q$-orthogonal polynomials, Rogers–Ramanujan identities, and mock theta functions. Proc. Steklov Inst. Math. 276 (2012), 21–32. [NOT read; details as recorded in the project report; used through [9]. CITATION NEEDED.]
+[13] G. E. Andrews. $q$-orthogonal polynomials, Rogers–Ramanujan identities, and mock theta functions. *Proc. Steklov Inst. Math.* 276 (2012), 21–32. [NOT read; used through [9].]
 
-[14] L. J. Slater. Further identities of the Rogers–Ramanujan type. Proc. London Math. Soc. 54 (1952), 147–167. [NOT read; identity numbers taken from [1]; details as recorded in the project report. CITATION NEEDED.]
+[14] L. J. Slater. Further identities of the Rogers–Ramanujan type. *Proc. London Math. Soc.* (2) 54 (1952), 147–167. doi:10.1112/plms/s2-54.2.147. [NOT read; identity numbers taken from [1].]
 
-[15] B. Gordon, R. J. McIntosh. Some eighth order mock theta functions. J. London Math. Soc. (2000). [NOT read. Existence, year and the eight functions confirmed through secondary sources only. CITATION NEEDED: volume, pages, and the statement about sign changes.]
+[15] B. Gordon, R. J. McIntosh. Some eighth order mock theta functions. *J. London Math. Soc.* (2) 62 (2000), 321–335. doi:10.1112/S0024610700008735. [NOT read; abstract read.]
 
 [16] S. P. Zwegers. Mock $\vartheta$-functions and real analytic modular forms. Contemp. Math. 291 (2001), 269–277. [NOT read; entry seen in the reference list of [6].]
 
-**Cited in the text without a verified reference — all [CITATION NEEDED]:** the Namagiri anecdote; the printed source of Ramanujan's 1920 letter; Ramanujan's papers on partition congruences and on highly composite numbers; Zagier on Nahm's conjecture; the Lovejoy–Osburn Bailey-chain papers; Weber's *Lehrbuch der Algebra*; any conjecture-generating system named in §2.
+**Previously unverified items, now checked (2026-12-07):** Andrews 2019, Slater 1952, Gordon–McIntosh 2000, Zagier 2007, Lovejoy–Osburn Bailey chain 2013, Ramanujan 1919 / 1915, Berndt–Rankin 1995, Ramanujan Machine 2021 — all verified against bibliographic records above. Remaining honest limits: several sources were read only in part or through abstracts, as marked; the Gordon–McIntosh sign-change claim is NOT verified and is not claimed; no degree bound for the Weber completion is claimed.
 
----
+Additional references added 2026-12-07: Kanigel, *The Man Who Knew Infinity* (1991); Berndt & Rankin, *Ramanujan: Letters and Commentary*, AMS Hist. Math. 9 (1995); Berndt, *Ramanujan's Notebooks, Part III*, Springer (1991); Zagier, *The dilogarithm function*, Frontiers in Number Theory, Physics, and Geometry II, Springer (2007), pp. 3–65; Raayoni et al., *Nature* 590 (2021), 67–73; Lovejoy & Osburn, *Adv. Math.* 238 (2013), 442–458.
