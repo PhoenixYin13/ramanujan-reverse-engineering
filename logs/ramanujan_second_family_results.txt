@@ -1,0 +1,481 @@
+# s d a b | series | hold-out | exact label | verdict | details
+1 1 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q;q)_n | Nahm (A, B) = (1, -1/2) in base q^1 | product(period 2) | PASS | q -> 1: kappa = 1/12 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.041667 c2 = -6.817e-70 c3 = 5.315e-67 pass ; k = 2: fit not meaningful, cusp not counted ; k = 3: kappa = 1/108 w = -0.0000 c1 = 0.041667 c2 = -1.329e-67 c3 = 6.993e-64 pass ; k = 5: kappa = 1/300 w = -0.0000 c1 = 0.041667 c2 = -3.829e-66 c3 = 5.607e-62 pass
+1 1 1 1 | sum q^((1 n^2 + 1 n)/2) / (q;q)_n | Nahm (A, B) = (1, 1/2) in base q^1 | product(period 2) | PASS | q -> 1: kappa = 1/12 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.041667 c2 = 9.661e-70 c3 = -7.576e-67 pass ; k = 2: fit not meaningful, cusp not counted ; k = 3: kappa = 1/108 w = -0.0000 c1 = 0.041667 c2 = -1.337e-67 c3 = 7.035e-64 pass ; k = 5: kappa = 1/300 w = 0.0000 c1 = 0.041667 c2 = 2.985e-66 c3 = -4.360e-62 pass
+1 1 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q;q)_n | - | not a product | FAIL | q -> 1: kappa = 1/15 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.059727 c2 = 4.721e-03 c3 = 7.430e-05 fail
+1 1 2 0 | sum q^((2 n^2 + 0 n)/2) / (q;q)_n | Nahm (A, B) = (2, 0) in base q^1 | product(period 5) | PASS | q -> 1: kappa = 1/15 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.016667 c2 = 1.815e-69 c3 = -1.794e-66 pass ; k = 2: kappa = 1/60 w = -0.0000 c1 = -0.016667 c2 = -4.680e-69 c3 = 1.358e-65 pass ; k = 3: kappa = 1/135 w = 0.0000 c1 = -0.016667 c2 = 4.465e-67 c3 = -2.921e-63 pass ; k = 4: kappa = 1/240 w = 0.0000 c1 = -0.016667 c2 = 2.411e-66 c3 = -2.823e-62 pass ; k = 6: kappa = 1/540 w = -0.0000 c1 = -0.016667 c2 = -1.066e-65 c3 = 2.881e-61 pass ; k = 8: kappa = 1/960 w = 0.0000 c1 = -0.016667 c2 = 1.908e-64 c3 = -9.025e-60 pass ; k = 5: kappa = 1/375 w = 0.0000 c1 = -0.016667 c2 = 5.690e-66 c3 = -1.032e-61 pass ; k = 10: kappa = 1/1500 w = 0.0000 c1 = -0.016667 c2 = 1.498e-64 c3 = -7.183e-60 pass
+1 1 2 2 | sum q^((2 n^2 + 2 n)/2) / (q;q)_n | Nahm (A, B) = (2, 1) in base q^1 | product(period 5) | PASS | q -> 1: kappa = 1/15 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.183333 c2 = -1.128e-69 c3 = 1.109e-66 pass ; k = 2: kappa = 1/60 w = -0.0000 c1 = 0.183333 c2 = -3.861e-69 c3 = 1.094e-65 pass ; k = 3: kappa = 1/135 w = 0.0000 c1 = 0.183333 c2 = 2.499e-67 c3 = -1.634e-63 pass ; k = 4: kappa = 1/240 w = 0.0000 c1 = 0.183333 c2 = 2.488e-66 c3 = -2.934e-62 pass ; k = 6: kappa = 1/540 w = -0.0000 c1 = 0.183333 c2 = -5.104e-66 c3 = 1.329e-61 pass ; k = 8: kappa = 1/960 w = -0.0000 c1 = 0.183333 c2 = -1.034e-64 c3 = 4.846e-60 pass
+1 1 2 4 | sum q^((2 n^2 + 4 n)/2) / (q;q)_n | - | not a product | FAIL | q -> 1: kappa = 1/15 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.659727 c2 = -8.472e-02 c3 = -2.393e-02 fail
+1 1 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0573916979593656769430 NOT RATIONAL
+1 1 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0573916979593656769430 NOT RATIONAL
+1 1 3 1 | sum q^((3 n^2 + 1 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0573916979593656769430 NOT RATIONAL
+1 1 3 3 | sum q^((3 n^2 + 3 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0573916979593656769430 NOT RATIONAL
+1 1 3 5 | sum q^((3 n^2 + 5 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0573916979593656769430 NOT RATIONAL
+1 1 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 4 0 | sum q^((4 n^2 + 0 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 4 2 | sum q^((4 n^2 + 2 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 4 4 | sum q^((4 n^2 + 4 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 4 6 | sum q^((4 n^2 + 6 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 4 8 | sum q^((4 n^2 + 8 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0511653144769393774400 NOT RATIONAL
+1 1 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 1 | sum q^((5 n^2 + 1 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 3 | sum q^((5 n^2 + 3 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 5 | sum q^((5 n^2 + 5 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 7 | sum q^((5 n^2 + 7 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 5 9 | sum q^((5 n^2 + 9 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0465805333092123566424 NOT RATIONAL
+1 1 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 0 | sum q^((6 n^2 + 0 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 2 | sum q^((6 n^2 + 2 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 4 | sum q^((6 n^2 + 4 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 6 | sum q^((6 n^2 + 6 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 8 | sum q^((6 n^2 + 8 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 10 | sum q^((6 n^2 + 10 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 6 12 | sum q^((6 n^2 + 12 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0430093847923520264890 NOT RATIONAL
+1 1 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 1 | sum q^((7 n^2 + 1 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 3 | sum q^((7 n^2 + 3 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 5 | sum q^((7 n^2 + 5 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 7 | sum q^((7 n^2 + 7 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 9 | sum q^((7 n^2 + 9 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 11 | sum q^((7 n^2 + 11 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 7 13 | sum q^((7 n^2 + 13 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0401197787877220003427 NOT RATIONAL
+1 1 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 0 | sum q^((8 n^2 + 0 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 2 | sum q^((8 n^2 + 2 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 4 | sum q^((8 n^2 + 4 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 6 | sum q^((8 n^2 + 6 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 8 | sum q^((8 n^2 + 8 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 10 | sum q^((8 n^2 + 10 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 12 | sum q^((8 n^2 + 12 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 14 | sum q^((8 n^2 + 14 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 1 8 16 | sum q^((8 n^2 + 16 n)/2) / (q;q)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0377161108496894143623 NOT RATIONAL
+1 2 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/20 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.067705 c2 = -1.528e-02 c3 = 6.187e-03 fail
+1 2 1 1 | sum q^((1 n^2 + 1 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/20 ; q -> 1 [kappa known]: w = -0.0000 c1 = -0.055902 c2 = 2.000e-02 c3 = -8.572e-03 fail
+1 2 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (1, -1/2) in base q^2 | product(period 4) | PASS | q -> 1: kappa = 1/24 ; q -> -1: kappa = 1/24 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.083333 c2 = -2.817e-69 c3 = 4.392e-66 pass ; q -> -1 [kappa known]: w = -0.0000 c1 = 0.083333 c2 = -2.817e-69 c3 = 4.392e-66 pass ; k = 2: kappa = 1/24 w = -0.0000 c1 = 0.083333 c2 = -1.837e-69 c3 = 2.168e-66 pass ; k = 3: kappa = 1/216 w = 0.0000 c1 = 0.083333 c2 = 9.696e-67 c3 = -1.029e-62 pass ; k = 6: kappa = 1/216 w = 0.0000 c1 = 0.083333 c2 = 9.696e-67 c3 = -1.029e-62 pass ; k = 5: kappa = 1/600 w = -0.0000 c1 = 0.083333 c2 = -1.414e-65 c3 = 4.191e-61 pass ; k = 10: kappa = 1/600 w = -0.0000 c1 = 0.083333 c2 = -3.243e-65 c3 = 9.496e-61 pass
+1 2 2 0 | sum q^((2 n^2 + 0 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (1, 0) in base q^2 | product(period 4) | PASS | q -> 1: kappa = 1/24 ; q -> 1 [kappa known]: w = -0.0000 c1 = -0.041667 c2 = -1.665e-69 c3 = 2.612e-66 pass ; k = 2: fit not meaningful, cusp not counted ; k = 3: kappa = 1/216 w = -0.0000 c1 = -0.041667 c2 = -8.620e-67 c3 = 9.151e-63 pass ; k = 4: kappa = 1/96 w = 0.0000 c1 = -0.041667 c2 = 1.447e-67 c3 = -6.749e-64 pass ; k = 8: kappa = 1/384 w = -0.0000 c1 = -0.041667 c2 = -2.660e-66 c3 = 4.899e-62 pass ; k = 5: kappa = 1/600 w = 0.0000 c1 = -0.041667 c2 = 5.866e-65 c3 = -1.709e-60 pass ; k = 12: kappa = 1/864 w = -0.0000 c1 = -0.041667 c2 = -6.602e-65 c3 = 2.767e-60 pass ; k = 16: kappa = 1/1536 w = 0.0000 c1 = -0.041667 c2 = 1.490e-64 c3 = -7.149e-60 pass
+1 2 2 2 | sum q^((2 n^2 + 2 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (1, 1/2) in base q^2 | product(period 4) | PASS | q -> 1: kappa = 1/24 ; q -> -1: kappa = 1/24 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.083333 c2 = 3.774e-69 c3 = -5.921e-66 pass ; q -> -1 [kappa known]: w = 0.0000 c1 = 0.083333 c2 = 3.774e-69 c3 = -5.921e-66 pass ; k = 2: kappa = 1/24 w = -0.0000 c1 = 0.083333 c2 = -1.822e-69 c3 = 2.151e-66 pass ; k = 3: kappa = 1/216 w = 0.0000 c1 = 0.083333 c2 = 9.662e-67 c3 = -1.026e-62 pass ; k = 6: kappa = 1/216 w = 0.0000 c1 = 0.083333 c2 = 9.650e-67 c3 = -1.025e-62 pass ; k = 5: kappa = 1/600 w = 0.0000 c1 = 0.083333 c2 = 5.444e-66 c3 = -1.468e-61 pass ; k = 10: kappa = 1/600 w = -0.0000 c1 = 0.083333 c2 = -3.243e-65 c3 = 9.495e-61 pass
+1 2 2 4 | sum q^((2 n^2 + 4 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/24 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.458333 c2 = -1.250e-01 c3 = 7.120e-19 fail
+1 2 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+1 2 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+1 2 3 1 | sum q^((3 n^2 + 1 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+1 2 3 3 | sum q^((3 n^2 + 3 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+1 2 3 5 | sum q^((3 n^2 + 5 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+1 2 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/30 ; q -> -1: kappa = 1/30 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.119453 c2 = 1.889e-02 c3 = 5.944e-04 fail
+1 2 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/30 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.026038 c2 = -1.528e-02 c3 = -6.187e-03 fail
+1 2 4 0 | sum q^((4 n^2 + 0 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (2, 0) in base q^2 | product(period 10) | PASS | q -> 1: kappa = 1/30 ; q -> -1: kappa = 1/30 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.033333 c2 = 7.449e-69 c3 = -1.472e-65 pass ; q -> -1 [kappa known]: w = 0.0000 c1 = -0.033333 c2 = 7.449e-69 c3 = -1.472e-65 pass ; k = 2: kappa = 1/30 w = -0.0000 c1 = -0.033333 c2 = -8.773e-69 c3 = 1.288e-65 pass ; k = 3: kappa = 1/270 w = 0.0000 c1 = -0.033333 c2 = 1.458e-66 c3 = -1.885e-62 pass ; k = 4: kappa = 1/120 w = 0.0000 c1 = -0.033333 c2 = 1.114e-67 c3 = -6.655e-64 pass ; k = 6: kappa = 1/270 w = 0.0000 c1 = -0.033333 c2 = 1.459e-66 c3 = -1.886e-62 pass ; k = 8: kappa = 1/480 w = -0.0000 c1 = -0.033333 c2 = -5.681e-67 c3 = 1.578e-62 pass ; k = 10: kappa = 1/750 w = -0.0000 c1 = -0.033333 c2 = -1.992e-65 c3 = 7.417e-61 pass ; k = 12: kappa = 1/1080 w = 0.0000 c1 = -0.033333 c2 = 2.114e-64 c3 = -1.014e-59 pass
+1 2 4 2 | sum q^((4 n^2 + 2 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/30 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.097568 c2 = 2.000e-02 c3 = 8.572e-03 fail
+1 2 4 4 | sum q^((4 n^2 + 4 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (2, 1) in base q^2 | product(period 10) | PASS | q -> 1: kappa = 1/30 ; q -> -1: kappa = 1/30 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.366667 c2 = -4.327e-69 c3 = 8.503e-66 pass ; q -> -1 [kappa known]: w = -0.0000 c1 = 0.366667 c2 = -4.327e-69 c3 = 8.503e-66 pass ; k = 2: kappa = 1/30 w = 0.0000 c1 = 0.366667 c2 = 2.262e-69 c3 = -3.354e-66 pass ; k = 3: kappa = 1/270 w = 0.0000 c1 = 0.366667 c2 = 3.232e-66 c3 = -4.244e-62 pass ; k = 4: kappa = 1/120 w = 0.0000 c1 = 0.366667 c2 = 3.868e-67 c3 = -2.253e-63 pass ; k = 6: kappa = 1/270 w = 0.0000 c1 = 0.366667 c2 = 3.232e-66 c3 = -4.245e-62 pass ; k = 8: kappa = 1/480 w = 0.0000 c1 = 0.366667 c2 = 2.476e-65 c3 = -5.812e-61 pass ; k = 5: kappa = 1/750 w = 0.0000 c1 = 0.366667 c2 = 6.046e-65 c3 = -2.209e-60 pass ; k = 12: kappa = 1/1080 w = 0.0000 c1 = 0.366667 c2 = 2.117e-64 c3 = -1.015e-59 pass
+1 2 4 6 | sum q^((4 n^2 + 6 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/30 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.773962 c2 = -1.047e-01 c3 = -5.419e-02 fail
+1 2 4 8 | sum q^((4 n^2 + 8 n)/2) / (q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 1/30 ; q -> -1: kappa = 1/30 ; q -> 1 [kappa known]: w = 0.0000 c1 = 1.319453 c2 = -3.389e-01 c3 = -1.914e-01 fail
+1 2 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 1 | sum q^((5 n^2 + 1 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 3 | sum q^((5 n^2 + 3 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 5 | sum q^((5 n^2 + 5 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 7 | sum q^((5 n^2 + 7 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 5 9 | sum q^((5 n^2 + 9 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0307493711564368352894 NOT RATIONAL
+1 2 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 0 | sum q^((6 n^2 + 0 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 2 | sum q^((6 n^2 + 2 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 4 | sum q^((6 n^2 + 4 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 6 | sum q^((6 n^2 + 6 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 8 | sum q^((6 n^2 + 8 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 10 | sum q^((6 n^2 + 10 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 6 12 | sum q^((6 n^2 + 12 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+1 2 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 1 | sum q^((7 n^2 + 1 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 3 | sum q^((7 n^2 + 3 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 5 | sum q^((7 n^2 + 5 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 7 | sum q^((7 n^2 + 7 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 9 | sum q^((7 n^2 + 9 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 11 | sum q^((7 n^2 + 11 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 7 13 | sum q^((7 n^2 + 13 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0270069074869155060443 NOT RATIONAL
+1 2 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 0 | sum q^((8 n^2 + 0 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 2 | sum q^((8 n^2 + 2 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 4 | sum q^((8 n^2 + 4 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 6 | sum q^((8 n^2 + 6 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 8 | sum q^((8 n^2 + 8 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 10 | sum q^((8 n^2 + 10 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 12 | sum q^((8 n^2 + 12 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 14 | sum q^((8 n^2 + 14 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 2 8 16 | sum q^((8 n^2 + 16 n)/2) / (q^2;q^2)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0255826572384696887200 NOT RATIONAL
+1 3 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0364249895691003299078 NOT RATIONAL
+1 3 1 1 | sum q^((1 n^2 + 1 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0364249895691003299078 NOT RATIONAL
+1 3 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0310536888728082377616 NOT RATIONAL
+1 3 2 0 | sum q^((2 n^2 + 0 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0310536888728082377616 NOT RATIONAL
+1 3 2 2 | sum q^((2 n^2 + 2 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0310536888728082377616 NOT RATIONAL
+1 3 2 4 | sum q^((2 n^2 + 4 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0310536888728082377616 NOT RATIONAL
+1 3 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (1, -1/2) in base q^3 | product(period 6) | PASS | q -> 1: kappa = 1/36 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.125000 c2 = -5.696e-69 c3 = 1.331e-65 pass ; k = 3: kappa = 1/36 w = -0.0000 c1 = 0.125000 c2 = -2.023e-69 c3 = 3.550e-66 pass ; k = 5: kappa = 1/900 w = 0.0000 c1 = 0.125000 c2 = 1.302e-64 c3 = -5.716e-60 pass
+1 3 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q^3;q^3)_n | - | product(period 6) | FAIL | q -> 1: kappa = 1/36 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.041667 c2 = -1.389e-02 c3 = -2.810e-18 fail
+1 3 3 1 | sum q^((3 n^2 + 1 n)/2) / (q^3;q^3)_n | - | product(period 6) | FAIL | q -> 1: kappa = 1/36 ; q -> 1 [kappa known]: w = -0.0000 c1 = -0.041667 c2 = 1.389e-02 c3 = 2.810e-18 fail
+1 3 3 3 | sum q^((3 n^2 + 3 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (1, 1/2) in base q^3 | product(period 6) | PASS | q -> 1: kappa = 1/36 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.125000 c2 = 9.133e-69 c3 = -2.149e-65 pass ; k = 3: kappa = 1/36 w = 0.0000 c1 = 0.125000 c2 = 1.104e-68 c3 = -1.943e-65 pass ; k = 5: kappa = 1/900 w = -0.0000 c1 = 0.125000 c2 = -3.279e-65 c3 = 1.500e-60 pass
+1 3 3 5 | sum q^((3 n^2 + 5 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/36 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.458333 c2 = -1.389e-01 c3 = -2.716e-18 fail
+1 3 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 4 0 | sum q^((4 n^2 + 0 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 4 2 | sum q^((4 n^2 + 2 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 4 4 | sum q^((4 n^2 + 4 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 4 6 | sum q^((4 n^2 + 6 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 4 8 | sum q^((4 n^2 + 8 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0254486422517306068652 NOT RATIONAL
+1 3 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 1 | sum q^((5 n^2 + 1 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 3 | sum q^((5 n^2 + 3 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 5 | sum q^((5 n^2 + 5 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 7 | sum q^((5 n^2 + 7 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 5 9 | sum q^((5 n^2 + 9 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0236607300919267714300 NOT RATIONAL
+1 3 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.179180 c2 = 4.249e-02 c3 = 2.006e-03 fail
+1 3 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.010655 c2 = -2.608e-02 c3 = -1.901e-02 fail
+1 3 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.065738 c2 = -3.031e-02 c3 = -1.764e-02 fail
+1 3 6 0 | sum q^((6 n^2 + 0 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (2, 0) in base q^3 | product(period 15) | PASS | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.050000 c2 = 1.732e-68 c3 = -5.130e-65 pass ; k = 2: kappa = 1/180 w = 0.0000 c1 = -0.050000 c2 = 8.092e-67 c3 = -7.114e-63 pass ; k = 3: kappa = 1/45 w = 0.0000 c1 = -0.050000 c2 = 5.032e-69 c3 = -1.075e-65 pass ; k = 4: kappa = 1/720 w = -0.0000 c1 = -0.050000 c2 = -4.157e-65 c3 = 1.446e-60 pass ; k = 6: kappa = 1/180 w = 0.0000 c1 = -0.050000 c2 = 8.109e-67 c3 = -7.128e-63 pass ; k = 12: kappa = 1/720 w = -0.0000 c1 = -0.050000 c2 = -4.158e-65 c3 = 1.446e-60 pass
+1 3 6 2 | sum q^((6 n^2 + 2 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.057869 c2 = 3.503e-02 c3 = 2.184e-02 fail
+1 3 6 4 | sum q^((6 n^2 + 4 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.257869 c2 = 4.497e-02 c3 = 2.984e-02 fail
+1 3 6 6 | sum q^((6 n^2 + 6 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (2, 1) in base q^3 | product(period 15) | PASS | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.550000 c2 = -9.173e-69 c3 = 2.707e-65 pass ; k = 2: kappa = 1/180 w = -0.0000 c1 = 0.550000 c2 = -1.605e-66 c3 = 1.413e-62 pass ; k = 3: kappa = 1/45 w = -0.0000 c1 = 0.550000 c2 = -1.806e-68 c3 = 3.991e-65 pass ; k = 4: kappa = 1/720 w = -0.0000 c1 = 0.550000 c2 = -2.960e-65 c3 = 1.025e-60 pass ; k = 6: kappa = 1/180 w = -0.0000 c1 = 0.550000 c2 = -1.605e-66 c3 = 1.413e-62 pass ; k = 5: kappa = 1/1125 w = 0.0000 c1 = 0.550000 c2 = 2.024e-64 c3 = -9.709e-60 pass ; k = 12: kappa = 1/720 w = -0.0000 c1 = 0.550000 c2 = -2.960e-65 c3 = 1.025e-60 pass
+1 3 6 8 | sum q^((6 n^2 + 8 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.934262 c2 = -1.297e-01 c3 = -9.764e-02 fail
+1 3 6 10 | sum q^((6 n^2 + 10 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = 1.410655 c2 = -3.739e-01 c3 = -2.990e-01 fail
+1 3 6 12 | sum q^((6 n^2 + 12 n)/2) / (q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 1/45 ; q -> 1 [kappa known]: w = 0.0000 c1 = 1.979180 c2 = -7.625e-01 c3 = -6.460e-01 fail
+1 3 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 1 | sum q^((7 n^2 + 1 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 3 | sum q^((7 n^2 + 3 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 5 | sum q^((7 n^2 + 5 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 7 | sum q^((7 n^2 + 7 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 9 | sum q^((7 n^2 + 9 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 11 | sum q^((7 n^2 + 11 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 7 13 | sum q^((7 n^2 + 13 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0210271021887450523683 NOT RATIONAL
+1 3 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 0 | sum q^((8 n^2 + 0 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 2 | sum q^((8 n^2 + 2 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 4 | sum q^((8 n^2 + 4 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 6 | sum q^((8 n^2 + 6 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 8 | sum q^((8 n^2 + 8 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 10 | sum q^((8 n^2 + 10 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 12 | sum q^((8 n^2 + 12 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 14 | sum q^((8 n^2 + 14 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 3 8 16 | sum q^((8 n^2 + 16 n)/2) / (q^3;q^3)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0200106622612661431056 NOT RATIONAL
+1 4 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0288753380474318223066 NOT RATIONAL
+1 4 1 1 | sum q^((1 n^2 + 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0288753380474318223066 NOT RATIONAL
+1 4 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/40 ; q -> -1: kappa = 1/40 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.135410 c2 = -6.111e-02 c3 = 4.950e-02 fail
+1 4 2 0 | sum q^((2 n^2 + 0 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1/2, 0) in base q^4 | product(period 20) | PASS | q -> 1: kappa = 1/40 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.100000 c2 = 5.069e-69 c3 = -1.316e-65 pass ; k = 2: fit not meaningful, cusp not counted ; k = 3: kappa = 1/360 w = -0.0000 c1 = -0.100000 c2 = -5.008e-66 c3 = 8.720e-62 pass ; k = 4: kappa = 1/40 w = 0.0000 c1 = -0.100000 c2 = 9.732e-69 c3 = -1.917e-65 pass ; k = 8: kappa = 1/160 w = 0.0000 c1 = -0.100000 c2 = 6.296e-67 c3 = -4.892e-63 pass ; k = 5: kappa = 1/1000 w = 0.0000 c1 = -0.100000 c2 = 2.286e-64 c3 = -1.097e-59 pass ; k = 12: kappa = 1/360 w = -0.0000 c1 = -0.100000 c2 = -7.566e-66 c3 = 1.346e-61 pass ; k = 16: kappa = 1/640 w = -0.0000 c1 = -0.100000 c2 = -6.224e-65 c3 = 1.946e-60 pass
+1 4 2 2 | sum q^((2 n^2 + 2 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/40 ; q -> -1: kappa = 1/40 ; q -> 1 [kappa known]: w = -0.0000 c1 = -0.111803 c2 = 8.000e-02 c3 = -6.857e-02 fail
+1 4 2 4 | sum q^((2 n^2 + 4 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1/2, 1/2) in base q^4 | product(period 20) | PASS | q -> 1: kappa = 1/40 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.100000 c2 = -8.687e-69 c3 = 2.274e-65 pass ; k = 2: fit not meaningful, cusp not counted ; k = 3: kappa = 1/360 w = -0.0000 c1 = 0.100000 c2 = -3.077e-67 c3 = 6.247e-63 pass ; k = 4: kappa = 1/40 w = 0.0000 c1 = 0.100000 c2 = 3.581e-69 c3 = -7.145e-66 pass ; k = 8: kappa = 1/160 w = -0.0000 c1 = 0.100000 c2 = -6.944e-67 c3 = 5.415e-63 pass ; k = 12: kappa = 1/360 w = 0.0000 c1 = 0.100000 c2 = 6.750e-66 c3 = -1.191e-61 pass ; k = 16: kappa = 1/640 w = -0.0000 c1 = 0.100000 c2 = -1.302e-65 c3 = 4.028e-61 pass
+1 4 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0225801849778687115177 NOT RATIONAL
+1 4 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0225801849778687115177 NOT RATIONAL
+1 4 3 1 | sum q^((3 n^2 + 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0225801849778687115177 NOT RATIONAL
+1 4 3 3 | sum q^((3 n^2 + 3 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0225801849778687115177 NOT RATIONAL
+1 4 3 5 | sum q^((3 n^2 + 5 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0225801849778687115177 NOT RATIONAL
+1 4 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1, -1/2) in base q^4 | product(period 8) | PASS | q -> 1: kappa = 1/48 ; q -> -1: kappa = 1/48 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.166667 c2 = -9.457e-69 c3 = 2.944e-65 pass ; q -> -1 [kappa known]: w = -0.0000 c1 = 0.166667 c2 = -9.457e-69 c3 = 2.944e-65 pass ; k = 2: kappa = 1/48 w = 0.0000 c1 = 0.166667 c2 = 6.750e-69 c3 = -1.578e-65 pass ; k = 3: kappa = 1/432 w = 0.0000 c1 = 0.166667 c2 = 1.518e-65 c3 = -3.209e-61 pass ; k = 4: kappa = 1/48 w = 0.0000 c1 = 0.166667 c2 = 6.750e-69 c3 = -1.578e-65 pass ; k = 6: kappa = 1/432 w = 0.0000 c1 = 0.166667 c2 = 1.517e-65 c3 = -3.208e-61 pass ; k = 5: kappa = 1/1200 w = 0.0000 c1 = 0.166667 c2 = 1.896e-64 c3 = -9.094e-60 pass ; k = 10: kappa = 1/1200 w = 0.0000 c1 = 0.166667 c2 = 1.898e-64 c3 = -9.105e-60 pass ; k = 12: kappa = 1/432 w = 0.0000 c1 = 0.166667 c2 = 1.517e-65 c3 = -3.208e-61 pass
+1 4 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q^4;q^4)_n | - | product(period 8) | FAIL | q -> 1: kappa = 1/48 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.020833 c2 = -3.125e-02 c3 = -7.705e-18 fail
+1 4 4 0 | sum q^((4 n^2 + 0 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1, 0) in base q^4 | product(period 8) | PASS | q -> 1: kappa = 1/48 ; q -> -1: kappa = 1/48 ; q -> 1 [kappa known]: w = -0.0000 c1 = -0.083333 c2 = -4.847e-69 c3 = 1.521e-65 pass ; q -> -1 [kappa known]: w = -0.0000 c1 = -0.083333 c2 = -4.847e-69 c3 = 1.521e-65 pass ; k = 2: kappa = 1/48 w = 0.0000 c1 = -0.083333 c2 = 3.605e-68 c3 = -8.488e-65 pass ; k = 3: kappa = 1/432 w = -0.0000 c1 = -0.083333 c2 = -7.480e-66 c3 = 1.568e-61 pass ; k = 4: fit not meaningful, cusp not counted ; k = 6: kappa = 1/432 w = -0.0000 c1 = -0.083333 c2 = -7.478e-66 c3 = 1.568e-61 pass ; k = 8: kappa = 1/192 w = -0.0000 c1 = -0.083333 c2 = -1.481e-66 c3 = 1.390e-62 pass ; k = 5: kappa = 1/1200 w = 0.0000 c1 = -0.083333 c2 = 1.896e-64 c3 = -9.096e-60 pass ; k = 10: kappa = 1/1200 w = 0.0000 c1 = -0.083333 c2 = 1.896e-64 c3 = -9.095e-60 pass ; k = 16: kappa = 1/768 w = 0.0000 c1 = -0.083333 c2 = 5.784e-65 c3 = -2.152e-60 pass
+1 4 4 2 | sum q^((4 n^2 + 2 n)/2) / (q^4;q^4)_n | - | product(period 8) | FAIL | q -> 1: kappa = 1/48 ; q -> 1 [kappa known]: w = -0.0000 c1 = -0.020833 c2 = 3.125e-02 c3 = 7.705e-18 fail
+1 4 4 4 | sum q^((4 n^2 + 4 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1, 1/2) in base q^4 | product(period 8) | PASS | q -> 1: kappa = 1/48 ; q -> -1: kappa = 1/48 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.166667 c2 = 1.691e-68 c3 = -5.306e-65 pass ; q -> -1 [kappa known]: w = 0.0000 c1 = 0.166667 c2 = 1.691e-68 c3 = -5.306e-65 pass ; k = 2: kappa = 1/48 w = 0.0000 c1 = 0.166667 c2 = 2.015e-68 c3 = -4.771e-65 pass ; k = 3: kappa = 1/432 w = 0.0000 c1 = 0.166667 c2 = 1.194e-65 c3 = -2.509e-61 pass ; k = 4: kappa = 1/48 w = 0.0000 c1 = 0.166667 c2 = 2.015e-68 c3 = -4.771e-65 pass ; k = 6: kappa = 1/432 w = 0.0000 c1 = 0.166667 c2 = 1.194e-65 c3 = -2.509e-61 pass ; k = 5: kappa = 1/1200 w = 0.0000 c1 = 0.166667 c2 = 1.898e-64 c3 = -9.102e-60 pass ; k = 10: kappa = 1/1200 w = 0.0000 c1 = 0.166667 c2 = 1.897e-64 c3 = -9.101e-60 pass ; k = 12: kappa = 1/432 w = 0.0000 c1 = 0.166667 c2 = 1.194e-65 c3 = -2.509e-61 pass
+1 4 4 6 | sum q^((4 n^2 + 6 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/48 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.479167 c2 = -1.562e-01 c3 = -7.682e-18 fail
+1 4 4 8 | sum q^((4 n^2 + 8 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/48 ; q -> -1: kappa = 1/48 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.916667 c2 = -5.000e-01 c3 = 5.696e-18 fail
+1 4 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 1 | sum q^((5 n^2 + 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 3 | sum q^((5 n^2 + 3 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 5 | sum q^((5 n^2 + 5 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 7 | sum q^((5 n^2 + 7 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 5 9 | sum q^((5 n^2 + 9 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0194772294244820951770 NOT RATIONAL
+1 4 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 0 | sum q^((6 n^2 + 0 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 2 | sum q^((6 n^2 + 2 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 4 | sum q^((6 n^2 + 4 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 6 | sum q^((6 n^2 + 6 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 8 | sum q^((6 n^2 + 8 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 10 | sum q^((6 n^2 + 10 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 6 12 | sum q^((6 n^2 + 12 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+1 4 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 1 | sum q^((7 n^2 + 1 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 3 | sum q^((7 n^2 + 3 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 5 | sum q^((7 n^2 + 5 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 7 | sum q^((7 n^2 + 7 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 9 | sum q^((7 n^2 + 9 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 11 | sum q^((7 n^2 + 11 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 7 13 | sum q^((7 n^2 + 13 n)/2) / (q^4;q^4)_n | - | not a product | RULED OUT | q -> 1: kappa = 0.0174551022966083744335 NOT RATIONAL
+1 4 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.238906 c2 = 7.554e-02 c3 = 4.755e-03 fail
+1 4 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = 0.058865 c2 = -2.869e-02 c3 = -3.783e-02 fail
+1 4 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.052077 c2 = -6.111e-02 c3 = -4.950e-02 fail
+1 4 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.093921 c2 = -4.410e-02 c3 = -3.410e-02 fail
+1 4 8 0 | sum q^((8 n^2 + 0 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (2, 0) in base q^4 | product(period 20) | PASS | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = -0.066667 c2 = 2.983e-68 c3 = -1.179e-64 pass ; q -> -1 [kappa known]: w = 0.0000 c1 = -0.066667 c2 = 2.983e-68 c3 = -1.179e-64 pass ; k = 2: kappa = 1/60 w = -0.0000 c1 = -0.066667 c2 = -2.619e-68 c3 = 7.747e-65 pass ; k = 3: kappa = 1/540 w = -0.0000 c1 = -0.066667 c2 = -5.585e-66 c3 = 1.470e-61 pass ; k = 4: kappa = 1/60 w = -0.0000 c1 = -0.066667 c2 = -2.619e-68 c3 = 7.747e-65 pass ; k = 6: kappa = 1/540 w = -0.0000 c1 = -0.066667 c2 = -5.588e-66 c3 = 1.470e-61 pass ; k = 8: kappa = 1/240 w = -0.0000 c1 = -0.066667 c2 = -5.071e-66 c3 = 5.947e-62 pass ; k = 5: kappa = 1/1500 w = 0.0000 c1 = -0.066667 c2 = 1.512e-64 c3 = -7.252e-60 pass ; k = 12: kappa = 1/540 w = -0.0000 c1 = -0.066667 c2 = -5.574e-66 c3 = 1.467e-61 pass ; k = 16: kappa = 1/960 w = -0.0000 c1 = -0.066667 c2 = -9.982e-65 c3 = 4.728e-60 pass
+1 4 8 2 | sum q^((8 n^2 + 2 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.029686 c2 = 4.882e-02 c3 = 3.999e-02 fail
+1 4 8 4 | sum q^((8 n^2 + 4 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.195137 c2 = 8.000e-02 c3 = 6.857e-02 fail
+1 4 8 6 | sum q^((8 n^2 + 6 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.429686 c2 = 7.118e-02 c3 = 6.399e-02 fail
+1 4 8 8 | sum q^((8 n^2 + 8 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (2, 1) in base q^4 | product(period 20) | PASS | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = -0.0000 c1 = 0.733333 c2 = -1.727e-68 c3 = 6.789e-65 pass ; q -> -1 [kappa known]: w = -0.0000 c1 = 0.733333 c2 = -1.727e-68 c3 = 6.789e-65 pass ; k = 2: kappa = 1/60 w = -0.0000 c1 = 0.733333 c2 = -4.610e-68 c3 = 1.354e-64 pass ; k = 3: kappa = 1/540 w = -0.0000 c1 = 0.733333 c2 = -9.371e-67 c3 = 2.419e-62 pass ; k = 4: kappa = 1/60 w = -0.0000 c1 = 0.733333 c2 = -4.610e-68 c3 = 1.354e-64 pass ; k = 6: kappa = 1/540 w = -0.0000 c1 = 0.733333 c2 = -9.446e-67 c3 = 2.439e-62 pass ; k = 8: kappa = 1/240 w = -0.0000 c1 = 0.733333 c2 = -4.283e-66 c3 = 5.006e-62 pass ; k = 10: kappa = 1/1500 w = 0.0000 c1 = 0.733333 c2 = 1.504e-64 c3 = -7.215e-60 pass ; k = 12: kappa = 1/540 w = -0.0000 c1 = 0.733333 c2 = -9.427e-67 c3 = 2.434e-62 pass ; k = 16: kappa = 1/960 w = 0.0000 c1 = 0.733333 c2 = 2.322e-65 c3 = -1.052e-60 pass
+1 4 8 10 | sum q^((8 n^2 + 10 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = 1.106079 c2 = -1.559e-01 c3 = -1.541e-01 fail
+1 4 8 12 | sum q^((8 n^2 + 12 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = 1.547923 c2 = -4.189e-01 c3 = -4.335e-01 fail
+1 4 8 14 | sum q^((8 n^2 + 14 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = 2.058865 c2 = -8.113e-01 c3 = -8.778e-01 fail
+1 4 8 16 | sum q^((8 n^2 + 16 n)/2) / (q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 1/60 ; q -> -1: kappa = 1/60 ; q -> 1 [kappa known]: w = 0.0000 c1 = 2.638906 c2 = -1.356e+00 c3 = -1.531e+00 fail
+-1 1 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q;q)_n | - | product(period 1) | DEGENERATE | polynomial: [2]
+-1 1 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/60 w = -0.5000 c1 = 0.106940 c2 = 4.721e-03 c3 = -7.430e-05 fail
+-1 1 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q;q)_n | f0(q^1), fifth order | not a product | PASS | q -> 1: kappa = 0 ; k = 2: kappa = 1/60 w = -0.5000 c1 = -0.016667 c2 = -6.657e-68 c3 = 1.945e-64 pass ; k = 4: kappa = 1/240 w = -0.5000 c1 = -0.016667 c2 = -9.212e-67 c3 = 1.032e-62 pass ; k = 6: kappa = 1/540 w = -0.5000 c1 = -0.016667 c2 = -4.943e-66 c3 = 1.215e-61 pass ; k = 8: kappa = 1/960 w = -0.5000 c1 = -0.016667 c2 = -8.476e-65 c3 = 3.580e-60 pass ; k = 10: kappa = 1/1500 w = -0.5000 c1 = -0.016667 c2 = 1.558e-64 c3 = -7.476e-60 pass ; k = 12: kappa = 0.000462962963 w = -0.5000 c1 = -0.016667 c2 = 1.124e-64 c3 = -5.409e-60 pass
+-1 1 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q;q)_n | f1(q^1), fifth order | not a product | PASS | q -> 1: kappa = 0 ; k = 2: kappa = 1/60 w = -0.5000 c1 = 0.183333 c2 = -4.058e-68 c3 = 1.185e-64 pass ; k = 4: kappa = 1/240 w = -0.5000 c1 = 0.183333 c2 = -1.836e-66 c3 = 2.120e-62 pass ; k = 6: kappa = 1/540 w = -0.5000 c1 = 0.183333 c2 = 1.522e-65 c3 = -3.747e-61 pass ; k = 8: kappa = 1/960 w = -0.5000 c1 = 0.183333 c2 = -4.599e-65 c3 = 1.943e-60 pass ; k = 12: kappa = 0.000462962963 w = -0.5000 c1 = 0.183333 c2 = 1.113e-64 c3 = -5.352e-60 pass
+-1 1 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/60 w = -0.5000 c1 = 1.506940 c2 = -8.472e-02 c3 = 2.393e-02 fail
+-1 1 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = 0.103667 c2 = -2.503e-02 c3 = -1.422e-01 fail
+-1 1 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = -0.387835 c2 = -4.587e-01 c3 = -1.009e+00 fail
+-1 1 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = 0.024438 c2 = 4.055e-02 c3 = 6.112e-02 fail
+-1 1 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = 0.409351 c2 = 1.575e-01 c3 = 1.024e-01 fail
+-1 1 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = 0.548558 c2 = 1.593e-01 c3 = 3.711e-01 fail
+-1 1 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = 1.809887 c2 = 5.214e-01 c3 = 1.272e+00 fail
+-1 1 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.012791328619 w = -0.5000 c1 = 1.676028 c2 = -1.930e-01 c3 = -9.994e-02 fail
+-1 1 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 1 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 12: fit not meaningful, cusp not counted
+-1 1 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 0.088120 c2 = -1.177e-01 c3 = -5.765e-01 fail
+-1 1 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = -0.632973 c2 = -1.110e+00 c3 = -3.121e+00 fail
+-1 1 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = -0.062768 c2 = -1.126e-01 c3 = -4.908e-01 fail
+-1 1 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = -0.126865 c2 = -4.608e-01 c3 = -2.196e+00 fail
+-1 1 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 0.207115 c2 = 1.505e-01 c3 = 1.827e-01 fail
+-1 1 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 0.800015 c2 = 3.167e-01 c3 = -9.282e-02 fail
+-1 1 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 0.897771 c2 = 3.773e-01 c3 = 1.057e+00 fail
+-1 1 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 2.147667 c2 = 9.279e-01 c3 = 2.394e+00 fail
+-1 1 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 2.009200 c2 = 2.736e-01 c3 = 1.371e+00 fail
+-1 1 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.010752346198 w = -0.5000 c1 = 3.916093 c2 = 1.079e+00 c3 = 4.095e+00 fail
+-1 1 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q;q)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 1 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 0.069205 c2 = -2.551e-01 c3 = -1.289e+00 fail
+-1 1 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = -0.827034 c2 = -1.850e+00 c3 = -5.972e+00 fail
+-1 1 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = -0.126012 c2 = -3.434e-01 c3 = -1.578e+00 fail
+-1 1 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = -0.485390 c2 = -1.286e+00 c3 = -5.860e+00 fail
+-1 1 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 0.003728 c2 = -9.656e-02 c3 = -1.022e+00 fail
+-1 1 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 0.181210 c2 = -4.501e-01 c3 = -4.024e+00 fail
+-1 1 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 0.458425 c2 = 2.892e-01 c3 = 2.441e-01 fail
+-1 1 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 1.172768 c2 = 4.630e-01 c3 = -8.648e-01 fail
+-1 1 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 1.238078 c2 = 6.176e-01 c3 = 1.826e+00 fail
+-1 1 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 2.489282 c2 = 1.257e+00 c3 = 2.958e+00 fail
+-1 1 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 2.342688 c2 = 6.924e-01 c3 = 3.072e+00 fail
+-1 1 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 4.130753 c2 = 1.734e+00 c3 = 6.528e+00 fail
+-1 1 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q;q)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.009429027712 w = -0.5000 c1 = 3.772255 c2 = 3.172e-01 c3 = 3.072e+00 fail
+-1 2 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 12: fit not meaningful, cusp not counted
+-1 2 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 12: fit not meaningful, cusp not counted
+-1 2 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | product(period 1) | DEGENERATE | polynomial: [2]
+-1 2 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q^2;q^2)_n | phi(q), third order | not a product | PASS | q -> 1: kappa = 0 ; k = 4: kappa = 1/96 w = -0.5000 c1 = -0.041667 c2 = -7.399e-68 c3 = 3.423e-64 pass ; k = 8: kappa = 1/384 w = -0.5000 c1 = -0.041667 c2 = -1.343e-66 c3 = 2.496e-62 pass ; k = 12: kappa = 1/864 w = -0.5000 c1 = -0.041667 c2 = -3.781e-65 c3 = 1.460e-60 pass ; k = 16: kappa = 1/1536 w = -0.5000 c1 = -0.041667 c2 = 1.482e-64 c3 = -7.108e-60 pass
+-1 2 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 2 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 4: kappa = 1/96 w = -0.5000 c1 = 0.458333 c2 = -2.500e-01 c3 = 2.119e-19 fail
+-1 2 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 1/120 w = -0.5000 c1 = 0.213880 c2 = 1.889e-02 c3 = -5.944e-04 fail
+-1 2 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q^2;q^2)_n | f0(q^2), fifth order | not a product | PASS | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 1/120 w = -0.5000 c1 = -0.033333 c2 = 2.937e-67 c3 = -1.703e-63 pass ; k = 8: kappa = 1/480 w = -0.5000 c1 = -0.033333 c2 = 3.046e-65 c3 = -6.797e-61 pass ; k = 12: kappa = 1/1080 w = -0.5000 c1 = -0.033333 c2 = -2.090e-64 c3 = 9.769e-60 pass ; k = 16: kappa = 1/1920 w = -0.5000 c1 = -0.033333 c2 = 1.180e-64 c3 = -5.661e-60 pass
+-1 2 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q^2;q^2)_n | f1(q^2), fifth order | not a product | PASS | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 1/120 w = -0.5000 c1 = 0.366667 c2 = 4.309e-68 c3 = -2.532e-64 pass ; k = 8: kappa = 1/480 w = -0.5000 c1 = 0.366667 c2 = -8.555e-67 c3 = 2.076e-62 pass ; k = 12: kappa = 1/1080 w = -0.5000 c1 = 0.366667 c2 = -2.043e-64 c3 = 9.473e-60 pass ; k = 16: kappa = 1/1920 w = -0.5000 c1 = 0.366667 c2 = 1.184e-64 c3 = -5.677e-60 pass
+-1 2 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 1/120 w = -0.5000 c1 = 3.013880 c2 = -3.389e-01 c3 = 1.914e-01 fail
+-1 2 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 2 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 2 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 2 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 4: kappa = 0.007173962245 w = -0.5000 c1 = -0.115162 c2 = -2.020e-01 c3 = -6.582e-01 fail
+-1 2 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 2 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 4: kappa = 0.007173962245 w = -0.5000 c1 = 0.014784 c2 = 6.288e-02 c3 = 1.378e-01 fail
+-1 2 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 2 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 4: kappa = 0.007173962245 w = -0.5000 c1 = 0.533239 c2 = 4.590e-01 c3 = 1.393e+00 fail
+-1 2 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 2 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 4: kappa = 0.007173962245 w = -0.5000 c1 = 1.440201 c2 = 5.899e-01 c3 = 2.092e+00 fail
+-1 2 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 2 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 4: kappa = 0.007173962245 w = -0.5000 c1 = 2.735672 c2 = 5.902e-02 c3 = 8.056e-01 fail
+-1 2 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 2 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 2 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted
+-1 2 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 2 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 4: fit not meaningful, cusp not counted ; k = 8: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 2 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = 0.207335 c2 = -1.001e-01 c3 = -1.138e+00 fail
+-1 2 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = -0.775669 c2 = -1.835e+00 c3 = -8.076e+00 fail
+-1 2 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = 0.048876 c2 = 1.622e-01 c3 = 4.890e-01 fail
+-1 2 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = 0.818703 c2 = 6.298e-01 c3 = 8.196e-01 fail
+-1 2 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = 1.097117 c2 = 6.370e-01 c3 = 2.969e+00 fail
+-1 2 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = 3.619773 c2 = 2.086e+00 c3 = 1.018e+01 fail
+-1 2 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q^2;q^2)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 2 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q^2;q^2)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 4: kappa = 0.006395664310 w = -0.5000 c1 = 3.352056 c2 = -7.721e-01 c3 = -7.995e-01 fail
+-1 3 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.007763422218 w = -0.5000 c1 = 0.252234 c2 = -1.626e-01 c3 = 2.673e-01 fail
+-1 3 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.007763422218 w = -0.5000 c1 = -0.132655 c2 = 3.653e-02 c3 = -1.547e-01 fail
+-1 3 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.007763422218 w = -0.5000 c1 = -0.225230 c2 = 1.776e-01 c3 = -4.594e-01 fail
+-1 3 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.007763422218 w = -0.5000 c1 = 1.722628 c2 = -2.643e+00 c3 = 6.178e+00 fail
+-1 3 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q^3;q^3)_n | - | product(period 1) | DEGENERATE | polynomial: [2]
+-1 3 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0
+-1 3 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = 0.300300 c2 = -2.336e-02 c3 = 9.005e-02 fail
+-1 3 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = -0.525380 c2 = -3.665e-01 c3 = -7.948e-01 fail
+-1 3 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = -0.027898 c2 = 2.012e-02 c3 = 8.892e-02 fail
+-1 3 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = 0.574373 c2 = 1.911e-01 c3 = 8.322e-01 fail
+-1 3 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = 0.165945 c2 = -1.560e-01 c3 = -3.217e-01 fail
+-1 3 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = 2.196168 c2 = -7.291e-01 c3 = 6.568e-01 fail
+-1 3 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.006362160563 w = -0.5000 c1 = 0.881829 c2 = -1.419e+00 c3 = -1.625e+00 fail
+-1 3 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 0.320820 c2 = 4.249e-02 c3 = -2.006e-03 fail
+-1 3 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = -0.836558 c2 = -1.304e+00 c3 = -3.760e+00 fail
+-1 3 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 0.028689 c2 = 5.217e-02 c3 = 4.152e-01 fail
+-1 3 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q^3;q^3)_n | f0(q^3), fifth order | not a product | PASS | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = -0.050000 c2 = -5.092e-68 c3 = 4.974e-64 pass ; k = 4: kappa = 1/720 w = -0.5000 c1 = -0.050000 c2 = 5.409e-65 c3 = -1.760e-60 pass ; k = 6: kappa = 1/180 w = -0.5000 c1 = -0.050000 c2 = -5.116e-68 c3 = 4.994e-64 pass ; k = 12: kappa = 1/720 w = -0.5000 c1 = -0.050000 c2 = 5.410e-65 c3 = -1.761e-60 pass
+-1 3 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 0.105083 c2 = 1.970e-01 c3 = 6.655e-01 fail
+-1 3 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 1.105083 c2 = 8.430e-01 c3 = 3.346e+00 fail
+-1 3 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q^3;q^3)_n | f1(q^3), fifth order | not a product | PASS | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 0.550000 c2 = 3.434e-67 c3 = -2.981e-63 pass ; k = 4: kappa = 1/720 w = -0.5000 c1 = 0.550000 c2 = -1.391e-65 c3 = 4.413e-61 pass ; k = 6: kappa = 1/180 w = -0.5000 c1 = 0.550000 c2 = 3.411e-67 c3 = -2.961e-63 pass ; k = 12: kappa = 1/720 w = -0.5000 c1 = 0.550000 c2 = -1.391e-65 c3 = 4.414e-61 pass
+-1 3 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 2.628689 c2 = 7.478e-01 c3 = 4.335e+00 fail
+-1 3 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 1.363442 c2 = -1.016e+00 c3 = -2.712e+00 fail
+-1 3 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 1/180 w = -0.5000 c1 = 4.520820 c2 = -7.625e-01 c3 = 6.460e-01 fail
+-1 3 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q^3;q^3)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 6: fit not meaningful, cusp not counted ; k = 12: fit not meaningful, cusp not counted
+-1 3 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 0.325434 c2 = 2.846e-02 c3 = -5.164e-01 fail
+-1 3 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = -1.103465 c2 = -2.563e+00 c3 = -1.002e+01 fail
+-1 3 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 0.044206 c2 = 2.089e-03 c3 = 2.338e-01 fail
+-1 3 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = -0.498063 c2 = -1.031e+00 c3 = -5.008e+00 fail
+-1 3 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 0.050056 c2 = 2.597e-01 c3 = 1.336e+00 fail
+-1 3 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 0.394417 c2 = 4.490e-01 c3 = 1.184e+00 fail
+-1 3 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 0.342986 c2 = 4.877e-01 c3 = 2.203e+00 fail
+-1 3 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 1.573975 c2 = 1.564e+00 c3 = 7.100e+00 fail
+-1 3 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 0.922994 c2 = 3.727e-01 c3 = 1.936e+00 fail
+-1 3 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 3.040613 c2 = 2.001e+00 c3 = 1.097e+01 fail
+-1 3 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 1.790081 c2 = -3.990e-01 c3 = -6.737e-01 fail
+-1 3 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 4.794330 c2 = 1.445e+00 c3 = 1.071e+01 fail
+-1 3 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q^3;q^3)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 2: kappa = 0.005002665565 w = -0.5000 c1 = 2.944246 c2 = -2.141e+00 c3 = -7.146e+00 fail
+-1 4 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 4 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 1/160 w = -0.5000 c1 = -0.194427 c2 = 2.445e-01 c3 = -1.420e+00 fail
+-1 4 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 4 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 1/160 w = -0.5000 c1 = -1.594427 c2 = 1.676e+00 c3 = -1.012e+01 fail
+-1 4 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q^4;q^4)_n | - | product(period 1) | DEGENERATE | polynomial: [2]
+-1 4 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q^4;q^4)_n | phi(q^2), third order | not a product | PASS | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: kappa = 1/192 w = -0.5000 c1 = -0.083333 c2 = -4.606e-67 c3 = 4.374e-63 pass ; k = 16: kappa = 1/768 w = -0.5000 c1 = -0.083333 c2 = -7.467e-65 c3 = 2.559e-60 pass
+-1 4 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 4 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: kappa = 1/192 w = -0.5000 c1 = 0.916667 c2 = -1.000e+00 c3 = 1.791e-18 fail
+-1 4 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 0.004594100003 w = -0.5000 c1 = 1.111421 c2 = 2.499e-02 c3 = 2.539e+00 fail
+-1 4 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 0.004594100003 w = -0.5000 c1 = -0.028345 c2 = 8.321e-02 c3 = 4.238e-01 fail
+-1 4 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 0.004594100003 w = -0.5000 c1 = -0.736991 c2 = -1.327e+00 c3 = -4.861e+00 fail
+-1 4 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 0.004594100003 w = -0.5000 c1 = 1.316309 c2 = -1.379e-01 c3 = -6.746e-02 fail
+-1 4 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; k = 8: kappa = 0.004594100003 w = -0.5000 c1 = -1.169333 c2 = -1.059e+01 c3 = -3.077e+01 fail
+-1 4 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted ; k = 16: fit not meaningful, cusp not counted
+-1 4 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: kappa = 1/240 w = -0.5000 c1 = 0.427761 c2 = 7.554e-02 c3 = -4.755e-03 fail
+-1 4 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 4 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q^4;q^4)_n | f0(q^4), fifth order | not a product | PASS | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: kappa = 1/240 w = -0.5000 c1 = -0.066667 c2 = -2.084e-67 c3 = 2.442e-63 pass ; k = 16: kappa = 1/960 w = -0.5000 c1 = -0.066667 c2 = -1.130e-64 c3 = 4.776e-60 pass
+-1 4 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 4 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q^4;q^4)_n | f1(q^4), fifth order | not a product | PASS | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: kappa = 1/240 w = -0.5000 c1 = 0.733333 c2 = -3.383e-67 c3 = 3.800e-63 pass ; k = 16: kappa = 1/960 w = -0.5000 c1 = 0.733333 c2 = -9.684e-65 c3 = 4.058e-60 pass
+-1 4 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; q -> -1: kappa = 0
+-1 4 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q^4;q^4)_n | - | not a product | NOT TESTABLE | q -> 1: kappa = 0 ; k = 8: fit not meaningful, cusp not counted
+-1 4 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q^4;q^4)_n | - | not a product | FAIL | q -> 1: kappa = 0 ; q -> -1: kappa = 0 ; k = 8: kappa = 1/240 w = -0.5000 c1 = 6.027761 c2 = -1.356e+00 c3 = 1.531e+00 fail

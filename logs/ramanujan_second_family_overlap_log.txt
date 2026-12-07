@@ -1,0 +1,28 @@
+2026-12-07T12:23:12Z  overlap of the second family (480 expressions) with the 116 series of the first study, by equality of coefficients to q^300
+2026-12-07T12:23:12Z    G09 = mirror image (q -> -q) of = (1, 4, 6, -4)  sum q^((6 n^2 - 4 n)/2) / (q^4;q^4)_n        | 116 run: MIRROR; RULED OUT (kappa not rational) | this run: RULED OUT
+2026-12-07T12:23:12Z    G11 = mirror image (q -> -q) of = (1, 4, 6, 4)  sum q^((6 n^2 + 4 n)/2) / (q^4;q^4)_n        | 116 run: OPEN; RULED OUT (kappa not rational) | this run: RULED OUT
+2026-12-07T12:23:12Z    G14 = mirror image (q -> -q) of = (1, 4, 6, 0)  sum q^((6 n^2 + 0 n)/2) / (q^4;q^4)_n        | 116 run: MIRROR; RULED OUT (kappa not rational) | this run: RULED OUT
+2026-12-07T12:23:12Z    G16 = (-1, 4, 2, 4)  sum q^((2 n^2 + 4 n)/2) / (-q^4;q^4)_n       | 116 run: OPEN; FAILS the cusp test at k = 8 | this run: FAIL
+2026-12-07T12:23:12Z    G18 = (-1, 4, 2, 0)  sum q^((2 n^2 + 0 n)/2) / (-q^4;q^4)_n       | 116 run: OPEN; FAILS the cusp test at k = 8 | this run: FAIL
+2026-12-07T12:23:12Z    G50 = (1, 1, 2, 4)  sum q^((2 n^2 + 4 n)/2) / (q;q)_n            | 116 run: TWO-TERM; reduced to library objects | this run: FAIL
+2026-12-07T12:23:12Z    G64 = (1, 4, 6, -4)  sum q^((6 n^2 - 4 n)/2) / (q^4;q^4)_n        | 116 run: OPEN; RULED OUT (kappa not rational) | this run: RULED OUT
+2026-12-07T12:23:12Z    G67 = (1, 4, 6, 0)  sum q^((6 n^2 + 0 n)/2) / (q^4;q^4)_n        | 116 run: OPEN; RULED OUT (kappa not rational) | this run: RULED OUT
+2026-12-07T12:23:12Z    G69 = mirror image (q -> -q) of = (-1, 4, 2, 4)  sum q^((2 n^2 + 4 n)/2) / (-q^4;q^4)_n       | 116 run: MIRROR; FAILS the cusp test at k = 8 | this run: FAIL
+2026-12-07T12:23:12Z    G70 = mirror image (q -> -q) of = (-1, 4, 2, 0)  sum q^((2 n^2 + 0 n)/2) / (-q^4;q^4)_n       | 116 run: MIRROR; FAILS the cusp test at k = 8 | this run: FAIL
+2026-12-07T12:23:12Z    A24 = (-1, 2, 1, 1)  sum q^((1 n^2 + 1 n)/2) / (-q^2;q^2)_n       | 116 run: OPEN; NOT TESTABLE (no exponential growth at the cusps tested) | this run: NOT TESTABLE
+2026-12-07T12:23:12Z    A33 = (-1, 1, 4, 0)  sum q^((4 n^2 + 0 n)/2) / (-q;q)_n           | 116 run: OPEN; FAILS the cusp test at k = 2, 4, 6, 8 | this run: FAIL
+2026-12-07T12:23:12Z    series of the 116 list that are members of the family (directly or as q -> -q images): 12
+2026-12-07T12:23:12Z  NOT TESTABLE: 137;  no growth at any examined cusp: 45;  growth detected but the fit was not meaningful at every such cusp: 92
+2026-12-07T12:23:12Z    sigma(q^1) = sum q^((1 n^2 + 1 n)/2) / (-q;q)_n (Andrews-Dyson-Hickerson; known, not a mock theta function): verdict NOT TESTABLE
+2026-12-07T12:23:12Z    sigma(q^2) = sum q^((2 n^2 + 2 n)/2) / (-q^2;q^2)_n (Andrews-Dyson-Hickerson; known, not a mock theta function): verdict NOT TESTABLE
+2026-12-07T12:23:12Z    sigma(q^3) = sum q^((3 n^2 + 3 n)/2) / (-q^3;q^3)_n (Andrews-Dyson-Hickerson; known, not a mock theta function): verdict NOT TESTABLE
+2026-12-07T12:23:12Z    sigma(q^4) = sum q^((4 n^2 + 4 n)/2) / (-q^4;q^4)_n (Andrews-Dyson-Hickerson; known, not a mock theta function): verdict NOT TESTABLE
+2026-12-07T12:23:12Z  FAIL: 127;  smallest |c2| among the failing fits: 2.089e-03;  largest: 1.059e+01
+2026-12-07T12:23:12Z  PASS: 30;  cusps passed in total: 175;  largest |c2| among the passing fits: 2.286e-64
+2026-12-07T12:24:17Z  Euler check to q^600: sum q^((3 n^2 - 1 n)/2) / (q^3;q^3)_n = (-q^1;q^3)_inf : True
+2026-12-07T12:24:17Z  Euler check to q^600: sum q^((3 n^2 + 1 n)/2) / (q^3;q^3)_n = (-q^2;q^3)_inf : True
+2026-12-07T12:24:17Z  Euler check to q^600: sum q^((4 n^2 - 2 n)/2) / (q^4;q^4)_n = (-q^1;q^4)_inf : True
+2026-12-07T12:24:17Z  Euler check to q^600: sum q^((4 n^2 + 2 n)/2) / (q^4;q^4)_n = (-q^3;q^4)_inf : True
+2026-12-07T12:24:17Z  hold-out members with a 'fit not meaningful' cusp: 6 of 30
+2026-12-07T12:24:17Z  cusps passed per hold-out member: min 2, max 10
+2026-12-07T12:24:17Z  fail-modularity 309 = RULED OUT 182 + FAIL 127;  of the FAIL, first failing cusp is a real cusp with known kappa: 38, a root of unity k>=2: 89
