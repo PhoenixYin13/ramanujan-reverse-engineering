@@ -38,7 +38,7 @@ For the 86 that did not reduce, three necessary conditions for "U is q^δ times 
 | 7 | the same at q = ζe^−t, ζ = e^(2πi/k), k = 2, 3, 4, 5, 6, 8, 10, 12, 16 | of 31: 25 fail, 2 pass again (G61, G02), 4 no growth |
 | | **verdict** | 36 ruled out, 44 fail, **2 pass**, 4 not testable (A24, A30, A31, A37) |
 
-The controls behave as they should. Rogers–Ramanujan G, the fifth-order f0, φ0, ψ1, the sixth-order ρ and the third-order f, φ, ω pass with |c2| < 10^−64 at every cusp where they grow (f at k = 2, 4, 6, 8, 10, 12, 16 with κ = 1/24, 1/96, …, 1/1536). The Nahm sum with A = 3/2 has irrational κ. A12 = Σ q^(n²+n)(−q;q²)_n, the half-way member between the fifth-order φ0 and φ1, has the same κ = 1/120 but c2 = 0.0200.
+The controls behave as they should. Rogers–Ramanujan G, the fifth-order f0, φ0, ψ1, the sixth-order ρ and the third-order f, φ, ω pass with |c2| < 10^−63 at every cusp where they grow (f at k = 2, 4, 6, 8, 10, 12, 16 with κ = 1/24, 1/96, …, 1/1536). The Nahm sum with A = 3/2 has irrational κ. A12 = Σ q^(n²+n)(−q;q²)_n, the half-way member between the fifth-order φ0 and φ1, has the same κ = 1/120 but c2 = 0.0200.
 
 In step 6 every family member that passes is either already in the library (third-order ω, ψ, ν(−q); tenth-order φ, ψ) or is G61. The test found nothing the library did not know, except G61.
 
@@ -48,7 +48,7 @@ G61 = Σ q^(n²) (−q;q²)_n (−q²;q²)_n / (−q⁶;q⁶)_n. Since (zq²;q²
 
   Σ q^(n²) (−q;q²)_n / ((zq²;q²)_n (q²/z;q²)_n) at z = e^(πi/3),
 
-the two-variable generating function of the M2-rank of partitions without repeated odd parts, Lovejoy–Osburn [LO] eq. (1.1). Its mock modularity is the subject of [JS] (after Bringmann–Ono–Rhoades). G02 = G61(−q). It passes at q → 1 (κ = 1/72), k = 5 (κ = 1/1800) and k = 12 (κ = 1/288) with w = −1/2, c1 = −1/8, |c2| < 10^−64.
+the two-variable generating function of the M2-rank of partitions without repeated odd parts, Lovejoy–Osburn [LO] eq. (1.1). Its mock modularity is the subject of [JS] (after Bringmann–Ono–Rhoades). G02 = G61(−q). It passes at q → 1 (κ = 1/72), k = 5 (κ = 1/1800) and k = 12 (κ = 1/288) with w = −1/2, c1 = −1/8, |c2| < 10^−63.
 
 This is the same mechanism as G01 = γ(q) in the Task 1 log (the rank function at a cube root of unity). The M2-rank at sixth roots of unity is treated by Mao; I did not read that paper `[CITATION NEEDED: Mao, M2-rank of partitions without repeated odd parts modulo 6 and 10, Ramanujan J.]`. Whether G61 is a combination of classical mock theta functions was not examined `[TODO: RESULT]`.
 
