@@ -6,18 +6,29 @@ This repo turns that question into code. Three hypotheses are implemented as bli
 
 No mysticism. No black-box model. Pure standard-library Python, with every number reproducible from the scripts in `src/`.
 
-## Results at a glance
+## Results at a glance — final, 2026-12-07
 
 | Simulator | Idea | Hold-out (5 formulas) |
 |---|---|---|
 | **H1** | Table patterns + analogy | 2/5 (+1 by brute force only) |
 | **H2** | Structural constraints + exact integer relations | **4/5** |
 | **H3** | Eulerian grammar + triage | 1/5 |
-| **H3′** | Sign-flip neighbours of product identities | **14/29 out-of-sample, vs 2.1% baseline** |
+| **H3′** | Sign-flip neighbours of product identities | Pre-registered test **FAILED: 6/17**, 61 candidates |
 
-The headline result is **H3′**. Take a known sum = product identity, flip the sign inside its Pochhammer symbols — `(1 − q^k)` → `(1 + q^k)` — and keep only the neighbours whose coefficients do not explode. On 10,556 unseen series, that simple rule finds deep indefinite-theta structure at **48.3% (14/29)**, against **2.1% (34/1583)** for other series: ~22× enrichment.
+**Bottom line: no new theorem. Nothing in this repo is claimed to be new.**
 
-H2 is the strongest overall simulator: it generates **16/16** of Ramanujan's 1914 rational 1/π series, plus 13 additional valid series not in that paper.
+The program succeeds in the program sense, but not in the epistemological sense: the 5 hold-out targets were known in advance, and the variables, tables, and grid ranges were chosen with the answers in mind. That is designer leakage, stated up front in `docs/REPORT.md`.
+
+H2 is the strongest simulator: it regenerates **29/36** convergent rational 1/π series in Guillera's table — 16/16 of Ramanujan's 1914 rational series, plus 13 additional — **all 29 are known, none is new**.
+
+H3′ is a partial mechanism, not a generator. Out-of-sample, sign-flip neighbours land in class M at **48.3% (14/29)**, against **2.1% (34/1583)** for other series: ~22× enrichment. But the pre-registered pre-1920 test failed (6/17, 61 candidates), and sign-flip itself is not original — it is in Ramanujan's last letter, Bringmann–Ono, and Gordon–McIntosh. The narrow claim here is only that it was turned into a runnable, statistically validated sieve.
+
+## What was checked after the main run — all known / all failed
+
+- **R1–R24:** all 24 residuals are known. R1 = Slater (38) + (39), termwise, verified to q^1500. No new identity. See `docs/116/REPORT_116.md` for the method, and the Tasks 1–3 report.
+- **13 extra 1/π series:** all in Guillera arXiv:1908.05123, Tables 1–2. None is new.
+- **Bivariate generator:** pre-registered test FAILED. Main: 78 parents, 133 candidates, 15/17 FAIL. Tightened (one pre-declared k=0 flatness rule): 133 → 99 candidates, still 15/17 FAIL.
+- **116 NOT REDUCED series:** final check, 2026-12-07. **No new theorem, none survives.** 30 are published objects in disguise (19 named mock theta / Slater products, 2 infinite products, 4 theta × partial theta, 5 two-term combinations), verified to q^579. G61/G02 are the only pair passing the mock-modularity cusp test, and they are known (M₂-rank, Lovejoy–Osburn). 80 fail a necessary condition for (mock) modularity (36 irrational growth exponent, 44 fail the all-orders cusp expansion). 4 could not be tested (A24, A30, A31, A37). Bailey proof attempt failed at the first step: for A34, 19 weightings, no closed-form Bailey-inverse α_n. Correction: "116 NOT REDUCED" should read **86** — the two-term rule missed 30 reductions. Full report: `docs/116/REPORT_116.md`.
 
 ## Quickstart
 
@@ -26,27 +37,26 @@ H2 is the strongest overall simulator: it generates **16/16** of Ramanujan's 191
 python3 src/ramanujan_checks.py        # verification pipeline, ~17 s
 python3 src/ramanujan_hypotheses.py    # main run: H1 / H2 / H3, ~8 min on this machine
 python3 src/ramanujan_hecke_probe.py   # stage 4 + H3' test, same directory as above
+python3 src/ramanujan_check_116.py     # 116-series check, 237 s
 ```
 
 ## What this is
 
-- A **method paper in code**: a frozen search space, a hold-out test, countable false positives, and a positive control.
+- A **method paper in code**: a frozen search space, a hold-out test, countable false positives, and a positive control — plus honest negative results.
 - The positive control is strict: the stage-4 probe re-finds **34/34** labelled mock-theta functions expressible in its grammar, none missed.
-- The same probe leaves **24 residual identities, R1–R24**, exact to q^600, with no labelled match. Their novelty is **not established** — see `docs/REPORT.md`.
+- The same probe leaves **24 residual identities, R1–R24**, exact to q^600 — all now shown to be known.
 
 ## What this is not
 
-This does **not** prove Ramanujan used these procedures.
+This does **not** prove Ramanujan used these procedures, and it does **not** claim a new identity or theorem.
 
-The 5 hold-out targets were known in advance, and the variables (P, Q, R), signature tables, and grid ranges were chosen with the answers in mind. That is designer leakage, stated up front in `docs/REPORT.md`.
-
-What survives that caveat:
+What survives the designer-leakage caveat:
 
 1. **Zero-free-parameter censuses** — e.g. in the quartic theory, the N ≤ 1000 with integral 1/X are exactly N = 5, 6, 9, 10, 13, 18, 22, 25, 37, 58, matching his (35)–(44) one-to-one.
 2. **Reproduced errors** — the 1/θ₄ integer claim first fails at n = 20; the 24λ ≡ 1 conjecture first fails at λ = 243; the miner's false positive p(23n+12) ≡ 0 (mod 11) has 9 table instances, more than he gave for mod 49, 121, or 125 — yet he never published it.
 3. **Frozen thresholds classify unknown objects** — 7 mock-theta series the author did not know were in the grammar all landed in class M.
 
-Calibrated confidence that the program (or a close variant) was his actual mechanism: H2 65%, H1 25% as a general mechanism, H3 25%, H3′ 50%.
+Calibrated confidence that the program (or a close variant) was his actual mechanism: H2 65%, H1 25% as a general mechanism, H3 25%, H3′ main mechanism ~15% (sign-flip was one operation he used: >80%).
 
 ## Repo map
 
@@ -56,15 +66,21 @@ src/
   ramanujan_hypotheses.py    # H1 / H2 / H3 blind simulators (1,757 lines)
   ramanujan_hecke_probe.py   # stage 4 lookup + H3' test (590 lines)
   ramanujan_second_sieve.py  # second sieve for the 60 unnamed class-M members
+  ramanujan_check_116.py     # 116-series check (1,290 lines)
+  make_report_116.py         # builds REPORT_116.md from the 116 log
 docs/
   REPORT.md                  # full report: evidence, hold-out table, confidence, open problems
+  116/
+    REPORT_116.md            # 116-series check: 30 found, 80 fail modularity, 4 untestable
+    ramanujan_116_list.txt   # the 116 series in full
+    ramanujan_116_status.txt # one status line per series
+  ramanujan_hypotheses.pdf / ramanujan_hecke_probe.pdf (+ logs)
 logs/
   ramanujan_hypotheses_log.txt
   ramanujan_hecke_probe_log.txt
+  ramanujan_check_116_log.txt
   verification_*.txt         # independent re-run, 2026-12-06 (see below)
 ```
-
-The 4 code/log PDFs from the original run are not in this snapshot (binary upload limit); they will be added to `docs/` separately.
 
 ## Reproducibility
 
@@ -76,11 +92,17 @@ Independently re-run on 2026-12-06, from the `.py` files in this repo:
 
 Logs: `logs/verification_hypotheses_2026-12-06.txt`, `logs/verification_hecke_probe_2026-12-06.txt`.
 
+The 116 check was verified from its own log on 2026-12-07: 237 s, 30 reduced, 86 not reduced, 36 ruled out by irrational κ, 44 fail the cusp test, 2 pass (G61/G02, known), 4 not testable.
+
 ## Next steps
 
-- [ ] Literature check for R1–R24 and the 13 extra 1/π series.
+- [x] Literature check for R1–R24 and the 13 extra 1/π series — all known.
+- [x] Re-run H3′ using only identities Ramanujan demonstrably had before 1920 — FAILED 6/17.
+- [x] Bivariate generator retest — FAILED 15/17.
+- [x] 116-series check — no surviving candidate.
+- [ ] Workshop paper (8 pages, AI for Math): H2 as protagonist, failures included, conclusion program-yes / epistemology-no, no new theorem.
 - [ ] Blind-designer experiment: a fresh agent/model gets only Carr-level formulas and tables, and must choose its own variables and grids. Pass: ≥8/16 rational series, ≤2× the candidate count.
-- [ ] Re-run H3′ using only identities Ramanujan demonstrably had before 1920. A single-pair sign-flip precedent already exists (Andrews 2012, (1.14) vs Slater (39)); the novelty claim here is the **systematised sieve**, not the flip itself.
+- [ ] Future work (not a claim): use the cusp test as the generator's filter in place of flatness triage — it was the only test that separated G61 from the rest.
 
 ## Citation
 

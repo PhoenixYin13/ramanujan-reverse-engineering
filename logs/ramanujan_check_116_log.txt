@@ -1,0 +1,581 @@
+== the 116 NOT REDUCED series of Task 1: exact list, reductions to library objects, independent objects, Bailey inversion ==
+
+-- STEP 1: exact list --
+  Task 1 log: ramanujan_reduce_candidates_log.txt;  ids on the line 'left with no relation': 116;  of these printed in full in the log: 116
+  every one of the 116 rebuilt from the project's code with the same text as in the log: True   (3s)
+  list written to ramanujan_116_list.txt (cleanest first)
+
+-- STEP 2: one or two library objects --
+  probe log: 24 residuals, 79 labelled series, 12 eta-quotient multiples, 7 partial thetas
+  known objects: 45 named, 301 before closure, 455 after closure under q -> -q (all) and q -> +-q^2 (named)  {'named': 149, 'product': 181, 'labelled': 73, 'eta-multiple': 12, 'partial theta': 8, 'residual': 32}   (68s)
+  pool: 455 objects of Task 1, 2018 after closure under q -> q^m, m in (2, 3, 4, 6, 8)   (68s)
+  hashing done: 5193 keys   (68s)
+
+  G19 SAME      sum q^((4 n^2 +4 n)/2) 1 / (q^4;q^8)_{n+1}   <- half half-shift [parent 2.5.9]
+        U = {named} [phi (10th)](q^4)
+  G17 SAME      sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^8)_{n+1}   <- half half-shift [parent 2.5.8]
+        U = q^-4 {named} [psi (10th)](q^4)
+  G23 SAME      sum q^((4 n^2 +4 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1}   <- half half-shift [parent 2.6.3]
+        U = {named} [rho (6th)](q^4)
+  G22 SAME      sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1}   <- half half-shift [parent 2.6.2]
+        U = q^-4 {named} [sigma (6th)](q^4)
+  G46 SAME      sum q^((6 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}   <- half half-shift [parent 2.10.6]
+        U = q^-1 {product} parent 2.5.5(-q): sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(q^4;q^4)_n - q^-1
+  G52 SAME      sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}   <- half half-shift [parent 2.14.2]
+        U = q^-2 {product} sum q^(2n^2) 1 / (q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n - q^-2
+  G41 SAME      sum q^((6 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}   <- half half-shift [parent 2.10.4]
+        U = q^-3 {product} sum q^(3n^2) 1 / (q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n - q^-3
+  G51 SAME      sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1}   <- half half-shift [parent 2.14.1]
+        U = q^-4 {product} sum q^(2n^2+2n) 1 / (q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n - q^-4
+  G54 SAME      sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 2.20.5]
+        U = q^-2 {product} [sum q^(n^2) 1 / (q;q^2)_n(q^2;q^2)_n  = MSZ 2.20.2 [Rogers 1894; S.79/S.98]](q^2) - q^-2
+  G53 SAME      sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 2.20.1]
+        U = q^-4 {product} [sum q^(n^2+n) 1 / (q;q^2)_n(q^2;q^2)_n  = MSZ 2.20.3 [Rogers 1894; S.99]](q^2) - q^-4
+  G25 SAME      sum q^((4 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1}   <- half half-shift [parent 2.6.5]
+        U = q^-2 {product} parent 2.3.5(-q): sum q^((4 n^2 +0 n)/2) (-q;q^2)_n^2 / (q^2;q^4)_n(q^4;q^4)_n - q^-2
+  G49 SAME      sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 2.12.2]
+        U = (1/2) q^-4 {product} [sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(q^2;q^2)_n  = MSZ 2.3.6 [Ramanujan, LN-II Entry 4.2.10; S.48]](q^2) - 1/2q^-4
+  G30 SAME      sum q^((8 n^2 +8 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1}   <- half half-shift [parent 2.7.3]
+        U = {named} [F2 (7th)](q^4)
+  G59 SAME      sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 3.21.2]
+        U = q^-1 {product} sum q^(n^2) 1 / (q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n - q^-1
+  G60 SAME      sum q^((2 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 3.21.3]
+        U = q^-3 {product} sum q^(n^2+2n) 1 / (q;q^2)_n(q^2;q^2)_n(-q^2;q^2)_n - q^-3
+  G29 SAME      sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1}   <- half half-shift [parent 2.7.2]
+        U = {named} [F1 (7th)](q^4)
+  G26 SAME      sum q^((4 n^2 +8 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1}   <- half half-shift [parent 2.6.12]
+        U = q^-2 {product} class-P neighbour: sum q^((4 n^2 +0 n)/2) (-q^2;q^4)_n / (q^2;q^4)_n(q^4;q^4)_n - q^-2
+  G73 SAME      sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(q^4;q^4)_{n+1}(-q^2;q^4)_{n+1}   <- half half-shift [parent 2.7.1(-q)]
+        U = q^-4 {product} [sum q^(n^2) 1 / (q;q)_n(q;q^2)_n  = MSZ 2.14.3 [Rogers 1894; S.61]](q^4) - q^-4
+  G27 SAME      sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_{n+1}(-q^2;q^4)_{n+1}   <- half half-shift [parent 2.7.1]
+        U = q^-4 {named} [F0 (7th)](q^4) - q^-4
+  (single-object tests done, 69s)
+
+  G33 PRODUCT   sum q^((2 n^2 +4 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1}   <- half half-shift [parent 2.8.6]
+        U(q) = W(q^1);  1 + q W = prod_d f(-q^d)^(e_d), f(-q) = (q;q)_inf, {d: e_d} = {1: -1, 2: 1, 4: -1, 8: 2, 16: -1}   (exponents checked to q^400)
+  G81 PRODUCT   sum q^((8 n^2 +8 n)/2) (-q^12;q^12)_n / (q^8;q^8)_n(q^4;q^8)_{n+1}(-q^4;q^4)_n   <- half half-shift [parent 2.36.6(-q)]
+        U(q) = W(q^4);  W = prod_d f(-q^d)^(e_d), f(-q) = (q;q)_inf, {d: e_d} = {1: -1, 3: 2, 6: -1, 9: -1, 18: 1}   (exponents checked to q^400)
+  G47 LAMBERT   sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n   <- flip x=-1 in (-q;q^2)_n [parent 2.12.2] mirror image of G75
+        U = (-q;q^2)_inf * sum_k q^k / (-q;q^2)_{k+1}   (exact to q^579);  the inner sum is of class T0, 10 nonzero coefficients below q^140: 1 + q^2 - q^10 - q^16 + q^32 + q^42 - q^66 - q^80 + q^112 ...
+  G75 LAMBERT   sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n   <- flip x=-1 in (-q;q^2)_n [parent 2.12.2(-q)] mirror image of G47
+        U = (q;q^2)_inf * sum_k (-q)^k / (q;q^2)_{k+1}   (exact to q^579);  the inner sum is of class T0, 10 nonzero coefficients below q^140: 1 + q^2 - q^10 - q^16 + q^32 + q^42 - q^66 - q^80 + q^112 ...
+  G31 LAMBERT   sum q^((1 n^2 +3 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n   <- flip x=-1 in (-q;q^2)_n [parent 2.8.5]
+        U = (-q;q)_inf * sum_k q^k / (-q;q)_{2k+1}   (exact to q^579);  the inner sum is of class T0, 13 nonzero coefficients below q^140: 1 + q^2 - q^3 - q^7 + q^17 + q^25 - q^28 - q^38 + q^58 ...
+  G34 LAMBERT   sum q^((1 n^2 +1 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n   <- flip x=-1 in (-q;q^2)_n [parent 2.8.7]
+        U = (-q;q)_inf * sum_k q^k / (-q;q)_{2k}   (exact to q^579);  the inner sum is of class T0, 14 nonzero coefficients below q^140: 1 + q - q^6 - q^11 + q^13 + q^20 - q^35 - q^46 + q^50 ...
+  G50 TWO-TERM  sum q^((2 n^2 +4 n)/2) 1 / (q;q)_n   <- remove x=0 in (q;q^2)_{n+1} [parent 2.14.1]
+        q U = {product} sum q^(n^2) 1 / (q;q)_n  = MSZ 2.5.3 [Rogers 1894; S.18 = (B) of the letter]
+          + - {product} sum q^(n^2+n) 1 / (q;q)_n  = MSZ 2.5.1 [Rogers 1894; S.14]
+  G37 TWO-TERM  sum q^((1 n^2 +3 n)/2) (-q;q)_n / (q;q)_n   <- remove x=0 in (q;q^2)_{n+1} [parent 2.10.1]
+        q U = - {product} sum q^(n(n+1)/2) (-q;q)_n / (q;q)_n  = MSZ 2.4.3 [[L]; S.8] = MSZ 2.4.4 [[H]; S.51]
+          + {product} sum q^(n^2) (-q^2;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}  = MSZ 2.4.5 [Ramanujan, LN-II Entry 1.7.14; S.12] = MSZ 2.4.7 [Ramanujan, LN-II Entry 1.7.13] = MSZ 2.4.6 [[L]] = MSZ 2.4.8 [[H]; S.47]
+  (two-term test done, 165s)
+  STEP 2: SAME 19, RATIONAL 0, PRODUCT 2, LAMBERT 4, TWO-TERM 2, left 89
+
+-- STEP 3: contiguity families (relations with coefficients in Z[q], degree <= 12, verified to q^579) --
+  A25 FAMILY    sum q^(n(n+1)/2) (-q;q)_n / (q;q^2)_n   <- grammar A
+        (1 + q) U = q M1 + q M2 + 1
+            M1 = sum q^((1 n^2 +1 n)/2) (-q;q)_n / (q;q^2)_{n+1}  = {named} rho (6th)
+            M2 = sum q^((1 n^2 +3 n)/2) (-q;q)_n / (q;q^2)_{n+1}  = q^-1 {named} sigma (6th)
+  G05 DEPENDENT sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1}   <- remove x=0 in (q;q)_n [parent 2.3.4]
+        U = M1 + q M2
+            M1 = sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_n  = {open target} A04: sum q^(n^2) (-q;q)_n / (q;q^2)_n
+            M2 = sum q^((2 n^2 +4 n)/2) (-q;q)_n / (q;q^2)_{n+1}  = (1/2) q^-1 {open target} G04: sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n - 1/2q^-1
+  G24 DEPENDENT sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1}   <- remove x=0 in (q;q)_n [parent 2.6.5]
+        q U = q M1 + M2 - q M3 - 1
+            M1 = sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_n  = {open target} A18: sum q^(n^2+n) (-q;q)_n / (q;q^2)_n
+            M2 = sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_n  = {open target} A04: sum q^(n^2) (-q;q)_n / (q;q^2)_n
+            M3 = sum q^((2 n^2 +4 n)/2) (-q;q)_n / (q;q^2)_{n+1}  = (1/2) q^-1 {open target} G04: sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n - 1/2q^-1
+  G74 FAMILY    sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n   <- remove x=0 in (q^2;q^2)_n [parent 2.7.2(-q)] mirror image of G28
+        (1 + q) U = q M1 - M2 + 2
+            M1 = sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(-q^2;q^2)_n  = {labelled} companion q^(2n^2+2n)/(-q;q)_{2n+1}(-q): sum q^(2n^2+2n) 1 / (-q^2;q^2)_n(q;q^2)_{n+1}
+            M2 = sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n  = {labelled} Andrews 2012 (1.14)(-q): sum q^(2n^2) 1 / (q;q^2)_n(-q^2;q^2)_n
+  G28 FAMILY    sum q^((4 n^2 +4 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n   <- remove x=0 in (q^2;q^2)_n [parent 2.7.2] mirror image of G74
+        (1 - q) U = - q M1 - M2 + 2
+            M1 = sum q^((4 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^2;q^2)_n  = {named} companion of Andrews 2012 (1.14)
+            M2 = sum q^((4 n^2 +0 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n  = {named} Andrews 2012 (1.14)
+
+  STEP 3 done (169s).  Of the 116:  SAME 19, RATIONAL 0, PRODUCT 2, LAMBERT 4, TWO-TERM 2, FAMILY 3  (= 30 reduced to library objects);
+  DEPENDENT on open targets 2, MIRROR of an open target 19, OPEN and independent under these tests 65
+  open, independent (cleanest first; [k library members, m open targets found in its family]):
+  A34  sum q^(2n^2) (q;q^2)_n                                                       [0, 0]  <- grammar A mirror image of A35
+  A10  sum q^(n^2+n) (q;q^2)_n                                                      [0, 0]  <- grammar A mirror image of A12
+  A33  sum q^(2n^2) 1 / (-q;q)_n                                                    [0, 0]  <- grammar A
+  A36  sum q^(2n^2) (-q^2;q^2)_n                                                    [0, 0]  <- grammar A
+  A23  sum q^(n(n+1)/2) (-q;q^2)_n                                                  [0, 0]  <- grammar A
+  A24  sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n                                            [0, 0]  <- grammar A
+  G56  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n                                          [0, 0]  <- remove x=0 in (q^2;q^2)_{2n} [parent 2.24.2] mirror image of G78
+  G43  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n                                         [0, 0]  <- remove x=0 in (q;q)_n [parent 2.10.5]
+  G66  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n                                         [0, 0]  <- remove x=0 in (q^4;q^4)_n [parent 2.5.5(-q)] mirror image of G10
+  G68  sum q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n                                         [0, 1]  <- remove x=0 in (q^4;q^4)_n [parent 2.5.7(-q)] mirror image of G15
+  G64  sum q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                                       [0, 0]  <- remove x=0 in (-q;q^2)_n [parent 2.5.5(-q)] mirror image of G09
+  G67  sum q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                                       [0, 1]  <- remove x=0 in (-q;q^2)_n [parent 2.5.7(-q)] mirror image of G14
+  G16  sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                                      [0, 0]  <- flip x=-1 in (q^4;q^4)_n [parent 2.5.8] mirror image of G69
+  G18  sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                                      [0, 1]  <- flip x=-1 in (q^4;q^4)_n [parent 2.5.9] mirror image of G70
+  G40  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}                                     [0, 1]  <- remove x=0 in (q;q)_n [parent 2.10.4]
+  G45  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}                                     [0, 2]  <- remove x=0 in (q;q)_n [parent 2.10.6]
+  G63  sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n                                   [0, 0]  <- remove x=0 in (q;q)_{2n+1} [parent 2.4.7(-q)]
+  G11  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q^4;q^4)_n                                [0, 1]  <- remove x=0 in (-q;q^2)_{n+1} [parent 2.5.6]
+  G13  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}                             [0, 2]  <- remove x=0 in (q^4;q^4)_n [parent 2.5.6]
+  A37  sum q^(2n^2) (q;q)_n(q;q)_n                                                  [0, 0]  <- grammar A
+  A08  sum q^(n^2) (q;q^2)_n(-q;q^2)_n                                              [0, 0]  <- grammar A
+  A04  sum q^(n^2) (-q;q)_n / (q;q^2)_n                                             [0, 0]  <- grammar A
+  A02  sum q^(n^2) (-q;q^2)_n / (-q;q)_n                                            [0, 0]  <- grammar A
+  A38  sum q^(2n^2) (q;q)_n / (-q;q^2)_n                                            [0, 0]  <- grammar A
+  A01  sum q^(n^2) (q;q)_n / (-q^2;q^2)_n                                           [0, 0]  <- grammar A
+  A05  sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n                                           [0, 0]  <- grammar A
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n                                           [1, 0]  <- grammar A
+  A18  sum q^(n^2+n) (-q;q)_n / (q;q^2)_n                                           [0, 1]  <- grammar A
+  A40  sum q^(2n^2) 1 / (-q;q)_n(q;q^2)_n                                           [0, 0]  <- grammar A
+  A41  sum q^(2n^2) (-q;q^2)_n / (-q;q)_n                                           [0, 0]  <- grammar A
+  A06  sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n                                          [0, 0]  <- grammar A
+  A16  sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n                                          [0, 1]  <- grammar A
+  A39  sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n                                          [0, 0]  <- grammar A
+  A43  sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n                                          [2, 0]  <- grammar A mirror image of A45
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n                                         [0, 0]  <- grammar A
+  A07  sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n                                         [0, 0]  <- grammar A
+  A13  sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n                                         [0, 1]  <- grammar A
+  A19  sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n                                         [0, 0]  <- grammar A mirror image of A21
+  A30  sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n                                         [0, 0]  <- grammar A
+  A27  sum q^(n(n+1)/2) (-q;q)_n(-q^2;q^2)_n                                        [0, 0]  <- grammar A
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n                                        [0, 0]  <- grammar A
+  A44  sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n                                        [0, 0]  <- grammar A mirror image of A46
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n                                       [0, 1]  <- grammar A
+  A28  sum q^(n(n+1)/2) (-q;q^2)_n / (q;q^2)_n                                      [0, 0]  <- grammar A
+  A32  sum q^(n(n+1)/2) (-q;q^2)_n(-q^2;q^2)_n                                      [0, 0]  <- grammar A
+  A29  sum q^(n(n+1)/2) (-q^2;q^2)_n / (q;q^2)_n                                    [0, 0]  <- grammar A
+  G35  sum q^((1 n^2 +1 n)/2) (-q;q^2)_n(-q;q)_n                                    [0, 0]  <- remove x=0 in (q;q)_{2n+1} [parent 2.8.7]
+  A31  sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n                                  [0, 0]  <- grammar A
+  G04  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n                                  [0, 2]  <- remove x=0 in (q;q)_n [parent 2.3.3]
+  G42  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n                                 [0, 0]  <- flip x=-1 in (q;q)_n [parent 2.10.5]
+  G36  sum q^((1 n^2 +1 n)/2) (-1;q^2)_n / (q;q^2)_n                                [0, 1]  <- remove x=0 in (q;q)_n [parent 2.8.8]
+  G57  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q;q^2)_n                               [0, 0]  <- remove x=0 in (q^2;q^2)_{2n} [parent 2.36.6] mirror image of G79
+  G21  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n                             [1, 0]  <- flip x=-1 in (q^4;q^4)_n [parent 2.6.2] mirror image of G72
+  G39  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                             [0, 1]  <- flip x=-1 in (q;q)_n [parent 2.10.4]
+  G44  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                             [0, 2]  <- flip x=-1 in (q;q)_n [parent 2.10.6]
+  G65  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n                             [0, 0]  <- flip x=-1 in (q^4;q^4)_n [parent 2.5.5(-q)]
+  G32  sum q^((1 n^2 +1 n)/2) (-q^2;q^2)_n / (q;q^2)_{n+1}                          [0, 1]  <- remove x=0 in (q;q)_n [parent 2.8.6]
+  G12  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n                 [0, 0]  <- flip x=-1 in (q^4;q^4)_n [parent 2.5.6]
+  G03  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                          [3, 0]  <- flip x=-1 in (q;q)_n [parent 2.3.3]
+  G38  sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                          [3, 0]  <- flip x=-1 in (q;q)_n [parent 2.10.3]
+  G62  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n                    [1, 0]  <- flip x=-1 in (q;q)_{2n} [parent 2.3.6(-q)] mirror image of G07
+  G58  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n                  [0, 0]  <- remove x=0 in (q;q^2)_n [parent 2.36.6] mirror image of G80
+  G61  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n                 [0, 0]  <- root x=exp(pi i/3) in (q^2;q^2)_n^2 [parent 2.1.10(-q)] mirror image of G02
+  G48  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n               [1, 0]  <- flip x=-1 in (q;q)_{2n+1} [parent 2.12.2] mirror image of G76
+  G55  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n               [0, 0]  <- flip x=-1 in (q^2;q^2)_{2n} [parent 2.24.2] mirror image of G77
+
+-- STEP 4: Bailey inversion (alpha_n for n <= 8, 19 splits, 75 normalisations) --
+  control (known cases):
+  Rogers-Ramanujan G(q) = sum q^(n^2)/(q;q)_n: SHORT  [base q, a = 1, weight q^(n^2) a^n]  for  alpha_n
+        number of terms, n = 1..8: [2, 2, 2, 2, 2, 2, 2, 2];  largest coefficient: 1
+        n = 1: -q - q^2
+        n = 2: q^5 + q^7
+        n = 3: -q^12 - q^15
+  Rogers-Ramanujan G(q) = sum q^(n^2)/(q;q)_n: SHORT  [base q, a = q, weight q^(n^2) a^n]  for  (1 - q) alpha_n
+        number of terms, n = 1..8: [6, 7, 11, 18, 19, 23, 27, 31];  largest coefficient: 2
+        n = 1: q^-1 - 1 - q - q^2 + q^3 + q^4
+        n = 2: q^-2 - q^-1 - 1 + q^4 + 2q^5 - q^8 - q^10
+        n = 3: q^-3 - q^-2 - q^-1 + q^2 + q^5 + q^6 - 2q^9 - q^11 - q^12 + q^16 + q^19
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n: SHORT  [base q, a = 1, weight q^(n^2) a^n]  for  alpha_n
+        number of terms, n = 1..8: [2, 5, 6, 8, 10, 13, 14, 15];  largest coefficient: 4
+        n = 1: -3q + q^2
+        n = 2: 2q^3 + 2q^4 - q^5 - 2q^6 + q^7
+        n = 3: -2q^6 - 2q^8 + 4q^11 - q^12 - 2q^14 + q^15
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2: SHORT  [base q, a = 1, weight q^(n^2) a^n]  for  alpha_n * (1 + q^(n))
+        number of terms, n = 1..8: [1, 1, 1, 1, 1, 1, 1, 1];  largest coefficient: 1
+        n = 1: -4q
+        n = 2: 4q^3
+        n = 3: -4q^6
+  psi1(q), 5th order = sum q^(n(n+1)/2) (-q;q)_n: SHORT  [base q, a = q, weight (rho;q)_n (-rho)^n q^(n(n-1)/2), rho = -q]  for  (1 - q) alpha_n
+        number of terms, n = 1..8: [6, 7, 11, 18, 19, 23, 27, 31];  largest coefficient: 2
+        n = 1: -q - q^2 + q^3 + q^4 + q^5 - q^6
+        n = 2: q^3 + q^5 - 2q^8 - q^9 + q^13 + q^14 - q^15
+        n = 3: -q^6 - q^9 + q^13 + q^14 + 2q^16 - q^19 - q^20 - q^23 + q^26 + q^27 - q^28
+  F0(q), 7th order = sum q^(n^2) (q;q)_n/(q;q)_2n: SHORT  [base q, a = 1, weight q^(n^2) a^n]  for  alpha_n
+        number of terms, n = 1..8: [1, 3, 3, 4, 5, 7, 7, 7];  largest coefficient: 2
+        n = 1: -2q
+        n = 2: -q^2 + 2q^3 + q^4
+        n = 3: 2q^5 - 2q^6 - 2q^8
+  F0(q), 7th order = sum q^(n^2) (q;q)_n/(q;q)_2n: SHORT  [base q, a = q, weight q^(n^2) a^n]  for  (1 - q) alpha_n / (1 - q^(2n+1))
+        number of terms, n = 1..8: [2, 5, 8, 12, 16, 21, 28, 34];  largest coefficient: 4
+        n = 1: q^-1 - 2
+        n = 2: q^-2 - 2q^-1 - 1 + 2q + q^2
+        n = 3: q^-3 - 2q^-2 - q^-1 + 2 + q + 2q^2 - 2q^3 - 2q^5
+  the open series:
+  A34  sum q^(2n^2) (q;q^2)_n: no short alpha_n in 19 splits
+  A10  sum q^(n^2+n) (q;q^2)_n: no short alpha_n in 19 splits
+  A33  sum q^(2n^2) 1 / (-q;q)_n: no short alpha_n in 19 splits
+  A36  sum q^(2n^2) (-q^2;q^2)_n: no short alpha_n in 19 splits
+  A23  sum q^(n(n+1)/2) (-q;q^2)_n: no short alpha_n in 19 splits
+  A24  sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n: no short alpha_n in 19 splits
+  G56  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n: no short alpha_n in 19 splits
+  G43  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n: no short alpha_n in 19 splits
+  G66  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n: no short alpha_n in 19 splits
+  G68  sum q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n: no short alpha_n in 19 splits
+  G64  sum q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n: no short alpha_n in 19 splits
+  G67  sum q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n: no short alpha_n in 19 splits
+  G16  sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n: no short alpha_n in 19 splits
+  G18  sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n: no short alpha_n in 19 splits
+  G40  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}: no short alpha_n in 19 splits
+  G45  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}: no short alpha_n in 19 splits
+  G63  sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n: no short alpha_n in 19 splits
+  G11  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q^4;q^4)_n: no short alpha_n in 19 splits
+  G13  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}: no short alpha_n in 19 splits
+  A37  sum q^(2n^2) (q;q)_n(q;q)_n: no short alpha_n in 19 splits
+  A08  sum q^(n^2) (q;q^2)_n(-q;q^2)_n: no short alpha_n in 19 splits
+  A04  sum q^(n^2) (-q;q)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  A02  sum q^(n^2) (-q;q^2)_n / (-q;q)_n: no short alpha_n in 19 splits
+  A38  sum q^(2n^2) (q;q)_n / (-q;q^2)_n: no short alpha_n in 19 splits
+  A01  sum q^(n^2) (q;q)_n / (-q^2;q^2)_n: no short alpha_n in 19 splits
+  A05  sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n: no short alpha_n in 19 splits
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n: no short alpha_n in 19 splits
+  A18  sum q^(n^2+n) (-q;q)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  A40  sum q^(2n^2) 1 / (-q;q)_n(q;q^2)_n: no short alpha_n in 19 splits
+  A41  sum q^(2n^2) (-q;q^2)_n / (-q;q)_n: no short alpha_n in 19 splits
+  A06  sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n: no short alpha_n in 19 splits
+  A16  sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n: no short alpha_n in 19 splits
+  A39  sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n: no short alpha_n in 19 splits
+  A43  sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n: no short alpha_n in 19 splits
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  A07  sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  A13  sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n: no short alpha_n in 19 splits
+  A19  sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  A30  sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n: no short alpha_n in 19 splits
+  A27  sum q^(n(n+1)/2) (-q;q)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  A44  sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n: no short alpha_n in 19 splits
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  A28  sum q^(n(n+1)/2) (-q;q^2)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  A32  sum q^(n(n+1)/2) (-q;q^2)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  A29  sum q^(n(n+1)/2) (-q^2;q^2)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  G35  sum q^((1 n^2 +1 n)/2) (-q;q^2)_n(-q;q)_n: no short alpha_n in 19 splits
+  A31  sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  G04  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  G42  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n: no short alpha_n in 19 splits
+  G36  sum q^((1 n^2 +1 n)/2) (-1;q^2)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  G57  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q;q^2)_n: no short alpha_n in 19 splits
+  G05  sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1}: no short alpha_n in 19 splits
+  G24  sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1}: no short alpha_n in 19 splits
+  G21  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n: no short alpha_n in 19 splits
+  G39  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n: no short alpha_n in 19 splits
+  G44  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n: no short alpha_n in 19 splits
+  G65  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n: no short alpha_n in 19 splits
+  G32  sum q^((1 n^2 +1 n)/2) (-q^2;q^2)_n / (q;q^2)_{n+1}: no short alpha_n in 19 splits
+  G12  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n: no short alpha_n in 19 splits
+  G03  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n: no short alpha_n in 19 splits
+  G38  sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n: no short alpha_n in 19 splits
+  G62  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n: no short alpha_n in 19 splits
+  G58  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n: no short alpha_n in 19 splits
+  G61  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n: no short alpha_n in 19 splits
+  G48  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n: no short alpha_n in 19 splits
+  G55  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n: no short alpha_n in 19 splits
+  STEP 4 done (195s): open series with a short alpha_n: 0
+
+-- STEP 5: growth exponent at the cusps q -> 1 and q -> -1 --
+  For a series with positive terms on 0 < q < 1,  t log U(e^-t) -> max_{0<z<=1} V(z)  as t -> 0+  (Laplace's method on the summand at n = -ln z / t),
+  V(z) = -(a/2) ln^2 z + sum_i (e_i/d_i) (Li2(s_i z^d_i) - Li2(s_i)).   kappa = max V / pi^2.   The same for U(-q) when its terms are positive.
+  The holomorphic part of a (mock) modular form grows like exp(4 pi^2 Delta / t) with Delta rational, so kappa must be rational at every cusp.
+  kappa = 0 means no exponential growth: the test says nothing.  'NOT RATIONAL' = no p/q with q <= 3000 within 1e-30 (numerical, not a proof).
+  control:
+  Rogers-Ramanujan G(q)                                              q -> 1: kappa = 1/15
+  psi1(q), 5th order                                                 q -> 1: kappa = 1/60
+  phi0(q), 5th order = sum q^(n^2) (-q;q^2)_n                        q -> 1: kappa = 1/120
+  rho(q), 6th order = sum q^(n(n+1)/2) (-q;q)_n/(q;q^2)_{n+1}        q -> 1: kappa = 1/12
+  omega(q), 3rd order = sum q^(2n^2+2n)/(q;q^2)_{n+1}^2              q -> 1: kappa = 1/12;  q -> -1: kappa = 0
+  Nahm sum, A = 3/2: sum q^((3n^2+n)/2)/(q;q)_n  (not modular)       q -> 1: kappa = 0.0573916979593656769430 NOT RATIONAL
+  the series not reduced:
+  A34  sum q^(2n^2) (q;q^2)_n                                                       q -> 1: kappa = 0;  q -> -1: kappa = 0.0049138666425456899757 NOT RATIONAL
+  A10  sum q^(n^2+n) (q;q^2)_n                                                      q -> 1: kappa = 0;  q -> -1: kappa = 1/120
+  A35  sum q^(2n^2) (-q;q^2)_n                                                      q -> 1: kappa = 0.0049138666425456899757 NOT RATIONAL;  q -> -1: kappa = 0
+  A12  sum q^(n^2+n) (-q;q^2)_n                                                     q -> 1: kappa = 1/120;  q -> -1: kappa = 0
+  A33  sum q^(2n^2) 1 / (-q;q)_n                                                    q -> 1: kappa = 0
+  A36  sum q^(2n^2) (-q^2;q^2)_n                                                    q -> 1: kappa = 0.0049138666425456899757 NOT RATIONAL;  q -> -1: kappa = 0.0049138666425456899757 NOT RATIONAL
+  A23  sum q^(n(n+1)/2) (-q;q^2)_n                                                  q -> 1: kappa = 0.0129708176869838281951 NOT RATIONAL
+  A24  sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n                                            q -> 1: kappa = 0
+  G56  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n                                          q -> 1: kappa = 0.0053613364760656593155 NOT RATIONAL
+  G43  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n                                         q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+  G66  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n                                         q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+  G68  sum q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n                                         q -> 1: kappa = 0.0286958489796828384715 NOT RATIONAL
+  G64  sum q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                                       q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+  G67  sum q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                                       q -> 1: kappa = 0.0183764000120604883454 NOT RATIONAL
+  G16  sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                                      q -> 1: kappa = 0
+  G18  sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                                      q -> 1: kappa = 0
+  G40  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}                                     q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+  G45  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}                                     q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+  G78  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n                                    q -> -1: kappa = 0.0053613364760656593155 NOT RATIONAL
+  G63  sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n                                   q -> -1: kappa = 1/120
+  G10  sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n                                 q -> -1: kappa = 0.0286958489796828384715 NOT RATIONAL
+  G15  sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (-q;q^2)_n                                 q -> -1: kappa = 0.0286958489796828384715 NOT RATIONAL
+  G09  sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n                                q -> -1: kappa = 0.0183764000120604883454 NOT RATIONAL
+  G11  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q^4;q^4)_n                                q -> -1: kappa = 0.0183764000120604883454 NOT RATIONAL
+  G14  sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n                                q -> -1: kappa = 0.0183764000120604883454 NOT RATIONAL
+  G69  sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n                               q -> -1: kappa = 0
+  G70  sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n                               q -> -1: kappa = 0
+  G13  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}                             q -> -1: kappa = 0.0286958489796828384715 NOT RATIONAL
+  A37  sum q^(2n^2) (q;q)_n(q;q)_n                                                  q -> 1: kappa = 0
+  A08  sum q^(n^2) (q;q^2)_n(-q;q^2)_n                                              q -> 1: kappa = 0
+  A04  sum q^(n^2) (-q;q)_n / (q;q^2)_n                                             q -> 1: kappa = 1/15
+  A02  sum q^(n^2) (-q;q^2)_n / (-q;q)_n                                            q -> 1: kappa = 0
+  A38  sum q^(2n^2) (q;q)_n / (-q;q^2)_n                                            q -> 1: kappa = 0
+  A01  sum q^(n^2) (q;q)_n / (-q^2;q^2)_n                                           q -> 1: kappa = 0
+  A05  sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n                                           q -> 1: kappa = 1/10
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n                                           q -> 1: kappa = 0
+  A18  sum q^(n^2+n) (-q;q)_n / (q;q^2)_n                                           q -> 1: kappa = 1/15
+  A40  sum q^(2n^2) 1 / (-q;q)_n(q;q^2)_n                                           q -> 1: kappa = 0.0201724115969903013598 NOT RATIONAL
+  A41  sum q^(2n^2) (-q;q^2)_n / (-q;q)_n                                           q -> 1: kappa = 0
+  A06  sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n                                          q -> 1: kappa = 1/40
+  A16  sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n                                          q -> 1: kappa = 0
+  A39  sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n                                          q -> 1: kappa = 0
+  A43  sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n                                          q -> 1: kappa = 1/12;  q -> -1: kappa = 0
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n                                         q -> 1: kappa = 0
+  A07  sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n                                         q -> 1: kappa = 1/16
+  A13  sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n                                         q -> 1: kappa = 0
+  A19  sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n                                         q -> 1: kappa = 1/16;  q -> -1: kappa = 0
+  A21  sum q^(n^2+n) (q;q^2)_n / (-q;q^2)_n                                         q -> 1: kappa = 0;  q -> -1: kappa = 1/16
+  A30  sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n                                         q -> 1: kappa = 0
+  A27  sum q^(n(n+1)/2) (-q;q)_n(-q^2;q^2)_n                                        q -> 1: kappa = 0.0433962491588951117928 NOT RATIONAL
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n                                        q -> 1: kappa = 0
+  A44  sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n                                        q -> 1: kappa = 0;  q -> -1: kappa = 0
+  A45  sum q^(2n^2) 1 / (-q;q^2)_n(-q;q^2)_n                                        q -> 1: kappa = 0;  q -> -1: kappa = 1/12
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n                                       q -> 1: kappa = 0
+  A46  sum q^(2n^2) (-q;q^2)_n / (-q^2;q^2)_n                                       q -> 1: kappa = 0;  q -> -1: kappa = 0
+  A28  sum q^(n(n+1)/2) (-q;q^2)_n / (q;q^2)_n                                      q -> 1: kappa = 0.0759369576582115687550 NOT RATIONAL
+  A32  sum q^(n(n+1)/2) (-q;q^2)_n(-q^2;q^2)_n                                      q -> 1: kappa = 0.0367528000241209766909 NOT RATIONAL
+  A29  sum q^(n(n+1)/2) (-q^2;q^2)_n / (q;q^2)_n                                    q -> 1: kappa = 0.0759369576582115687550 NOT RATIONAL
+  G35  sum q^((1 n^2 +1 n)/2) (-q;q^2)_n(-q;q)_n                                    q -> 1: kappa = 0.0433962491588951117928 NOT RATIONAL
+  A31  sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n                                  q -> 1: kappa = 0
+  G04  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n                                  q -> 1: kappa = 1/15
+  G42  sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n                                 q -> 1: kappa = 0.0217266939194523171193 NOT RATIONAL
+  G36  sum q^((1 n^2 +1 n)/2) (-1;q^2)_n / (q;q^2)_n                                q -> 1: kappa = 0.0759369576582115687550 NOT RATIONAL
+  G57  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q;q^2)_n                               q -> 1: kappa = 0.0104833541951326735176 NOT RATIONAL;  q -> -1: kappa = 0
+  G05  sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1}                              q -> 1: kappa = 1/15
+  G24  sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1}                              q -> 1: kappa = 1/15
+  G21  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n                             q -> 1: kappa = 0
+  G39  sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                             q -> 1: kappa = 0.0217266939194523171193 NOT RATIONAL
+  G44  sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n                             q -> 1: kappa = 0.0217266939194523171193 NOT RATIONAL
+  G65  sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n                             q -> 1: kappa = 0.0192980609593084155487 NOT RATIONAL
+  G79  sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (-q;q^2)_n                             q -> 1: kappa = 0;  q -> -1: kappa = 0.0104833541951326735176 NOT RATIONAL
+  G32  sum q^((1 n^2 +1 n)/2) (-q^2;q^2)_n / (q;q^2)_{n+1}                          q -> 1: kappa = 0.0759369576582115687550 NOT RATIONAL
+  G72  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n                       q -> -1: kappa = 0
+  G12  sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n                 q -> -1: kappa = 0.0192980609593084155487 NOT RATIONAL
+  G03  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                          q -> 1: kappa = 1/24
+  G38  sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n                          q -> 1: kappa = 1/20
+  G62  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n                    q -> 1: kappa = 1/24;  q -> -1: kappa = 0
+  G07  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n                   q -> 1: kappa = 0;  q -> -1: kappa = 1/24
+  G58  sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n                  q -> 1: kappa = 0.0269743300036298406237 NOT RATIONAL;  q -> -1: kappa = 0.0603473637868969837975 NOT RATIONAL
+  G61  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n                 q -> 1: kappa = 1/72
+  G80  sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n                 q -> 1: kappa = 0.0603473637868969837975 NOT RATIONAL;  q -> -1: kappa = 0.0269743300036298406237 NOT RATIONAL
+  G48  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n               q -> 1: kappa = 0
+  G55  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n               q -> 1: kappa = 0
+  G02  sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n           q -> -1: kappa = 1/72
+  G76  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n          q -> -1: kappa = 0
+  G77  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n         q -> -1: kappa = 0
+  STEP 5 done (196s): of the 86 series not reduced:  kappa not rational at some cusp 36;  kappa rational and positive at some cusp, never irrational 21;
+  no exponential growth at the cusps tested 29
+
+-- STEP 6: the expansion at the cusp to all orders (only where kappa is rational and positive) --
+  If U = q^delta x (mock) modular form and kappa > 0, then  ln U(e^-t) - kappa pi^2/t = w ln t + c0 + c1 t + (exponentially small):  c2 = c3 = ... = 0.
+  U is evaluated at t = 1/T, nine values T0 .. 2 T0 with kappa pi^2 T0 >= 400, to 90 digits; w, c0, .., c7 are fitted.  PASS: |c2| < 1e-12 and |c3| < 1e-8.
+  Every member of the contiguity family (offsets in {0,1}, b + 2 g j, |j| <= 4) is tested, since a combination of two modular members with
+  polynomial coefficients does not pass.
+  control:
+  Rogers-Ramanujan G(q)  [q -> 1, kappa = 1/15]  w = 0.0000  c1 = -0.016667  c2 = 1.070e-69  c3 = -1.031e-66   PASS
+        member that passes: sum q^((2 n^2 +0 n)/2) 1 / (q;q)_n   (w = 0.000, c1 = -0.016667)   = {product} sum q^(n^2) 1 / (q;q)_n  = MSZ 2.5.3 [Rogers 1894; S.18 = (B) of the l
+        member that passes: sum q^((2 n^2 +2 n)/2) 1 / (q;q)_n   (w = 0.000, c1 = 0.183333)   = {product} sum q^(n^2+n) 1 / (q;q)_n  = MSZ 2.5.1 [Rogers 1894; S.14]
+        member that passes: sum q^((2 n^2 +4 n)/2) 1 / (q;q)_{n+1}   (w = 0.000, c1 = 0.983333)   = q^-1 {product} sum q^(n^2) 1 / (q;q)_n  = MSZ 2.5.3 [Rogers 1894; S.18 = (B) of the l - q^-1
+        member that passes: sum q^((2 n^2 +6 n)/2) 1 / (q;q)_{n+1}   (w = 0.000, c1 = 2.183333)   = q^-2 {product} sum q^(n^2+n) 1 / (q;q)_n  = MSZ 2.5.1 [Rogers 1894; S.14] - q^-2
+  psi1(q), 5th order  [q -> 1, kappa = 1/60]  w = -0.5000  c1 = 0.183333  c2 = -3.738e-69  c3 = 1.548e-65   PASS
+        member that passes: sum q^((1 n^2 +1 n)/2) (-q;q)_n   (w = -0.500, c1 = 0.183333)   = {named} psi1 (5th)
+        member that passes: sum q^((1 n^2 +3 n)/2) (-q;q)_n   (w = -0.500, c1 = 0.983333)   = {named} psi0 (5th)
+        member that passes: sum q^((1 n^2 +3 n)/2) (-q;q)_{n+1}   (w = -0.500, c1 = 1.183333)   = q^-1 {named} psi1 (5th) - q^-1
+        member that passes: sum q^((1 n^2 +5 n)/2) (-q;q)_{n+1}   (w = -0.500, c1 = 2.983333)   = q^-2 {named} psi0 (5th) - q^-2
+  phi0(q), 5th order = sum q^(n^2) (-q;q^2)_n  [q -> 1, kappa = 1/120]  w = -0.5000  c1 = -0.008333  c2 = 2.097e-69  c3 = -7.525e-66   PASS
+        member that passes: sum q^((2 n^2 +0 n)/2) (-q;q^2)_n   (w = -0.500, c1 = -0.008333)   = {named} phi0 (5th)
+        member that passes: sum q^((2 n^2 +4 n)/2) (-q;q^2)_n   (w = -0.500, c1 = 0.591667)   = {named} phi1 (5th)
+        member that passes: sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1}   (w = -0.500, c1 = 0.991667)   = q^-1 {named} phi0 (5th) - q^-1
+        member that passes: sum q^((2 n^2 +8 n)/2) (-q;q^2)_{n+1}   (w = -0.500, c1 = 3.591667)   = q^-3 {named} phi1 (5th) - q^-3
+  rho(q), 6th order = sum q^(n(n+1)/2) (-q;q)_n/(q;q^2)_{n+1}  [q -> 1, kappa = 1/12]  w = -0.5000  c1 = 0.250000  c2 = -3.736e-70  c3 = 2.914e-67   PASS
+        member that passes: sum q^((1 n^2 +1 n)/2) (-q;q)_n / (q;q^2)_{n+1}   (w = -0.500, c1 = 0.250000)   = {named} rho (6th)
+        member that passes: sum q^((1 n^2 +3 n)/2) (-q;q)_n / (q;q^2)_{n+1}   (w = -0.500, c1 = 0.916667)   = q^-1 {named} sigma (6th)
+  omega(q), 3rd order = sum q^(2n^2+2n)/(q;q^2)_{n+1}^2  [q -> 1, kappa = 1/12]  w = -0.5000  c1 = 0.666667  c2 = 3.263e-70  c3 = -2.555e-67   PASS
+        member that passes: sum q^((4 n^2 -4 n)/2) 1 / (q;q^2)_n^2   (w = -0.500, c1 = 0.666667)   = {named} omega (3rd) + 1
+        member that passes: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_{n+1}^2   (w = -0.500, c1 = -0.333333)   = (2) q {named} omega (3rd) + 1
+        member that passes: sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}^2   (w = -0.500, c1 = 0.666667)   = {named} omega (3rd)
+  sum q^(n^2+n) (-q;q^2)_n  (= A12)  [q -> 1, kappa = 1/120]  w = -0.5000  c1 = 0.110765  c2 = 2.000e-02  c3 = -8.572e-03   fail
+        no member of the family passes (12 members tested)
+  the series not reduced, not ruled out in STEP 5, with kappa > 0:
+  A10  sum q^(n^2+n) (q;q^2)_n  [q -> -1, kappa = 1/120]  w = -0.5000  c1 = 0.110765  c2 = 2.000e-02  c3 = -8.572e-03   fail
+        no member of the family passes (12 members tested)
+  A12  sum q^(n^2+n) (-q;q^2)_n  [q -> 1, kappa = 1/120]  w = -0.5000  c1 = 0.110765  c2 = 2.000e-02  c3 = -8.572e-03   fail
+        no member of the family passes (12 members tested)
+  G63  sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n  [q -> -1, kappa = 1/120]  w = -0.5000  c1 = 0.109372  c2 = -1.528e-02  c3 = 6.187e-03   fail
+        no member of the family passes (10 members tested)
+  A04  sum q^(n^2) (-q;q)_n / (q;q^2)_n  [q -> 1, kappa = 1/15]  w = -0.5000  c1 = 0.001038  c2 = -1.098e-02  c3 = -9.395e-04   fail
+        no member of the family passes (24 members tested)
+  A05  sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n  [q -> 1, kappa = 1/10]  w = -0.5000  c1 = 0.111803  c2 = 8.000e-02  c3 = 6.857e-02   fail
+        no member of the family passes (20 members tested)
+  A18  sum q^(n^2+n) (-q;q)_n / (q;q^2)_n  [q -> 1, kappa = 1/15]  w = -0.5000  c1 = 0.030218  c2 = -1.335e-01  c3 = -3.706e-02   fail
+        no member of the family passes (28 members tested)
+  A06  sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n  [q -> 1, kappa = 1/40]  w = -0.5000  c1 = -0.111803  c2 = 8.000e-02  c3 = -6.857e-02   fail
+        no member of the family passes (20 members tested)
+  A43  sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n  [q -> 1, kappa = 1/12]  w = -0.5000  c1 = 0.166667  c2 = 1.250e-01  c3 = 1.250e-01   fail
+        member that passes: sum q^((4 n^2 -4 n)/2) 1 / (q;q^2)_n(q;q^2)_n   (w = -0.500, c1 = 0.666667)   = {named} omega (3rd) + 1
+        member that passes: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_n(q;q^2)_{n+1}   (w = -0.500, c1 = -0.333333)   = {labelled} omega (3rd)(q): sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_{n+1}
+        member that passes: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_{n+1}(q;q^2)_n   (w = -0.500, c1 = -0.333333)   = {labelled} omega (3rd)(q): sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_{n+1}
+        member that passes: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_{n+1}(q;q^2)_{n+1}   (w = -0.500, c1 = -0.333333)   = (2) q {named} omega (3rd) + 1
+        member that passes: sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(q;q^2)_{n+1}   (w = -0.500, c1 = 0.666667)   = {named} omega (3rd)
+  A07  sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n  [q -> 1, kappa = 1/16]  w = -0.5000  c1 = 0.062500  c2 = -3.125e-02  c3 = -1.872e-15   fail
+        no member of the family passes (20 members tested)
+  A19  sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n  [q -> 1, kappa = 1/16]  w = -0.5000  c1 = -0.051777  c2 = -5.335e-02  c3 = -3.588e-02   fail
+        no member of the family passes (24 members tested)
+  A21  sum q^(n^2+n) (q;q^2)_n / (-q;q^2)_n  [q -> -1, kappa = 1/16]  w = -0.5000  c1 = -0.051777  c2 = -5.335e-02  c3 = -3.588e-02   fail
+        no member of the family passes (24 members tested)
+  A45  sum q^(2n^2) 1 / (-q;q^2)_n(-q;q^2)_n  [q -> -1, kappa = 1/12]  w = -0.5000  c1 = 0.166667  c2 = 1.250e-01  c3 = 1.250e-01   fail
+        member that passes [series in -q]: sum q^((4 n^2 -4 n)/2) 1 / (q;q^2)_n(q;q^2)_n   (w = -0.500, c1 = 0.666667)   = {named} omega (3rd) + 1
+        member that passes [series in -q]: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_n(q;q^2)_{n+1}   (w = -0.500, c1 = -0.333333)   = {labelled} omega (3rd)(q): sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_{n+1}
+        member that passes [series in -q]: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_{n+1}(q;q^2)_n   (w = -0.500, c1 = -0.333333)   = {labelled} omega (3rd)(q): sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_{n+1}
+        member that passes [series in -q]: sum q^((4 n^2 +0 n)/2) 1 / (q;q^2)_{n+1}(q;q^2)_{n+1}   (w = -0.500, c1 = -0.333333)   = (2) q {named} omega (3rd) + 1
+        member that passes [series in -q]: sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_{n+1}(q;q^2)_{n+1}   (w = -0.500, c1 = 0.666667)   = {named} omega (3rd)
+  G04  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n  [q -> 1, kappa = 1/15]  w = -0.5000  c1 = 0.030218  c2 = 1.242e-02  c3 = 1.255e-03   fail
+        no member of the family passes (24 members tested)
+  G05  sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1}  [q -> 1, kappa = 1/15]  w = -0.5000  c1 = 0.012184  c2 = -1.942e-03  c3 = 6.022e-05   fail
+        no member of the family passes (24 members tested)
+  G24  sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1}  [q -> 1, kappa = 1/15]  w = -0.5000  c1 = 0.383004  c2 = -1.153e-03  c3 = -3.782e-04   fail
+        no member of the family passes (28 members tested)
+  G03  sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n  [q -> 1, kappa = 1/24]  w = -0.5000  c1 = 0.053003  c2 = 6.226e-03  c3 = 1.487e-03   fail
+        member that passes: sum q^((2 n^2 -2 n)/2) (-1;q)_{n+1} / (q;q^2)_n(-q;q)_n   (w = -0.500, c1 = 0.333333)   = (2) {labelled} nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1} + 2
+        member that passes: sum q^((2 n^2 +0 n)/2) (-1;q)_{n+1} / (q;q^2)_n(-q;q)_n   (w = -0.500, c1 = -0.041667)   = (2) {named} psi (3rd)
+        member that passes: sum q^((2 n^2 +0 n)/2) (-1;q)_{n+1} / (q;q^2)_{n+1}(-q;q)_n   (w = -0.500, c1 = -0.041667)   = (2) {labelled} 1+psi (3rd)(q): sum q^(n^2) 1 / (q;q^2)_{n+1}
+        member that passes: sum q^((2 n^2 +2 n)/2) (-1;q)_{n+1} / (q;q^2)_{n+1}(-q;q)_n   (w = -0.500, c1 = 0.333333)   = (2) {labelled} nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1}
+        member that passes: sum q^((2 n^2 +4 n)/2) (-1;q)_{n+1} / (q;q^2)_{n+1}(-q;q)_n   (w = -0.500, c1 = 0.958333)   = (2) q^-1 {named} psi (3rd) - 2q^-1
+  G38  sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n  [q -> 1, kappa = 1/20]  w = -0.5000  c1 = -0.152786  c2 = 4.308e-02  c3 = -2.400e-02   fail
+        member that passes: sum q^((1 n^2 -1 n)/2) (-1;q)_{n+1} / (q;q^2)_n(-q;q)_n   (w = -0.500, c1 = 0.200000)   = (2) {named} phi (10th) + 2
+        member that passes: sum q^((1 n^2 +1 n)/2) (-1;q)_{n+1} / (q;q^2)_n(-q;q)_n   (w = -0.500, c1 = -0.200000)   = (2) {labelled} psi (10th)(q): sum q^(n(n+1)/2) 1 / (q;q^2)_n
+        member that passes: sum q^((1 n^2 +1 n)/2) (-1;q)_{n+1} / (q;q^2)_{n+1}(-q;q)_n   (w = -0.500, c1 = 0.200000)   = (2) {named} phi (10th)
+        member that passes: sum q^((1 n^2 +3 n)/2) (-1;q)_{n+1} / (q;q^2)_{n+1}(-q;q)_n   (w = -0.500, c1 = 0.800000)   = (2) q^-1 {named} psi (10th)
+  G62  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n  [q -> 1, kappa = 1/24]  w = -0.5000  c1 = -0.222222  c2 = 8.642e-02  c3 = -6.539e-02   fail
+        member that passes: sum q^((2 n^2 -2 n)/2) (-1;q^2)_{n+1} / (q;q^2)_n(-q^2;q^2)_n   (w = -0.500, c1 = 0.333333)   = (2) {labelled} nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1} + 2
+        member that passes: sum q^((2 n^2 +2 n)/2) (-1;q^2)_{n+1} / (q;q^2)_{n+1}(-q^2;q^2)_n   (w = -0.500, c1 = 0.333333)   = (2) {labelled} nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1}
+  G07  sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n  [q -> -1, kappa = 1/24]  w = -0.5000  c1 = -0.222222  c2 = 8.642e-02  c3 = -6.539e-02   fail
+        member that passes [series in -q]: sum q^((2 n^2 -2 n)/2) (-1;q^2)_{n+1} / (q;q^2)_n(-q^2;q^2)_n   (w = -0.500, c1 = 0.333333)   = (2) {labelled} nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1} + 2
+        member that passes [series in -q]: sum q^((2 n^2 +2 n)/2) (-1;q^2)_{n+1} / (q;q^2)_{n+1}(-q^2;q^2)_n   (w = -0.500, c1 = 0.333333)   = (2) {labelled} nu (3rd)(-q): sum q^(n^2+n) 1 / (q;q^2)_{n+1}
+  G61  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [q -> 1, kappa = 1/72]  w = -0.5000  c1 = -0.125000  c2 = -2.574e-68  c3 = 1.179e-64   PASS
+        member that passes: sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n   (w = -0.500, c1 = -0.125000)   not in the library
+        member that passes: sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1}(-q^2;q^2)_{n+1} / (-q^6;q^6)_{n+1}   (w = -0.500, c1 = 0.875000)   not in the library
+  G02  sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [q -> -1, kappa = 1/72]  w = -0.5000  c1 = -0.125000  c2 = -2.574e-68  c3 = 1.179e-64   PASS
+        member that passes [series in -q]: sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n   (w = -0.500, c1 = -0.125000)   not in the library
+        member that passes [series in -q]: sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1}(-q^2;q^2)_{n+1} / (-q^6;q^6)_{n+1}   (w = -0.500, c1 = 0.875000)   not in the library
+  STEP 6 done (205s): of 21 series:  the series itself passes 2 ['G61', 'G02'];  only other members of its family pass 6 ['A43', 'A45', 'G03', 'G38', 'G62', 'G07'];  no member passes 13
+
+-- STEP 7: the same test at q = zeta e^-t, zeta = exp(2 pi i/k), k = 2, 3, 4, 5, 6, 8, 10, 12, 16 --
+  for the series that STEP 5 and STEP 6 could not test (no exponential growth at q -> 1, -1) and, as a confirmation, for those that passed.
+  ln |U(zeta e^-t)| = A/t + w ln t + c0 + c1 t + ..., all ten coefficients fitted (A is not known in advance); kappa = A/pi^2.
+  Growth is looked for with t = 1/300, 1/600; if A < 0.006 the cusp is skipped.  PASS at a cusp: |c2| < 1e-8 and |c3| < 1e-5.
+  After a failure at some k <= 8 the cusps k = 5, 10, 12, 16 are not examined.
+  control:
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 2]  kappa = 1/24  w = -0.5000  c1 = -0.041667  c2 = 1.378e-69  c3 = -1.621e-66   PASS
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 4]  kappa = 1/96  w = -0.5000  c1 = -0.041667  c2 = 7.742e-69  c3 = -3.770e-65   PASS
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 6]  kappa = 1/216  w = -0.5000  c1 = -0.041667  c2 = 6.089e-67  c3 = -6.278e-63   PASS
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 8]  kappa = 1/384  w = -0.5000  c1 = -0.041667  c2 = 1.844e-65  c3 = -3.317e-61   PASS
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 10]  kappa = 1/600  w = -0.5000  c1 = -0.041667  c2 = 3.091e-65  c3 = -8.462e-61   PASS
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 12]  kappa = 1/864  w = -0.5000  c1 = -0.041667  c2 = 7.848e-65  c3 = -3.057e-60   PASS
+  f(q), 3rd order = sum q^(n^2)/(-q;q)_n^2  [k = 16]  kappa = 1/1536  w = -0.5000  c1 = -0.041667  c2 = 4.912e-64  c3 = -2.380e-59   PASS
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n  [k = 2]  kappa = 1/60  w = -0.5000  c1 = -0.016667  c2 = -6.657e-68  c3 = 1.945e-64   PASS
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n  [k = 4]  kappa = 1/240  w = -0.5000  c1 = -0.016667  c2 = -9.212e-67  c3 = 1.032e-62   PASS
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n  [k = 6]  kappa = 1/540  w = -0.5000  c1 = -0.016667  c2 = -4.943e-66  c3 = 1.215e-61   PASS
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n  [k = 8]  kappa = 1/960  w = -0.5000  c1 = -0.016667  c2 = -8.476e-65  c3 = 3.580e-60   PASS
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n  [k = 10]  kappa = 1/1500  w = -0.5000  c1 = -0.016667  c2 = 1.558e-64  c3 = -7.476e-60   PASS
+  f0(q), 5th order = sum q^(n^2)/(-q;q)_n  [k = 12]  kappa = 0.000462962963  w = -0.5000  c1 = -0.016667  c2 = 1.124e-64  c3 = -5.409e-60   PASS
+  phi(q), 3rd order = sum q^(n^2)/(-q^2;q^2)_n  [k = 4]  kappa = 1/96  w = -0.5000  c1 = -0.041667  c2 = -7.399e-68  c3 = 3.423e-64   PASS
+  phi(q), 3rd order = sum q^(n^2)/(-q^2;q^2)_n  [k = 8]  kappa = 1/384  w = -0.5000  c1 = -0.041667  c2 = -1.343e-66  c3 = 2.496e-62   PASS
+  phi(q), 3rd order = sum q^(n^2)/(-q^2;q^2)_n  [k = 12]  kappa = 1/864  w = -0.5000  c1 = -0.041667  c2 = -3.781e-65  c3 = 1.460e-60   PASS
+  phi(q), 3rd order = sum q^(n^2)/(-q^2;q^2)_n  [k = 16]  kappa = 1/1536  w = -0.5000  c1 = -0.041667  c2 = 1.482e-64  c3 = -7.108e-60   PASS
+  sum q^(n^2+n) (-q;q^2)_n  (= A12, not modular by STEP 6)  [k = 3]  kappa = 1/1080  w = -0.5000  c1 = -0.448252  c2 = 1.093e+00  c3 = -5.946e+00   fail
+  the series:
+  A33  sum q^(2n^2) 1 / (-q;q)_n  [k = 2]  kappa = 0.012791328619  w = -0.5000  c1 = 0.024438  c2 = 4.055e-02  c3 = 6.112e-02   fail
+  A33  sum q^(2n^2) 1 / (-q;q)_n  [k = 4]  kappa = 0.003197832155  w = -0.5000  c1 = -0.013777  c2 = -1.541e-01  c3 = -9.046e+00   fail
+  A33  sum q^(2n^2) 1 / (-q;q)_n  [k = 6]  kappa = 0.001421258735  w = -0.5000  c1 = 6.471353  c2 = 5.364e+01  c3 = 1.182e+03   fail
+  A33  sum q^(2n^2) 1 / (-q;q)_n  [k = 8]  kappa = 0.000799458039  w = -0.5000  c1 = 4.012202  c2 = 5.957e+01  c3 = 1.888e+03   fail
+  A24  sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n  [k = 12]  no clean exponential growth (fit not meaningful); cusp not counted
+  A24  sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n  no exponential growth at k = 2, 3, 4, 5, 6, 8, 10, 12, 16
+  G16  sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n  [k = 8]  kappa = 1/160  w = -0.5000  c1 = -1.594427  c2 = 1.676e+00  c3 = -1.012e+01   fail
+  G18  sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n  [k = 8]  kappa = 1/160  w = -0.5000  c1 = -0.194427  c2 = 2.445e-01  c3 = -1.420e+00   fail
+  G69  sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n  [k = 8]  kappa = 1/160  w = -0.5000  c1 = -1.594427  c2 = 1.676e+00  c3 = -1.012e+01   fail
+  G70  sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n  [k = 8]  kappa = 1/160  w = -0.5000  c1 = -0.194427  c2 = 2.445e-01  c3 = -1.420e+00   fail
+  A37  sum q^(2n^2) (q;q)_n(q;q)_n  no exponential growth at k = 2, 3, 4, 5, 6, 8, 10, 12, 16
+  A08  sum q^(n^2) (q;q^2)_n(-q;q^2)_n  [k = 4]  kappa = 0.006485408843  w = -0.5000  c1 = -0.017880  c2 = -1.685e-02  c3 = 5.127e-02   fail
+  A08  sum q^(n^2) (q;q^2)_n(-q;q^2)_n  [k = 8]  kappa = 0.001621352211  w = -0.5000  c1 = -0.112902  c2 = 2.515e-01  c3 = -1.102e+00   fail
+  A02  sum q^(n^2) (-q;q^2)_n / (-q;q)_n  [k = 4]  kappa = 0.008436580416  w = -0.5000  c1 = -0.441707  c2 = -1.053e+00  c3 = -4.728e+00   fail
+  A02  sum q^(n^2) (-q;q^2)_n / (-q;q)_n  [k = 8]  kappa = 0.002109145104  w = -0.5000  c1 = 0.928410  c2 = 7.574e+00  c3 = 2.507e+01   fail
+  A38  sum q^(2n^2) (q;q)_n / (-q;q^2)_n  [k = 2]  kappa = 0.012791328619  w = -1.0000  c1 = -0.403803  c2 = -2.183e+00  c3 = -2.243e+01   fail
+  A38  sum q^(2n^2) (q;q)_n / (-q;q^2)_n  [k = 6]  kappa = 0.001421258735  w = -1.0000  c1 = 17.448792  c2 = 1.168e+03  c3 = 1.677e+05   fail
+  A01  sum q^(n^2) (q;q)_n / (-q^2;q^2)_n  [k = 4]  kappa = 1/240  w = -1.0000  c1 = 4.184210  c2 = 1.024e+02  c3 = 5.100e+03   fail
+  A01  sum q^(n^2) (q;q)_n / (-q^2;q^2)_n  [k = 8]  kappa = 1/960  w = -1.0000  c1 = 26.294450  c2 = 2.283e+03  c3 = 4.525e+05   fail
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n  [k = 2]  kappa = 1/24  w = -0.5000  c1 = 0.458333  c2 = 3.750e-01  c3 = 7.500e-01   fail
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n  [k = 4]  kappa = 1/96  w = -0.5000  c1 = 1.458333  c2 = 5.750e+00  c3 = 4.600e+01   fail
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n  [k = 6]  kappa = 1/216  w = -0.5000  c1 = 4.958333  c2 = 4.537e+01  c3 = 8.063e+02   fail
+  A14  sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n  [k = 8]  kappa = 1/384  w = -0.5000  c1 = 10.286760  c2 = 1.555e+02  c3 = 4.974e+03   fail
+  A41  sum q^(2n^2) (-q;q^2)_n / (-q;q)_n  [k = 4]  kappa = 1/160  w = -0.5000  c1 = -0.062060  c2 = -1.014e+00  c3 = -1.838e+01   fail
+  A41  sum q^(2n^2) (-q;q^2)_n / (-q;q)_n  [k = 8]  kappa = 1/640  w = -0.5000  c1 = 4.003032  c2 = 3.184e+01  c3 = -2.455e+02   fail
+  A16  sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n  [k = 4]  kappa = 0.008436580416  w = -0.5000  c1 = 0.560857  c2 = 1.238e+00  c3 = 2.941e+00   fail
+  A16  sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n  [k = 8]  kappa = 0.002109145104  w = -0.5000  c1 = 4.437776  c2 = 2.109e+01  c3 = 1.721e+02   fail
+  A39  sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n  [k = 4]  kappa = 0.003197832155  w = -1.0000  c1 = 6.577870  c2 = 2.044e+02  c3 = 1.322e+04   fail
+  A39  sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n  [k = 8]  kappa = 0.000799458039  w = -1.0000  c1 = 15.936502  c2 = 2.324e+03  c3 = 6.186e+05   fail
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 2]  kappa = 1/168  w = -0.5000  c1 = -0.204128  c2 = 8.685e-02  c3 = -1.165e-01   fail
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 4]  kappa = 0.017467699991  w = -0.5000  c1 = 0.303336  c2 = 1.335e+00  c3 = 6.307e+00   fail
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 6]  kappa = 1/1512  w = -0.5000  c1 = -1.317783  c2 = 8.566e+00  c3 = -1.145e+02   fail
+  A03  sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 8]  kappa = 0.004366924998  w = -0.5000  c1 = 8.858746  c2 = 9.659e+01  c3 = 1.283e+03   fail
+  A13  sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n  [k = 4]  kappa = 1/240  w = -1.0000  c1 = 7.874922  c2 = 1.688e+02  c3 = 8.135e+03   fail
+  A13  sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n  [k = 8]  kappa = 1/960  w = -1.0000  c1 = 22.413498  c2 = 2.080e+03  c3 = 4.108e+05   fail
+  A30  sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n  no exponential growth at k = 2, 3, 4, 5, 6, 8, 10, 12, 16
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 2]  kappa = 0.005043102899  w = -0.5000  c1 = -0.020852  c2 = 5.798e-02  c3 = 1.131e-01   fail
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 4]  kappa = 0.014314861267  w = -0.5000  c1 = 1.315267  c2 = 3.781e+00  c3 = -3.680e+00   fail
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 6]  kappa = 0.000560344767  w = -0.5000  c1 = 0.806467  c2 = 5.051e+00  c3 = 5.067e+01   fail
+  A42  sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 8]  kappa = 0.003578715317  w = -0.5000  c1 = 1.164215  c2 = -7.856e+00  c3 = -1.076e+03   fail
+  A44  sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n  [k = 4]  kappa = 0.012265760585  w = -0.5000  c1 = -0.182832  c2 = -2.003e-01  c3 = -7.746e-01   fail
+  A44  sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n  [k = 8]  kappa = 0.003066440146  w = -0.5000  c1 = 1.102613  c2 = 3.979e+00  c3 = 4.868e+01   fail
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 2]  kappa = 1/168  w = -0.5000  c1 = -0.140551  c2 = 1.334e-01  c3 = -1.909e-01   fail
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 4]  kappa = 0.017467699991  w = -0.5000  c1 = 0.542715  c2 = 4.866e+00  c3 = 1.952e+01   fail
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 6]  kappa = 1/1512  w = -0.5000  c1 = -1.680229  c2 = 1.201e+01  c3 = -1.616e+02   fail
+  A17  sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n  [k = 8]  kappa = 0.004366924998  w = -0.5000  c1 = 2.577196  c2 = 3.678e+01  c3 = 3.554e+02   fail
+  A46  sum q^(2n^2) (-q;q^2)_n / (-q^2;q^2)_n  [k = 4]  kappa = 0.012265760585  w = -0.5000  c1 = -0.182832  c2 = -2.003e-01  c3 = -7.746e-01   fail
+  A46  sum q^(2n^2) (-q;q^2)_n / (-q^2;q^2)_n  [k = 8]  kappa = 0.003066440146  w = -0.5000  c1 = -0.099115  c2 = 1.427e-01  c3 = 1.154e+00   fail
+  A31  sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n  [k = 8]  no clean exponential growth (fit not meaningful); cusp not counted
+  A31  sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n  no exponential growth at k = 2, 3, 4, 5, 6, 8, 10, 12, 16
+  G21  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n  [k = 8]  kappa = 1/128  w = -0.5000  c1 = 1.097222  c2 = 1.383e+00  c3 = 4.185e+00   fail
+  G72  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n  [k = 8]  kappa = 1/128  w = -0.5000  c1 = 1.097222  c2 = 1.383e+00  c3 = 4.185e+00   fail
+  G61  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [k = 5]  kappa = 1/1800  w = -0.5000  c1 = -0.125000  c2 = 1.292e-64  c3 = -6.198e-60   PASS
+  G61  sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [k = 12]  kappa = 1/288  w = -0.5000  c1 = -0.125000  c2 = 2.245e-66  c3 = -3.065e-62   PASS
+  G48  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n  [k = 4]  kappa = 1/96  w = -0.5000  c1 = 0.002778  c2 = 9.264e-01  c3 = -2.775e+00   fail
+  G48  sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n  [k = 8]  kappa = 1/384  w = -0.5000  c1 = -1.231757  c2 = 1.078e+01  c3 = -1.280e+02   fail
+  G55  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n  [k = 3]  kappa = 0.001676346016  w = -0.5000  c1 = -0.152492  c2 = -9.695e-02  c3 = 4.222e-01   fail
+  G55  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n  [k = 4]  kappa = 5/288  w = -0.5000  c1 = -0.125000  c2 = -6.667e-01  c3 = 2.667e+00   fail
+  G55  sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n  [k = 8]  kappa = 5/1152  w = -0.5000  c1 = -0.625000  c2 = 1.333e+01  c3 = -2.667e+02   fail
+  G02  sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [k = 2]  kappa = 1/72  w = -0.5000  c1 = -0.125000  c2 = -4.378e-68  c3 = 1.535e-64   PASS
+  G02  sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [k = 10]  kappa = 1/1800  w = -0.5000  c1 = -0.125000  c2 = 1.291e-64  c3 = -6.193e-60   PASS
+  G02  sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n  [k = 12]  kappa = 1/288  w = -0.5000  c1 = -0.125000  c2 = 2.064e-66  c3 = -2.816e-62   PASS
+  G76  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n  [k = 4]  kappa = 1/96  w = -0.5000  c1 = 0.002778  c2 = 9.264e-01  c3 = -2.775e+00   fail
+  G76  sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n  [k = 8]  kappa = 1/384  w = -0.5000  c1 = -2.155127  c2 = 1.866e+01  c3 = -2.242e+02   fail
+  G77  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n  [k = 4]  kappa = 5/288  w = -0.5000  c1 = -0.125000  c2 = -6.667e-01  c3 = 2.667e+00   fail
+  G77  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n  [k = 6]  kappa = 0.001676346016  w = -0.5000  c1 = -0.152492  c2 = -9.695e-02  c3 = 4.222e-01   fail
+  G77  sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n  [k = 8]  kappa = 5/1152  w = -0.5000  c1 = -0.625000  c2 = 1.333e+01  c3 = -2.667e+02   fail
+  STEP 7 done (237s): 31 series examined;  fail at some cusp 25;  pass at every cusp with growth 2;  no growth at any cusp tested 4
+
+-- SUMMARY --
+  SAME 19,  RATIONAL 0,  PRODUCT 2,  LAMBERT 4,  TWO-TERM 2,  FAMILY 3,  DEPENDENT 2,  MIRROR 19,  OPEN 65
+  reduced to objects of the library: 30;   not reduced: 86  (independent 65, dependent on those 2, mirror images 19)
+  FAILS the cusp test at k = 2, 4, 6, 8                          5
+  FAILS the cusp test at k = 2, 6                                1
+  FAILS the cusp test at k = 3, 4, 8                             1
+  FAILS the cusp test at k = 4, 6, 8                             1
+  FAILS the cusp test at k = 4, 8                                11
+  FAILS the cusp test at k = 8                                   6
+  FAILS the cusp test; modular members in its family             6
+  FAILS the cusp test; no modular member in its family           13
+  NOT TESTABLE (no exponential growth at the cusps tested)       4
+  PASSES the cusp test at every cusp with growth (q -> -1, k = 2, k = 10, k = 12) 1
+  PASSES the cusp test at every cusp with growth (q -> 1, k = 5, k = 12) 1
+  RULED OUT (kappa not rational)                                 36
+
+  status of all 116 written to ramanujan_116_status.txt
+  total 237s

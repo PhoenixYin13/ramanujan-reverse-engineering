@@ -1,0 +1,118 @@
+# the 116 series left NOT REDUCED by Task 1, cleanest first (fewest q-Pochhammer symbols, then shortest text)
+# id | series (sum over n >= 0) | source
+A34 | sum q^(2n^2) (q;q^2)_n | grammar A mirror image of A35
+A10 | sum q^(n^2+n) (q;q^2)_n | grammar A mirror image of A12
+A35 | sum q^(2n^2) (-q;q^2)_n | grammar A mirror image of A34
+A12 | sum q^(n^2+n) (-q;q^2)_n | grammar A mirror image of A10
+A33 | sum q^(2n^2) 1 / (-q;q)_n | grammar A
+A36 | sum q^(2n^2) (-q^2;q^2)_n | grammar A
+A23 | sum q^(n(n+1)/2) (-q;q^2)_n | grammar A
+A24 | sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n | grammar A
+G50 | sum q^((2 n^2 +4 n)/2) 1 / (q;q)_n | remove x=0 in (q;q^2)_{n+1} [parent 2.14.1]
+G56 | sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n | remove x=0 in (q^2;q^2)_{2n} [parent 2.24.2] mirror image of G78
+G43 | sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n | remove x=0 in (q;q)_n [parent 2.10.5]
+G66 | sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n | remove x=0 in (q^4;q^4)_n [parent 2.5.5(-q)] mirror image of G10
+G68 | sum q^((6 n^2 +0 n)/2) 1 / (q;q^2)_n | remove x=0 in (q^4;q^4)_n [parent 2.5.7(-q)] mirror image of G15
+G64 | sum q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n | remove x=0 in (-q;q^2)_n [parent 2.5.5(-q)] mirror image of G09
+G67 | sum q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n | remove x=0 in (-q;q^2)_n [parent 2.5.7(-q)] mirror image of G14
+G16 | sum q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.5.8] mirror image of G69
+G18 | sum q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.5.9] mirror image of G70
+G40 | sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1} | remove x=0 in (q;q)_n [parent 2.10.4]
+G45 | sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1} | remove x=0 in (q;q)_n [parent 2.10.6]
+G78 | sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n | remove x=0 in (q^2;q^2)_{2n} [parent 2.24.2(-q)] mirror image of G56
+G19 | sum q^((4 n^2 +4 n)/2) 1 / (q^4;q^8)_{n+1} | half half-shift [parent 2.5.9]
+G63 | sum (-1)^n q^((2 n^2 +0 n)/2) (-q^2;q^2)_n | remove x=0 in (q;q)_{2n+1} [parent 2.4.7(-q)]
+G17 | sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^8)_{n+1} | half half-shift [parent 2.5.8]
+G10 | sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (-q;q^2)_n | remove x=0 in (q^4;q^4)_n [parent 2.5.5] mirror image of G66
+G15 | sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (-q;q^2)_n | remove x=0 in (q^4;q^4)_n [parent 2.5.7] mirror image of G68
+G09 | sum (-1)^n q^((6 n^2 -4 n)/2) 1 / (q^4;q^4)_n | remove x=0 in (-q;q^2)_n [parent 2.5.5] mirror image of G64
+G11 | sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (q^4;q^4)_n | remove x=0 in (-q;q^2)_{n+1} [parent 2.5.6]
+G14 | sum (-1)^n q^((6 n^2 +0 n)/2) 1 / (q^4;q^4)_n | remove x=0 in (-q;q^2)_n [parent 2.5.7] mirror image of G67
+G69 | sum (-1)^n q^((2 n^2 +4 n)/2) 1 / (-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.5.8(-q)] mirror image of G16
+G70 | sum (-1)^n q^((2 n^2 +0 n)/2) 1 / (-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.5.9(-q)] mirror image of G18
+G13 | sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1} | remove x=0 in (q^4;q^4)_n [parent 2.5.6]
+A37 | sum q^(2n^2) (q;q)_n(q;q)_n | grammar A
+A08 | sum q^(n^2) (q;q^2)_n(-q;q^2)_n | grammar A
+A04 | sum q^(n^2) (-q;q)_n / (q;q^2)_n | grammar A
+A02 | sum q^(n^2) (-q;q^2)_n / (-q;q)_n | grammar A
+A38 | sum q^(2n^2) (q;q)_n / (-q;q^2)_n | grammar A
+A01 | sum q^(n^2) (q;q)_n / (-q^2;q^2)_n | grammar A
+A05 | sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n | grammar A
+A14 | sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n | grammar A
+A18 | sum q^(n^2+n) (-q;q)_n / (q;q^2)_n | grammar A
+A40 | sum q^(2n^2) 1 / (-q;q)_n(q;q^2)_n | grammar A
+A41 | sum q^(2n^2) (-q;q^2)_n / (-q;q)_n | grammar A
+A06 | sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n | grammar A
+A16 | sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n | grammar A
+A39 | sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n | grammar A
+A43 | sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n | grammar A mirror image of A45
+A03 | sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n | grammar A
+A07 | sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n | grammar A
+A13 | sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n | grammar A
+A19 | sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n | grammar A mirror image of A21
+A21 | sum q^(n^2+n) (q;q^2)_n / (-q;q^2)_n | grammar A mirror image of A19
+A30 | sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n | grammar A
+A25 | sum q^(n(n+1)/2) (-q;q)_n / (q;q^2)_n | grammar A
+A27 | sum q^(n(n+1)/2) (-q;q)_n(-q^2;q^2)_n | grammar A
+A42 | sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n | grammar A
+A44 | sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n | grammar A mirror image of A46
+A45 | sum q^(2n^2) 1 / (-q;q^2)_n(-q;q^2)_n | grammar A mirror image of A43
+A17 | sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n | grammar A
+A46 | sum q^(2n^2) (-q;q^2)_n / (-q^2;q^2)_n | grammar A mirror image of A44
+A28 | sum q^(n(n+1)/2) (-q;q^2)_n / (q;q^2)_n | grammar A
+A32 | sum q^(n(n+1)/2) (-q;q^2)_n(-q^2;q^2)_n | grammar A
+A29 | sum q^(n(n+1)/2) (-q^2;q^2)_n / (q;q^2)_n | grammar A
+G35 | sum q^((1 n^2 +1 n)/2) (-q;q^2)_n(-q;q)_n | remove x=0 in (q;q)_{2n+1} [parent 2.8.7]
+G37 | sum q^((1 n^2 +3 n)/2) (-q;q)_n / (q;q)_n | remove x=0 in (q;q^2)_{n+1} [parent 2.10.1]
+A31 | sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n | grammar A
+G04 | sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n | remove x=0 in (q;q)_n [parent 2.3.3]
+G42 | sum q^((3 n^2 -1 n)/2) 1 / (q;q^2)_n(-q;q)_n | flip x=-1 in (q;q)_n [parent 2.10.5]
+G36 | sum q^((1 n^2 +1 n)/2) (-1;q^2)_n / (q;q^2)_n | remove x=0 in (q;q)_n [parent 2.8.8]
+G57 | sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q;q^2)_n | remove x=0 in (q^2;q^2)_{2n} [parent 2.36.6] mirror image of G79
+G05 | sum q^((2 n^2 +0 n)/2) (-q;q)_n / (q;q^2)_{n+1} | remove x=0 in (q;q)_n [parent 2.3.4]
+G24 | sum q^((2 n^2 +2 n)/2) (-q;q)_n / (q;q^2)_{n+1} | remove x=0 in (q;q)_n [parent 2.6.5]
+G21 | sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.6.2] mirror image of G72
+G39 | sum q^((3 n^2 +3 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n | flip x=-1 in (q;q)_n [parent 2.10.4]
+G44 | sum q^((3 n^2 +1 n)/2) 1 / (q;q^2)_{n+1}(-q;q)_n | flip x=-1 in (q;q)_n [parent 2.10.6]
+G65 | sum q^((6 n^2 -4 n)/2) 1 / (q;q^2)_n(-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.5.5(-q)]
+G74 | sum q^((4 n^2 +4 n)/2) 1 / (q;q^2)_n(-q^2;q^2)_n | remove x=0 in (q^2;q^2)_n [parent 2.7.2(-q)] mirror image of G28
+G79 | sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (-q;q^2)_n | remove x=0 in (q^2;q^2)_{2n} [parent 2.36.6(-q)] mirror image of G57
+G28 | sum q^((4 n^2 +4 n)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n | remove x=0 in (q^2;q^2)_n [parent 2.7.2] mirror image of G74
+G32 | sum q^((1 n^2 +1 n)/2) (-q^2;q^2)_n / (q;q^2)_{n+1} | remove x=0 in (q;q)_n [parent 2.8.6]
+G23 | sum q^((4 n^2 +4 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1} | half half-shift [parent 2.6.3]
+G22 | sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^8)_{n+1} | half half-shift [parent 2.6.2]
+G72 | sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.6.2(-q)] mirror image of G21
+G46 | sum q^((6 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1} | half half-shift [parent 2.10.6]
+G52 | sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1} | half half-shift [parent 2.14.2]
+G41 | sum q^((6 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1} | half half-shift [parent 2.10.4]
+G51 | sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q;q^2)_{n+1} | half half-shift [parent 2.14.1]
+G54 | sum q^((4 n^2 +8 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1} | half half-shift [parent 2.20.5]
+G53 | sum q^((4 n^2 +12 n)/2) 1 / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1} | half half-shift [parent 2.20.1]
+G12 | sum (-1)^n q^((6 n^2 +4 n)/2) 1 / (-q;q^2)_{n+1}(-q^4;q^4)_n | flip x=-1 in (q^4;q^4)_n [parent 2.5.6]
+G03 | sum q^((2 n^2 +0 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n | flip x=-1 in (q;q)_n [parent 2.3.3]
+G38 | sum q^((1 n^2 +1 n)/2) (-1;q)_n / (q;q^2)_n(-q;q)_n | flip x=-1 in (q;q)_n [parent 2.10.3]
+G62 | sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (q;q^2)_n(-q^2;q^2)_n | flip x=-1 in (q;q)_{2n} [parent 2.3.6(-q)] mirror image of G07
+G07 | sum q^((2 n^2 +2 n)/2) (-1;q^2)_n / (-q;q^2)_n(-q^2;q^2)_n | flip x=-1 in (q;q)_{2n} [parent 2.3.6] mirror image of G62
+G47 | sum q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n | flip x=-1 in (-q;q^2)_n [parent 2.12.2] mirror image of G75
+G58 | sum q^((4 n^2 +0 n)/2) (q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n | remove x=0 in (q;q^2)_n [parent 2.36.6] mirror image of G80
+G61 | sum q^((2 n^2 +0 n)/2) (-q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n | root x=exp(pi i/3) in (q^2;q^2)_n^2 [parent 2.1.10(-q)] mirror image of G02
+G80 | sum q^((4 n^2 +0 n)/2) (-q^3;q^6)_n / (q^2;q^4)_n(q^4;q^4)_n | remove x=0 in (q;q^2)_n [parent 2.36.6(-q)] mirror image of G58
+G48 | sum q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(-q^2;q^2)_n | flip x=-1 in (q;q)_{2n+1} [parent 2.12.2] mirror image of G76
+G55 | sum q^((2 n^2 +0 n)/2) (-q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n | flip x=-1 in (q^2;q^2)_{2n} [parent 2.24.2] mirror image of G77
+G02 | sum (-1)^n q^((2 n^2 +0 n)/2) (q;q^2)_n(-q^2;q^2)_n / (-q^6;q^6)_n | root x=exp(pi i/3) in (q^2;q^2)_n^2 [parent 2.1.10] mirror image of G61
+G76 | sum (-1)^n q^((2 n^2 +4 n)/2) (q;q^2)_n / (q;q^2)_{n+1}(-q^2;q^2)_n | flip x=-1 in (q;q)_{2n+1} [parent 2.12.2(-q)] mirror image of G48
+G25 | sum q^((4 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1} | half half-shift [parent 2.6.5]
+G75 | sum (-1)^n q^((2 n^2 +4 n)/2) (-q;q^2)_n / (-q;q^2)_{n+1}(q^2;q^2)_n | flip x=-1 in (-q;q^2)_n [parent 2.12.2(-q)] mirror image of G47
+G77 | sum (-1)^n q^((2 n^2 +0 n)/2) (q^3;q^6)_n / (-q^2;q^4)_n(-q^4;q^4)_n | flip x=-1 in (q^2;q^2)_{2n} [parent 2.24.2(-q)] mirror image of G55
+G49 | sum q^((4 n^2 +12 n)/2) (-q^4;q^4)_n / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1} | half half-shift [parent 2.12.2]
+G30 | sum q^((8 n^2 +8 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1} | half half-shift [parent 2.7.3]
+G33 | sum q^((2 n^2 +4 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q;q^2)_{n+1} | half half-shift [parent 2.8.6]
+G59 | sum q^((2 n^2 +4 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1} | half half-shift [parent 3.21.2]
+G60 | sum q^((2 n^2 +8 n)/2) (-q;q^2)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1} | half half-shift [parent 3.21.3]
+G29 | sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_n(-q^2;q^4)_{n+1} | half half-shift [parent 2.7.2]
+G26 | sum q^((4 n^2 +8 n)/2) (-q^2;q^4)_{n+1} / (q^4;q^4)_{n+1}(q^2;q^4)_{n+1} | half half-shift [parent 2.6.12]
+G73 | sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(q^4;q^4)_{n+1}(-q^2;q^4)_{n+1} | half half-shift [parent 2.7.1(-q)]
+G27 | sum q^((8 n^2 +16 n)/2) 1 / (q^2;q^4)_{n+1}(-q^4;q^4)_{n+1}(-q^2;q^4)_{n+1} | half half-shift [parent 2.7.1]
+G31 | sum q^((1 n^2 +3 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n | flip x=-1 in (-q;q^2)_n [parent 2.8.5]
+G34 | sum q^((1 n^2 +1 n)/2) (-q;q)_n(q;q^2)_n / (q;q^2)_{n+1}(q^2;q^2)_n | flip x=-1 in (-q;q^2)_n [parent 2.8.7]
+G81 | sum q^((8 n^2 +8 n)/2) (-q^12;q^12)_n / (q^8;q^8)_n(q^4;q^8)_{n+1}(-q^4;q^4)_n | half half-shift [parent 2.36.6(-q)]
