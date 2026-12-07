@@ -1,0 +1,312 @@
+##############################################################################################################
+# H1  table patterns + analogy
+##############################################################################################################
+== H1(a) congruence miner on the table p(1..200):  p(A n + B) = 0 (mod m),  A <= 125, m a prime power <= 125 ==
+  patterns tested: 330708 (Bonferroni penalty 18.3 bits);  primitive patterns consistent with the table: 3770
+  accepted (>= 10 bits beyond the penalty):
+    p(5n+4) = 0 (mod 5):  40 table entries, surplus  74.5 bits;  holds for all n <= 20000: True
+    p(7n+5) = 0 (mod 7):  28 table entries, surplus  60.3 bits;  holds for all n <= 20000: True
+    p(11n+6) = 0 (mod 11):  18 table entries, surplus  43.9 bits;  holds for all n <= 20000: True
+    p(25n+24) = 0 (mod 25):  8 table entries, surplus  18.8 bits;  holds for all n <= 20000: True
+    p(23n+12) = 0 (mod 11):  9 table entries, surplus  12.8 bits;  holds for all n <= 20000: False
+  false positives among accepted: 1
+  suggestive only (0-10 bits): p(49n+47)=0 mod 49 [4 entries, 4.1 bits, true=True], p(49n+40)=0 mod 49 [4 entries, 4.1 bits, true=True], p(49n+33)=0 mod 49 [4 entries, 4.1 bits, true=True], p(49n+19)=0 mod 49 [4 entries, 4.1 bits, true=True], p(33n+8)=0 mod 11 [6 entries, 2.4 bits, true=False]
+  consistent with the table but below the penalty: 3760 patterns, of which false beyond the table: 3756
+    among them, single-entry patterns of the shape p(m n + B) = 0 (mod m): [(125, 124, 125, True), (125, 99, 125, True), (121, 116, 121, True), (121, 85, 121, False)]
+
+== H1(b) analogy: every accepted pattern with A = m satisfies 24 B = 1 (mod m): True ==
+    predicted: p(5n+4) = 0 (mod 5);  entries available in the table n<=200: 40;  true for n <= 20000: True
+    predicted: p(25n+24) = 0 (mod 25);  entries available in the table n<=200: 8;  true for n <= 20000: True
+    predicted: p(125n+99) = 0 (mod 125);  entries available in the table n<=200: 1;  true for n <= 20000: True
+    predicted: p(625n+599) = 0 (mod 625);  entries available in the table n<=200: 0;  true for n <= 20000: True
+    predicted: p(7n+5) = 0 (mod 7);  entries available in the table n<=200: 28;  true for n <= 20000: True
+    predicted: p(49n+47) = 0 (mod 49);  entries available in the table n<=200: 4;  true for n <= 20000: True
+    predicted: p(343n+243) = 0 (mod 343);  entries available in the table n<=200: 0;  true for n <= 20000: False
+    predicted: p(2401n+2301) = 0 (mod 2401);  entries available in the table n<=200: 0;  true for n <= 20000: False
+    predicted: p(11n+6) = 0 (mod 11);  entries available in the table n<=200: 18;  true for n <= 20000: True
+    predicted: p(121n+116) = 0 (mod 121);  entries available in the table n<=200: 1;  true for n <= 20000: True
+    predicted: p(1331n+721) = 0 (mod 1331);  entries available in the table n<=200: 0;  true for n <= 20000: True
+    predicted: p(14641n+14031) = 0 (mod 14641);  entries available in the table n<=200: 0;  true for n <= 20000: True
+
+== H1(c) recognising R(e^-2pi) from 12 digits by symmetric combinations and a table of surds ==
+  11 combinations x 8200 surds; matches at tolerance 2e-10: [('1/R-R', '(1+1sqrt5)/1'), ('1/R-R', '(2+2sqrt5)/2'), ('R^2+1/R^2', '(8+2sqrt5)/1'), ('R^2+1/R^2', '(16+4sqrt5)/2')]
+  control (value perturbed by 1e-6): 0 matches
+  from 1/R - R = (1+1sqrt5)/1:  R = (-w + sqrt(w^2+4))/2 = 0.2840790438404122960282918
+  40-digit continued fraction:                                  0.2840790438404122960282918
+  from 1/R - R = (2+2sqrt5)/2:  R = (-w + sqrt(w^2+4))/2 = 0.2840790438404122960282918
+  40-digit continued fraction:                                  0.2840790438404122960282918
+
+== H1(d) template analogy for modular equations: try P^e + Q^e (+ c R^e) = 1, e in (1,2,4), on 14 hand-computed coefficients ==
+    degree 11: P^2 + Q^2 + 4 R^2 = 1    (true to 120 coefficients: True)
+    degree 13: no relation of a previously seen shape
+    degree 17: no relation of a previously seen shape
+    degree 19: no relation of a previously seen shape
+    degree 23: P^1 + Q^1 + 2 R^1 = 1    (true to 120 coefficients: True)
+    degree 29: no relation of a previously seen shape
+    degree 31: no relation of a previously seen shape
+    degree 47: no relation of a previously seen shape
+    degree 71: no relation of a previously seen shape
+
+== error onset: nearest-integer claim for the coefficients of 1/theta_4 (first letter to Hardy) ==
+  claim holds for n = 1..19; first failure at n = 20; failures up to n = 400: 327
+
+== H1 without structure: integer-relation sweep for sum (4k)!/(k!^4 256^k) (A + Bk) m^(-2k) = C sqrt(d)/pi, m = 9700..9900 ==
+  integer-relation problems solved (28 digits each): 2211;  relations with all coefficients below 10^7: [(9801, 2, [9801, -4412, -105560])]
+  a sweep starting from m = 1 would reach this hit after about 107811 such problems
+
+##############################################################################################################
+# H2  structural constraint + exact relation detection
+##############################################################################################################
+== H2(a) modular equations: lowest-weight polynomial relations among P, Q, R ==
+   variables and search rule were fixed on degrees 3, 5, 7; every other degree is generated without a target
+  degree  3 [train]: 1 - P^2 - Q^2 = 0
+      weight 2, 4 monomials, solved on 36 coefficients, re-checked on 111: True   (0s)
+  degree  5 [train]: 1 - P^4 - Q^4 - 8R^4 = 0
+      weight 4, 10 monomials, solved on 44 coefficients, re-checked on 127: True   (0s)
+  degree  7 [train]: 1 - P - Q = 0
+      weight 1, 3 monomials, solved on 35 coefficients, re-checked on 109: True   (0s)
+  degree 11 [TEST ]: 1 - P^2 - Q^2 - 4R^2 = 0
+      weight 2, 6 monomials, solved on 40 coefficients, re-checked on 119: True   (0s)
+  degree 13 [TEST ]: no relation up to weight 4   (0s)
+  degree 17 [TEST ]: no relation up to weight 4   (0s)
+  degree 19 [TEST ]: no relation up to weight 4   (0s)
+  degree 23 [TEST ]: 1 - P - Q - 2R = 0
+      weight 1, 4 monomials, solved on 38 coefficients, re-checked on 115: True   (0s)
+  degree 29 [TEST ]: no relation up to weight 4   (0s)
+  degree 31 [TEST ]: 1 - 4P + 6P^2 - 4P^3 + P^4 - 4Q + 6Q^2 - 4Q^3 + Q^4 - 8P^2R^3 - 8Q^2R^3 + 24R^6 = 0
+      weight 4, 15 monomials, solved on 62 coefficients, re-checked on 163: True   (0s)
+  degree 47 [TEST ]: 1 - 2P + P^2 - 2Q + Q^2 - 2R - 2PR - 2QR - 8R^2 - 4R^3 = 0
+      weight 2, 10 monomials, solved on 53 coefficients, re-checked on 145: True   (0s)
+  degree 71 [TEST ]: 1 - 3P + 3P^2 - P^3 - 3Q + 3Q^2 - Q^3 - 8R + 8PR - 8P^2R + 8QR - 8Q^2R + 8R^2 - 8PR^2 - 8QR^2 + 4R^3 - 6PR^3 - 6QR^3 - 16R^4 = 0
+      weight 3, 19 monomials, solved on 77 coefficients, re-checked on 193: True   (0s)
+
+== H2(b) class invariants from the self-dual point (beta = 1 - alpha) ==
+  n= 3: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = G^12:  x - 2 = 0
+  n= 5: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = G^4:  x^2 - x - 1 = 0
+  n= 7: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = 2^(-1/4)G:  x - 1 = 0
+  n=11: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = 2^(1/4)G:  x^3 - 2x^2 + 2x - 2 = 0
+  n=23: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = 2^(-1/4)G:  x^3 - x - 1 = 0
+  n=31: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = 2^(-1/4)G:  x^3 - x^2 - 1 = 0
+  n=47: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = 2^(-1/4)G:  x^5 - x^3 - 2x^2 - 2x - 1 = 0
+  n=71: real roots G>1 of the fixed-point equation: 1;  one of them equals the product value of G_n to 40 digits: True;  x = 2^(-1/4)G:  x^7 - 2x^6 - x^5 + x^4 + x^3 + x^2 - x - 1 = 0
+== H2(c) Rogers-Ramanujan continued fraction ==
+  product-recognition scan of t^k (R^-k - c - R^k), k=1..6, c=-20..20: 246 candidates, 2 are infinite products
+    k=1, c=1:  R^-1 - 1 - R^1 = t^-1 f(-t^1)^1 f(-t^25)^-1      (t = q^(1/5); exponent period 25)
+    k=5, c=11:  R^-5 - 11 - R^5 = t^-5 f(-t^5)^6 f(-t^25)^-6      (t = q^(1/5); exponent period 25)
+    duality at t = exp(-2 pi/sqrt(25)):  exponent of e cancels: True;  right-hand side = (25)^(1/4) = 2.23606797749978969641
+      => R = [(-(c+v) + sqrt((c+v)^2+4))/2]^(1/1) at q = exp(-2 pi/sqrt(1)):  closed form 0.284079043840412296028291832393
+         continued fraction evaluated numerically (never used as input):          0.284079043840412296028291832393   |diff| = 4.0E-60
+    duality at t = exp(-2 pi/sqrt(125)):  exponent of e cancels: True;  right-hand side = (5)^(3/2) = 11.18033988749894848205
+      => R = [(-(c+v) + sqrt((c+v)^2+4))/2]^(1/5) at q = exp(-2 pi/sqrt(5)):  closed form 0.537811819346685559873485093557
+         continued fraction evaluated numerically (never used as input):          0.537811819346685559873485093557   |diff| = 3.1E-59
+  symmetric bilinear ansatz over Z[sqrt5] at a=1: relation on [1, s5, u+v, s5(u+v), uv, s5 uv] = [1, -1, 2, 0, -1, 1]
+      out-of-sample check at a=0.7: residual 2.7E-60
+  reciprocity applied to the k=5 value gives R(exp(-2 pi sqrt5)) = 0.060209406562451820435729675820
+      numerical continued fraction:                                0.060209406562451820435729675820
+      first-letter form sqrt5/(1+(5^(3/4)((sqrt5-1)/2)^(5/2)-1)^(1/5)) - (1+sqrt5)/2 = 0.060209406562451820435729675820
+  k=1 value vs sqrt((5+sqrt5)/2) - (1+sqrt5)/2: |diff| = 0.0E-58
+== H2(d) blind sweep for 1/pi series: signatures r=2,3,4,6; q = +-exp(-pi sqrt N) ==
+  grid points with rational X: 39;  of these convergent with rational a/b: 29
+  generated series  sum_k s_k (A + B k) X^k = C/pi :
+    r=2 q=+e^(-pi sqrt(3)):  X = 1/4;  A + Bk = 1 + 6k;  C = 4;  sums to 1/pi, |err|=9E-70  <-- Ramanujan (28)
+    r=2 q=+e^(-pi sqrt(7)):  X = 1/64;  A + Bk = 5 + 42k;  C = 16;  sums to 1/pi, |err|=2E-69  <-- Ramanujan (29)
+    r=2 q=-e^(-pi sqrt(4)):  X = -1/8;  A + Bk = 1 + 6k;  C = (2)sqrt(2);  sums to 1/pi, |err|=3E-69
+    r=3 q=+e^(-pi sqrt(8/3)):  X = 1/2;  A + Bk = 1 + 6k;  C = (3)sqrt(3);  sums to 1/pi, |err|=1E-69
+    r=3 q=+e^(-pi sqrt(16/3)):  X = 2/27;  A + Bk = 2 + 15k;  C = 27/4;  sums to 1/pi, |err|=2E-70  <-- Ramanujan (31)
+    r=3 q=+e^(-pi sqrt(20/3)):  X = 4/125;  A + Bk = 4 + 33k;  C = (15/2)sqrt(3);  sums to 1/pi, |err|=2E-70  <-- Ramanujan (32)
+    r=3 q=-e^(-pi sqrt(3)):  X = -9/16;  A + Bk = 1 + 5k;  C = (4/3)sqrt(3);  sums to 1/pi, |err|=2E-69
+    r=4 q=+e^(-pi sqrt(4)):  X = 32/81;  A + Bk = 1 + 7k;  C = 9/2;  sums to 1/pi, |err|=8E-70
+    r=4 q=+e^(-pi sqrt(6)):  X = 1/9;  A + Bk = 1 + 8k;  C = (2)sqrt(3);  sums to 1/pi, |err|=6E-70  <-- Ramanujan (40)
+    r=4 q=+e^(-pi sqrt(10)):  X = 1/81;  A + Bk = 1 + 10k;  C = (9/4)sqrt(2);  sums to 1/pi, |err|=5E-70  <-- Ramanujan (41)
+    r=4 q=+e^(-pi sqrt(18)):  X = 1/2401;  A + Bk = 3 + 40k;  C = (49/9)sqrt(3);  sums to 1/pi, |err|=0E-70  <-- Ramanujan (42)
+    r=4 q=+e^(-pi sqrt(22)):  X = 1/9801;  A + Bk = 19 + 280k;  C = (18)sqrt(11);  sums to 1/pi, |err|=1E-70  <-- Ramanujan (43)
+    r=4 q=+e^(-pi sqrt(58)):  X = 1/96059601;  A + Bk = 1103 + 26390k;  C = (9801/4)sqrt(2);  sums to 1/pi, |err|=1E-70  <-- Ramanujan (44)
+    r=4 q=-e^(-pi sqrt(5)):  X = -1/4;  A + Bk = 3 + 20k;  C = 8;  sums to 1/pi, |err|=4E-70  <-- Ramanujan (35)
+    r=4 q=-e^(-pi sqrt(7)):  X = -256/3969;  A + Bk = 8 + 65k;  C = (9)sqrt(7);  sums to 1/pi, |err|=6E-70
+    r=4 q=-e^(-pi sqrt(9)):  X = -1/48;  A + Bk = 3 + 28k;  C = (16/3)sqrt(3);  sums to 1/pi, |err|=4E-70  <-- Ramanujan (36)
+    r=4 q=-e^(-pi sqrt(13)):  X = -1/324;  A + Bk = 23 + 260k;  C = 72;  sums to 1/pi, |err|=2E-70  <-- Ramanujan (37)
+    r=4 q=-e^(-pi sqrt(25)):  X = -1/25920;  A + Bk = 41 + 644k;  C = (288/5)sqrt(5);  sums to 1/pi, |err|=0E-70  <-- Ramanujan (38)
+    r=4 q=-e^(-pi sqrt(37)):  X = -1/777924;  A + Bk = 1123 + 21460k;  C = 3528;  sums to 1/pi, |err|=0E-70  <-- Ramanujan (39)
+    r=6 q=+e^(-pi sqrt(8)):  X = 27/125;  A + Bk = 3 + 28k;  C = (5)sqrt(5);  sums to 1/pi, |err|=6E-70
+    r=6 q=+e^(-pi sqrt(12)):  X = 4/125;  A + Bk = 1 + 11k;  C = (5/6)sqrt(15);  sums to 1/pi, |err|=3E-70  <-- Ramanujan (33)
+    r=6 q=+e^(-pi sqrt(16)):  X = 8/1331;  A + Bk = 5 + 63k;  C = (11/4)sqrt(33);  sums to 1/pi, |err|=0E-70
+    r=6 q=+e^(-pi sqrt(28)):  X = 64/614125;  A + Bk = 8 + 133k;  C = (85/54)sqrt(255);  sums to 1/pi, |err|=0E-70  <-- Ramanujan (34)
+    r=6 q=-e^(-pi sqrt(7)):  X = -64/125;  A + Bk = 8 + 63k;  C = (5)sqrt(15);  sums to 1/pi, |err|=2E-69
+    r=6 q=-e^(-pi sqrt(11)):  X = -27/512;  A + Bk = 15 + 154k;  C = (32)sqrt(2);  sums to 1/pi, |err|=2E-70
+    r=6 q=-e^(-pi sqrt(19)):  X = -1/512;  A + Bk = 25 + 342k;  C = (32)sqrt(6);  sums to 1/pi, |err|=0E-70
+    r=6 q=-e^(-pi sqrt(27)):  X = -9/64000;  A + Bk = 31 + 506k;  C = (160/9)sqrt(30);  sums to 1/pi, |err|=0E-70
+    r=6 q=-e^(-pi sqrt(43)):  X = -1/512000;  A + Bk = 263 + 5418k;  C = (640/3)sqrt(15);  sums to 1/pi, |err|=1E-70
+    r=6 q=-e^(-pi sqrt(67)):  X = -1/85184000;  A + Bk = 10177 + 261702k;  C = (1760)sqrt(330);  sums to 1/pi, |err|=0E-70
+  rational X but no series (divergent, degenerate or wrong branch): r=2,+N=1,X=1, r=2,-N=1,X=-8, r=2,-N=2,X=-1, r=3,+N=4/3,X=1, r=4,+N=1,X=32/81, r=4,+N=2,X=1, r=4,-N=3,X=-16/9, r=6,+N=1,X=8/1331, r=6,+N=2,X=27/125, r=6,+N=4,X=1
+  SCORE against the 16 rational series of the 1914 paper: generated 16/16;  additional valid series not in the paper: 13
+  hand check for N=58: b = sqrt(58(1-99^-4)) = 26390*(2 sqrt2/9801) (diff 3E-69);  (1/pi)*9801/(2 sqrt2) = 1103.0000268320
+  N=15, r=2 (series (30), irrational): X - ((sqrt5-1)/2)^8/64 = 2E-69;  32a - (5 sqrt5 - 1) = 1E-68;  32b - (42 sqrt5 + 30) = 1E-67
+
+== census: all N <= 1000 with 1/X an integer (|X|<1) ==
+  r=4: -N=5: 1/X=-4, +N=6: 1/X=9, -N=9: 1/X=-48, +N=10: 1/X=81, -N=13: 1/X=-324, +N=18: 1/X=2401, +N=22: 1/X=9801, -N=25: 1/X=-25920, -N=37: 1/X=-777924, +N=58: 1/X=96059601
+  r=2: +N=3: 1/X=4, -N=4: 1/X=-8, +N=7: 1/X=64
+  identity 1/X_4(+q) = ((g_N^12+g_N^-12)/2)^2 and 1/X_4(-q) = -((G_N^12-G_N^-12)/2)^2 for N=3..100: worst relative error 7E-68
+== H2(e) partition identities: q (q^l;q^l)_inf sum p(l n + delta) q^n as a polynomial in t_l ==
+  l= 5 [train]: delta=4; exact to 70 coefficients: True;  = 5*t
+        all coefficients divisible by l: True  ->  predicts p(5n+4) = 0 (mod 5): True
+  l= 7 [TEST ]: delta=5; exact to 70 coefficients: True;  = 7*t + 49*t^2
+        all coefficients divisible by l: True  ->  predicts p(7n+5) = 0 (mod 7): True
+  l=13 [TEST ]: delta=6; exact to 70 coefficients: True;  = 11*t + 468*t^2 + 6422*t^3 + 43940*t^4 + 171366*t^5 + 371293*t^6 + 371293*t^7
+        all coefficients divisible by l: False  ->  predicts p(13n+6) = 0 (mod 13): False
+  l=11 [TEST ]: 24/(l-1) is not an integer -> the ansatz does not exist (the simulator abstains)
+
+== H2(f) highly composite numbers ==
+  structural enumeration (non-increasing exponents): 5932 candidates <= 6746328388800; record-setters: 104 (including 1)
+  largest: 6746328388800;  contains 293318625600: True (position 91 counting 1)
+  Lagrangian rule a_p = floor(1/(p^eps - 1)): 18 superior HCN <= limit; all of them are record-setters: True
+  H1 brute-force table n <= 100000: 29 record-setters; identical to the structural list on that range: True
+  patterns visible in the H1 table: exponents non-increasing for all entries: True;  last exponent 1 except for n in [4, 36]
+
+##############################################################################################################
+# H3  Eulerian grammar + triage
+##############################################################################################################
+== H3 stage 1: Eulerian grammar A (4 exponents x <=2 Pochhammer factors), frozen thresholds ==
+  340 expressions -> 316 distinct series; classes {'T0': 55, 'P': 24, 'M': 69, 'J': 168}
+  known mock theta functions inside grammar A and their class: {'f0 (5th)': 'M', '1+psi (3rd)': 'M', 'phi0 (5th)': 'M', 'phi (3rd)': 'M', 'f (3rd order)': 'M', 'S0 (8th)': 'M', 'f1 (5th)': 'M', 'psi1 (5th)': 'M', 'F0 (5th)': 'M'}
+== H3 out-of-sample: grammar B (shifted exponents never used when the thresholds were set) ==
+  340 expressions -> 316 distinct series; classes {'T0': 58, 'M': 77, 'J': 175, 'P': 6}
+  known mock theta functions inside grammar B and their class: {'phi1/q (5th)': 'M', 'S1 (8th)': 'M', 'psi0/q (5th)': 'M'}
+  (1s)
+== H3 stage 2: second-stage tests on class M of grammar A ==
+  control 1: products with symmetric exponent pattern (eta/theta quotients) passing the modularity test: 22/22;
+             periodic products with an asymmetric pattern (not modular) passing it: 0/2   (2s)
+  class M (69 series) splits into: {'mock-like': 67, 'sparse': 2}   (15s)
+  control 2: labels of the 9 named mock theta functions: ['mock-like'] (9/9 mock-like)
+  mock-like members that are a named mock theta function at -q or q^2: [('sum q^(n^2+n) (-q^2;q^2)_n', 'psi1 (5th) at q^2'), ('sum q^(2n^2) 1 / (-q;q^2)_n', 'F0 (5th) at -q'), ('sum q^(2n^2) 1 / (-q^2;q^2)_n', 'f0 (5th) at q^2'), ('sum q^(2n^2) 1 / (q;q^2)_n(-q;q^2)_n', '1+psi (3rd) at q^2'), ('sum q^(2n^2) 1 / (-q^2;q^2)_n(-q^2;q^2)_n', 'f (3rd order) at q^2')]
+  mock-like and unidentified: 53
+  modular members (weight k and q-shift lambda read off from the fit):
+  sparse members (flattened series has O(sqrt N) non-zero terms):
+    sum q^(n^2+n) 1 / (q;q)_n(q;q)_n                     non-zero count / sqrt(length) = 1.40
+    sum q^(n^2+n) 1 / (q;q)_n(q;q^2)_n                   non-zero count / sqrt(length) = 1.50
+  mock-like members (smallest residual of the transformation law over all test levels; the law would give ~1E-58):
+    sum q^(n^2) 1 / (-q;q)_n                             residual 1.6E-2   f0 (5th)
+    sum q^(n^2) 1 / (q;q^2)_n                            residual 2.2E-2   1+psi (3rd)
+    sum q^(n^2) (-q;q^2)_n                               residual 9.3E-3   phi0 (5th)
+    sum q^(n^2) 1 / (-q^2;q^2)_n                         residual 3.1E-2   phi (3rd)
+    sum q^(n^2) (q;q)_n / (-q^2;q^2)_n                   residual 3.4E-2   
+    sum q^(n^2) 1 / (-q;q)_n(-q;q)_n                     residual 1.2E-3   f (3rd order)
+    sum q^(n^2) 1 / (-q;q)_n(q;q^2)_n                    residual 3.3E-3   
+    sum q^(n^2) (-q;q^2)_n / (-q;q)_n                    residual 3.1E-3   
+    sum q^(n^2) 1 / (-q;q)_n(-q^2;q^2)_n                 residual 6.5E-3   
+    sum q^(n^2) (-q;q)_n / (q;q^2)_n                     residual 9.4E-3   
+    sum q^(n^2) 1 / (q;q^2)_n(q;q^2)_n                   residual 2.6E-3   
+    sum q^(n^2) 1 / (q;q^2)_n(-q;q^2)_n                  residual 8.5E-4   
+    sum q^(n^2) (-q;q^2)_n / (q;q^2)_n                   residual 6.3E-3   
+    sum q^(n^2) 1 / (q;q^2)_n(-q^2;q^2)_n                residual 2.5E-2   
+    sum q^(n^2) (-q^2;q^2)_n / (q;q^2)_n                 residual 2.0E-3   
+    sum q^(n^2) (q;q^2)_n(-q;q^2)_n                      residual 8.6E-2   
+    sum q^(n^2) (-q;q^2)_n / (-q^2;q^2)_n                residual 6.4E-4   S0 (8th)
+    sum q^(n^2+n) 1 / (-q;q)_n                           residual 3.1E-2   f1 (5th)
+    sum q^(n^2+n) 1 / (q;q^2)_n                          residual 2.7E-2   
+    sum q^(n^2+n) (q;q^2)_n                              residual 3.5E-2   
+    sum q^(n^2+n) 1 / (-q;q^2)_n                         residual 4.0E-2   
+    sum q^(n^2+n) (-q;q^2)_n                             residual 4.6E-4   
+    sum q^(n^2+n) (-q^2;q^2)_n                           residual 1.7E-3   psi1 (5th) at q^2
+    sum q^(n^2+n) (q;q)_n / (-q^2;q^2)_n                 residual 3.2E-2   
+    sum q^(n^2+n) 1 / (-q;q)_n(-q;q)_n                   residual 1.4E-3   
+    sum q^(n^2+n) 1 / (-q;q)_n(q;q^2)_n                  residual 1.1E-3   
+    sum q^(n^2+n) (-q;q^2)_n / (-q;q)_n                  residual 1.1E-3   
+    sum q^(n^2+n) 1 / (-q;q)_n(-q^2;q^2)_n               residual 1.6E-3   
+    sum q^(n^2+n) (-q;q)_n / (q;q^2)_n                   residual 3.8E-3   
+    sum q^(n^2+n) 1 / (q;q^2)_n(-q;q^2)_n                residual 4.4E-5   
+    sum q^(n^2+n) (-q;q^2)_n / (q;q^2)_n                 residual 4.1E-3   
+    sum q^(n^2+n) (-q^2;q^2)_n / (q;q^2)_n               residual 1.8E-2   
+    sum q^(n^2+n) (q;q^2)_n / (-q;q^2)_n                 residual 5.4E-2   
+    sum q^(n^2+n) (-q^2;q^2)_n / (-q;q^2)_n              residual 1.3E-3   
+    sum q^(n(n+1)/2) (-q;q)_n                            residual 1.5E-2   psi1 (5th)
+    sum q^(n(n+1)/2) 1 / (q;q^2)_n                       residual 2.0E-2   
+    sum q^(n(n+1)/2) (-q;q^2)_n                          residual 9.5E-3   
+    sum q^(n(n+1)/2) 1 / (-q^2;q^2)_n                    residual 9.0E-3   
+    sum q^(n(n+1)/2) (-q;q)_n / (q;q^2)_n                residual 3.2E-2   
+    sum q^(n(n+1)/2) (-q;q)_n(-q;q^2)_n                  residual 9.6E-3   
+    sum q^(n(n+1)/2) (-q;q)_n(-q^2;q^2)_n                residual 4.3E-3   
+    sum q^(n(n+1)/2) (-q;q^2)_n / (q;q^2)_n              residual 1.9E-3   
+    sum q^(n(n+1)/2) (-q^2;q^2)_n / (q;q^2)_n            residual 1.8E-2   
+    sum q^(n(n+1)/2) (q;q^2)_n(-q;q^2)_n                 residual 1.6E-1   
+    sum q^(n(n+1)/2) 1 / (-q;q^2)_n(-q^2;q^2)_n          residual 5.0E-2   
+    sum q^(n(n+1)/2) (-q;q^2)_n(-q^2;q^2)_n              residual 3.1E-2   
+    sum q^(2n^2) 1 / (-q;q)_n                            residual 2.6E-2   
+    sum q^(2n^2) 1 / (q;q^2)_n                           residual 1.3E-2   F0 (5th)
+    sum q^(2n^2) (q;q^2)_n                               residual 6.7E-2   
+    sum q^(2n^2) 1 / (-q;q^2)_n                          residual 2.4E-2   F0 (5th) at -q
+    sum q^(2n^2) (-q;q^2)_n                              residual 1.4E-2   
+    sum q^(2n^2) 1 / (-q^2;q^2)_n                        residual 1.6E-3   f0 (5th) at q^2
+    sum q^(2n^2) (-q^2;q^2)_n                            residual 1.6E-4   
+    sum q^(2n^2) (q;q)_n(q;q)_n                          residual 6.3E-3   
+    sum q^(2n^2) (q;q)_n / (-q;q^2)_n                    residual 1.9E-2   
+    sum q^(2n^2) (q;q)_n / (-q^2;q^2)_n                  residual 2.7E-2   
+    sum q^(2n^2) 1 / (-q;q)_n(q;q^2)_n                   residual 1.1E-3   
+    sum q^(2n^2) (-q;q^2)_n / (-q;q)_n                   residual 1.4E-3   
+    sum q^(2n^2) 1 / (-q;q)_n(-q^2;q^2)_n                residual 9.4E-3   
+    sum q^(2n^2) 1 / (q;q^2)_n(q;q^2)_n                  residual 2.4E-2   
+    sum q^(2n^2) 1 / (q;q^2)_n(-q;q^2)_n                 residual 3.4E-5   1+psi (3rd) at q^2
+    sum q^(2n^2) 1 / (q;q^2)_n(-q^2;q^2)_n               residual 5.5E-2   
+    sum q^(2n^2) (q;q^2)_n / (-q^2;q^2)_n                residual 3.0E-2   
+    sum q^(2n^2) 1 / (-q;q^2)_n(-q;q^2)_n                residual 4.2E-3   
+    sum q^(2n^2) 1 / (-q;q^2)_n(-q^2;q^2)_n              residual 1.1E-2   
+    sum q^(2n^2) (-q;q^2)_n / (-q^2;q^2)_n               residual 4.2E-3   
+    sum q^(2n^2) 1 / (-q^2;q^2)_n(-q^2;q^2)_n            residual 4.2E-3   f (3rd order) at q^2
+== H3 stage 3: cusp matching for f(q) (the series sum q^(n^2)/(-q;q)_n^2 was generated above, class M, mock-like) ==
+  q -> -1: |f| at r=0.95, 0.975, 0.9875: 2.37E+4, 1.26E+8, 2.49E+15;  library candidates tested: 1458;  bounded differences: 1
+    f - (-)(q;q)^3(q^2;q^2)^-2(q^4;q^4)^0:  values 3.8235+0.0000i, 3.9066+0.0000i, 3.9517+0.0000i  -> extrapolated limit 3.997+0.000i
+  q -> i: |f| at r=0.95, 0.975, 0.9875: 3.80E+1, 4.53E+2, 3.96E+4;  library candidates tested: 1458;  bounded differences: 1
+    f - (+)(q;q)^3(q^2;q^2)^-2(q^4;q^4)^0:  values 0.2541+3.3522i, 0.1525+3.6147i, 0.0858+3.7843i  -> extrapolated limit 0.019+3.954i
+  (17s)
+== H3 follow-up: exact linear relations (grammars A and B together) ==
+  generators: 12 named mock theta functions, 30 product-type, 120 slowly growing;  targets: 127 unnamed class-M series;  901 coefficients
+  [named + products, q-shifts 0..2, q -> +-q]: 252 generator vectors, rank 199;  targets inside their span: 1
+      sum q^(2n^2) 1 / (-q;q^2)_n  (grammar A)
+  [named + products + slowly growing, q-shifts 0..2]: 486 generator vectors, rank 476;  targets inside their span: 0
+  (33s)
+== H3 follow-up 2: shadow matching of the 67 mock-like series of grammar A against 32 library functions (at q, -q, q^2, -q^2) ==
+  level M=96: 195 functions evaluated at 8 points (2s)
+  level M=96: search finished; series with a match so far: 18 (28s)
+  level M=80: 195 functions evaluated at 8 points (29s)
+  level M=80: search finished; series with a match so far: 18 (55s)
+  matches (simplest per series; remainder = U - c q^s K - c0):
+    sum q^(n^2) 1 / (-q;q)_n                         [f0 (5th)]               = 1 q^0 [f0 (5th)](-q) + 0 + modular(k=+0.50, lambda=-1/60);  remainder starts 2 q^1, a single product with exponent period 20: [0, 1, 0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0, 1, 0, -1]
+    sum q^(n^2) 1 / (q;q^2)_n                        [1+psi (3rd)]            = 1 q^0 [1+psi (3rd)](q) + 1/2 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(n^2) (-q;q^2)_n                           [phi0 (5th)]             = 1 q^0 [phi0 (5th)](q) + 1/2 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(n^2) 1 / (-q^2;q^2)_n                     [phi (3rd)]              = 1/2 q^0 [f (3rd)](-q) + 0 + modular(k=+0.50, lambda=-1/24);  remainder starts 1/2 q^0, a single product with exponent period 4: [3, -4, 3, -1]
+    sum q^(n^2) 1 / (-q;q)_n(-q;q)_n                 [f (3rd order)]          = 2 q^0 [phi (3rd)](-q) + 0 + modular(k=+0.50, lambda=-1/24);  remainder starts -1 q^0, a single product with exponent period 2: [-3, -1]
+    sum q^(n^2) (-q;q^2)_n / (q;q^2)_n               [unidentified]           = 1 q^0 [(1+V0)/2 (8th)](q) + 1/2 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(n^2) 1 / (q;q^2)_n(-q^2;q^2)_n            [unidentified]           = 1 q^0 [X (10th)](-q) + 1/2 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(n^2) (-q;q^2)_n / (-q^2;q^2)_n            [S0 (8th)]               = -2 q^0 [T0 (8th)](q) + 0 + modular(k=+0.50, lambda=-1/16);  remainder starts 1 q^0, modular but not a single product
+    sum q^(n^2+n) 1 / (-q;q)_n                       [f1 (5th)]               = -2 q^0 [psi1 (5th)](q) + 0 + modular(k=+0.50, lambda=11/60);  remainder starts 3 q^0
+    sum q^(n^2+n) (-q^2;q^2)_n                       [psi1 (5th) at q^2]      = -1/2 q^0 [f1 (5th)](q^2) + 0 + modular(k=+0.50, lambda=11/30);  remainder starts 3/2 q^0
+    sum q^(n^2+n) 1 / (q;q^2)_n(-q;q^2)_n            [unidentified]           = 1 q^0 [psi (10th)](q^2) + 0 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(n(n+1)/2) (-q;q)_n                        [psi1 (5th)]             = -1/2 q^0 [f1 (5th)](q) + 0 + modular(k=+0.50, lambda=11/60);  remainder starts 3/2 q^0
+    sum q^(n(n+1)/2) 1 / (q;q^2)_n                   [unidentified]           = 1 q^0 [psi (10th)](q) + 0 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(2n^2) 1 / (q;q^2)_n                       [F0 (5th)]               = 1 q^0 [F0 (5th)](q) + 1/2 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(2n^2) 1 / (-q;q^2)_n                      [F0 (5th) at -q]         = -1 q^0 [phi0 (5th)](q) + 1 + modular(k=+0.50, lambda=-1/120);  remainder starts 1 q^0, modular but not a single product
+    sum q^(2n^2) 1 / (-q^2;q^2)_n                    [f0 (5th) at q^2]        = 1 q^0 [f0 (5th)](-q^2) + 0 + modular(k=+0.50, lambda=-1/30);  remainder starts 2 q^2, a single product with exponent period 40: [0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, -1]
+    sum q^(2n^2) 1 / (q;q^2)_n(-q;q^2)_n             [1+psi (3rd) at q^2]     = 1 q^0 [1+psi (3rd)](q^2) + 1/2 + modular(k=-0.00, lambda=0);  remainder is a constant: the two series coincide up to a constant
+    sum q^(2n^2) 1 / (-q^2;q^2)_n(-q^2;q^2)_n        [f (3rd order) at q^2]   = 2 q^0 [phi (3rd)](-q^2) + 0 + modular(k=+0.50, lambda=-1/12);  remainder starts -1 q^0, a single product with exponent period 4: [0, -3, 0, -1]
+  summary: 67 mock-like series; matched 18: {'trivial': 4, 'named_relation': 10, 'new_definitional': 4, 'new_relation': 0};  unmatched: 49
+  among the 49 unmatched series: 8 pairs share a shadow; 8 of these pairs are just the exact identity U_i(q) = U_j(-q);
+  distinct shadow classes: 41;  series U with U/K modular for some library K: 0   (73s)
+
+##############################################################################################################
+# HOLD-OUT SCORING (targets defined here, after all generation)
+##############################################################################################################
+  hold-out formula                                               H1               H2               H3              
+  HO1 modular equation of degree 23                              GENERATED        GENERATED        no procedure    
+  HO2 R(exp(-2 pi)) in closed form                               GENERATED        GENERATED        no procedure    
+  HO3 1/pi series with 1103 + 26390k, X = 99^-4                  brute force only GENERATED        no procedure    
+  HO4 f(q) + (q;q)^3/(q^2;q^2)^2 -> 4 as q -> -1                 no procedure     no procedure     GENERATED       
+  HO5 sum p(7n+5) q^n = 7 (q^7)^3/(q)^4 + 49 q (q^7)^7/(q)^8     congruence only  GENERATED        no procedure    
+  hits out of 5:  H1 = 2 (+1 partial),  H2 = 4,  H3 = 1
+
+  false positives / over-generation on the same runs:
+    H1 congruence miner: 5 accepted, 1 false;  template analogy: degrees 31, 47, 71 not reachable
+    H2 modular equations: every reported relation re-checked on a longer expansion;  RR scan: 2 products out of 246 candidates;
+       1/pi sweep: 29 valid series generated, 16 of Ramanujan's 16 rational ones among them, 13 valid but absent from the 1914 paper
+    H3 grammar A: class M = 69 series; named mock theta functions (incl. -q, q^2 variants): 14; sparse (false-theta type): 2;
+       after shadow matching against 32 classical functions: still unmatched 49, forming 41 shadow classes
+
+  total run time 236s

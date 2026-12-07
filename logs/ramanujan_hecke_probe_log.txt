@@ -1,0 +1,469 @@
+== add-on probe: threshold-free Hecke-type / Appell-Lerch lookup on an extended
+Eulerian grammar ==
+  grammar X: 24990 expressions -> 22371 distinct series           (1s)
+  (of these, 630 already belong to the two-factor grammars A and B of the main
+run)
+  candidate tables: Appell-Lerch 10944, Hecke type 40672, f_{a,b,c} 48127            (keys
+168276)      (3s)
+  lookups: 22371 series x 18 multipliers;        series with at least one hit on 56
+coefficients: 192         (46s)
+  verified exactly to q^600: 411 identities for 192 series (identities rejected at
+higher order: 1)      (60s)
+  by type of U:     periodic product (class P): 70;     labelled mock theta function (up
+to constant, scalar, power of q, q -> -q, q^2): 79;
+                    partial theta (no Pochhammer factor): 7;       same right-hand side as
+a labelled function (eta-quotient multiple of it): 12;        residual: 24
+  positive control (labels applied after the search): labelled functions
+expressible in grammar X: 34;     re-found with an explicit representation: 34
+        re-found: (1+V0)/2 (8th), 1+psi (3rd), A (2nd), Andrews 2012 (1.14), B (2nd),
+F0 (5th), F0 (7th), F1 (5th), F1/q (7th), F2 (7th), S0 (8th), S1 (8th), T1 (8th),
+V1 (8th), X (10th), chi (10th), companion q^(2n^2+2n)/(-q;q)_{2n+1}, f (3rd), f0
+(5th), f1 (5th), mu (2nd), nu (3rd), omega (3rd), phi (10th), phi (3rd), phi
+(6th), phi0 (5th), phi1/q (5th), psi (10th), psi (6th), psi0/q (5th), psi1 (5th),
+rho (6th), sigma (6th)
+        not found by these three tables: none
+  stage-1 check without selection: labelled series that lie inside the two-factor
+grammars A/B of the main run: 25;       their class under the frozen
+        stage-1 thresholds: {'M': 25}     (distinct functions: (1+V0)/2 (8th), 1+psi
+(3rd), Andrews 2012 (1.14), F0 (5th), F0 (7th), S0 (8th), S1 (8th), X (10th), f
+(3rd), f0 (5th), f1 (5th), phi (3rd), phi0 (5th), phi1/q (5th), psi (10th), psi0/q
+(5th), psi1 (5th))
+
+
+  labelled functions re-found (simplest representation each):
+       [(1+V0)/2 (8th)(-q)                      class M] sum (-1)^n q^(n^2) (q;q^2)_n /
+(-q;q^2)_n                         x (q)^-1 (q^2)^2              = sum_{n>=0} sum_{|j|<=n}
+(-1)^(n+j) q^((8 n^2 +4 n - 4 j^2 +2 j)/2) (1 + q^(2(2n+1)))
+       [(1+V0)/2 (8th)(-q)                      class M] sum (-1)^n q^(n^2+2n)
+(q;q^2)_{n+1} / (-q;q^2)_{n+1}                x (q)^-1 (q^2)^2              = f_{4,6,1}:
+(sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (+1)^s q^(4 r(r-1)/2 + 6 rs + 1 s(s-1)/2 + 5 r
++ 5 s)
+       [(1+V0)/2 (8th)(q)                       class M, in A/B] sum q^(n^2) (-q;q^2)_n
+/ (q;q^2)_n                                  x (q)^1 (q^2)^-1 (q^4)^1 = sum_{n>=0}
+sum_{|j|<=n} (-1)^n q^((8 n^2 +4 n - 4 j^2 +2 j)/2) (1 + q^(2(2n+1)))
+       [1+psi (3rd)(-q)                         class M] sum (-1)^n q^(n^2) 1 / (-
+q;q^2)_n                                   x (q^4)^1                     = (1/2) * 2 sum_{n
+in Z} (-1)^n q^((12 n^2 +4 n)/2) / (1 + q^(4n+1))
+    [1+psi (3rd)(-q)                           class M] sum (-1)^n q^(n^2) 1 / (-
+q;q^2)_{n+1}                             x (q)^-1 (q^2)^2               = sum_{n>=0}
+sum_{|j|<=n} q^((6 n^2 +4 n - 2 j^2 +2 j)/2) (1 - q^(1(2n+1)))
+    [1+psi (3rd)(-q)                           class M] sum (-1)^n q^(n^2+2n) 1 / (-
+q;q^2)_{n+1}                          x (q^4)^1                      = (1/2) * 2 sum_{n in
+Z} (-1)^n q^((12 n^2 +12 n)/2) / (1 + q^(4n+1))
+    [1+psi (3rd)(q)                            class M, in A/B] sum q^(n^2) 1 /
+(q;q^2)_n                                            x (q^4)^1                      = (1/2) *
+2 sum_{n in Z} (-1)^n q^((12 n^2 +4 n)/2) / (1 - q^(4n+1))
+    [1+psi (3rd)(q)                            class M] sum q^(n^2) 1 / (q;q^2)_{n+1}
+x (q)^1                    = sum_{n>=0} sum_{|j|<=n} (-1)^n q^((4 n^2 +2 n - 1 j^2
++1 j)/2) (1 + q^(1(2n+1)))
+    [1+psi (3rd)(q)                            class M] sum q^(n^2+2n) 1 /
+(q;q^2)_{n+1}                                     x (q^4)^1                   = (1/2) * 2
+sum_{n in Z} (-1)^n q^((12 n^2 +12 n)/2) / (1 - q^(4n+1))
+    [1+psi (3rd)(q^2)                          class M, in A/B] sum q^(2n^2) 1 /
+(q;q^2)_n(-q;q^2)_n                                 x (q^2)^2 (q^4)^-1          =
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((12 n^2 +4 n - 8 j^2 +4 j)/2) (1 - q^(4(2n+1)))
+    [1+psi (3rd)(q^2)                          class M] sum q^(2n^2) 1 / (q;q^2)_{n+1}
+(-q;q^2)_{n+1}                     x (q^2)^1                       = sum_{n>=0} sum_{|j|
+<=n} (-1)^n q^((8 n^2 +4 n - 2 j^2 +2 j)/2) (1 + q^(2(2n+1)))
+    [A (2nd)(-q)                               class J] sum (-1)^n q^(n^2) (q;q^2)_n /
+(-q;q^2)_n(-q;q^2)_{n+1}          x (q)^-1 (q^2)^2                = (1/2) * 2 sum_{n in Z}
+q^((4 n^2 +2 n)/2) / (1 + q^(2n+1))
+    [A (2nd)(-q)                               class J] sum (-1)^n q^(n^2+2n) (q;q^2)_n
+/ (-q;q^2)_{n+1}(-q;q^2)_{n+1} x (q)^-1 (q^2)^2                  = (1/2) * 2 sum_{n in Z}
+q^((16 n^2 +12 n)/2) / (1 + q^(4n+1))
+    [A (2nd)(q)                                class M] sum q^(n^2) (-q;q^2)_n /
+(q;q^2)_n(q;q^2)_{n+1}                   x (q)^1 (q^2)^-1 (q^4)^1 = (1/2) * 2 sum_{n
+in Z} (-1)^n q^((4 n^2 +2 n)/2) / (1 - q^(2n+1))
+    [A (2nd)(q)                                class M] sum q^(n^2+2n) (-q;q^2)_n /
+(q;q^2)_{n+1}(q;q^2)_{n+1}            x (q)^1 (q^2)^-1 (q^4)^1 = (1/2) * 2 sum_{n in
+Z} q^((16 n^2 +12 n)/2) / (1 - q^(4n+1))
+    [Andrews 2012 (1.14)(-q)                   class M, in A/B] sum q^(2n^2) 1 /
+(q;q^2)_n(-q^2;q^2)_n                               x (q^2)^1                   =
+sum_{n>=0} sum_{|j|<=n} (-1)^n q^((8 n^2 +2 n - 2 j^2 +0 j)/2) (1 + q^(3(2n+1)))
+    [Andrews 2012 (1.14)(q)                    class M, in A/B] sum q^(2n^2) 1 / (-
+q;q^2)_n(-q^2;q^2)_n                              x (q^2)^1                   = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((8 n^2 +2 n - 2 j^2 +0 j)/2) (1 - q^(3(2n+1)))
+    [B (2nd)(-q)                               class J] sum q^(n^2+n) (-q^2;q^2)_n / (-
+q;q^2)_{n+1}(-q;q^2)_{n+1}        x (q^2)^2 (q^4)^-1              = (1/2) * 2 sum_{n in Z}
+(-1)^n q^((4 n^2 +4 n)/2) / (1 + q^(2n+1))
+    [B (2nd)(q)                                class M] sum q^(n^2+n) (-q^2;q^2)_n /
+(q;q^2)_{n+1}(q;q^2)_{n+1}          x (q^2)^2 (q^4)^-1              = (1/2) * 2 sum_{n in
+Z} (-1)^n q^((4 n^2 +4 n)/2) / (1 - q^(2n+1))
+    [F0 (5th)(-q)                            class M, in A/B] sum q^(2n^2) 1 / (-
+q;q^2)_n                                          x (q^2)^1                  = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((10 n^2 +4 n - 4 j^2 +2 j)/2) (1 - q^(3(2n+1)))
+    [F0 (5th)(q)                             class M, in A/B] sum q^(2n^2) 1 /
+(q;q^2)_n                                           x (q^2)^1                  =
+sum_{n>=0} sum_{|j|<=n} (-1)^n q^((10 n^2 +4 n - 4 j^2 +2 j)/2) (1 + q^(3(2n+1)))
+    [F0 (7th)(q)                             class M, in A/B] sum q^(n^2) 1 / (-
+q;q)_n(q;q^2)_n                                    x (q)^1                    = f_{3,4,3}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(3 r(r-1)/2 + 4 rs + 3 s(s-1)/2 + 2 r
++ 2 s)
+    [F0 (7th)(q^2)                           class M] sum q^(2n^2) 1 / (q;q^2)_n(-
+q;q^2)_n(-q^2;q^2)_n                  x (q^2)^1                     = f_{6,8,6}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(6 r(r-1)/2 + 8 rs + 6 s(s-1)/2 + 4 r
++ 4 s)
+    [F1 (5th)(-q)                            class M] sum q^(2n^2+2n) 1 / (-
+q;q^2)_{n+1}                                x (q^2)^1                     = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((10 n^2 +8 n - 4 j^2 +2 j)/2) (1 - q^(1(2n+1)))
+    [F1 (5th)(q)                             class M] sum q^(2n^2+2n) 1 /
+(q;q^2)_{n+1}                                 x (q^2)^1                     = sum_{n>=0}
+sum_{|j|<=n} (-1)^n q^((10 n^2 +8 n - 4 j^2 +2 j)/2) (1 + q^(1(2n+1)))
+    [F1/q (7th)(q)                           class M] sum q^(n^2+2n) 1 / (-
+q;q)_n(q;q^2)_{n+1}                          x (q)^1                       = f_{3,4,3}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(3 r(r-1)/2 + 4 rs + 3 s(s-1)/2 + 4 r
++ 4 s)
+    [F2 (7th)(q)                             class M] sum q^(n^2+n) 1 / (-
+q;q)_n(q;q^2)_{n+1}                           x (q)^1                       = (-1) *
+f_{3,4,3}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(3 r(r-1)/2 + 4 rs + 3
+s(s-1)/2 + 0 r + 0 s)
+    [F2 (7th)(q^2)                           class M] sum q^(2n^2+2n) 1 / (-
+q^2;q^2)_n(q;q^2)_{n+1}(-q;q^2)_{n+1}       x (q^2)^1                     = (-1) *
+f_{6,8,6}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(6 r(r-1)/2 + 8 rs + 6
+s(s-1)/2 + 0 r + 0 s)
+    [S0 (8th)(-q)                            class M] sum (-1)^n q^(n^2) (q;q^2)_n /
+(-q^2;q^2)_n                    x (q^2)^-1 (q^4)^2               = (1/2) * 2 sum_{n in Z}
+q^((2 n^2 +2 n)/2) / (1 + q^(4n+1))
+    [S0 (8th)(q)                             class M, in A/B] sum q^(n^2) (-q;q^2)_n
+/ (-q^2;q^2)_n                             x (q^2)^-1 (q^4)^2            = (1/2) * 2
+sum_{n in Z} q^((2 n^2 +2 n)/2) / (1 - q^(4n+1))
+    [S1 (8th)(-q)                            class M] sum (-1)^n q^(n^2+2n) (q;q^2)_n
+/ (-q^2;q^2)_n                 x (q)^-1 (q^2)^2                 = sum_{n>=0} sum_{|j|<=n}
+(-1)^(n+j) q^((8 n^2 +6 n - 4 j^2 +0 j)/2) (1 + q^(1(2n+1)))
+    [S1 (8th)(q)                             class M, in A/B] sum q^(n^2+2n) (-
+q;q^2)_n / (-q^2;q^2)_n                             x (q)^1 (q^2)^-1 (q^4)^1 =
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((8 n^2 +6 n - 4 j^2 +0 j)/2) (1 - q^(1(2n+1)))
+    [T1 (8th)(-q)                            class M] sum q^(n^2+n) (-q^2;q^2)_n /
+(q;q^2)_{n+1}                     x (q^2)^2 (q^4)^-1               = sum_{n>=0} sum_{|j|
+<=n} (-1)^n q^((8 n^2 +6 n - 4 j^2 +2 j)/2) (1 + q^(1(2n+1)))
+    [T1 (8th)(q)                          class M] sum q^(n^2+n) (-q^2;q^2)_n / (-
+q;q^2)_{n+1}                    x (q^2)^2 (q^4)^-1          = sum_{n>=0} sum_{|j|<=n}
+(-1)^j q^((8 n^2 +6 n - 4 j^2 +2 j)/2) (1 - q^(1(2n+1)))
+    [V1 (8th)(-q)                         class M] sum (-1)^n q^(n^2+2n) (q;q^2)_n
+/ (-q;q^2)_{n+1}               x (q)^-1 (q^2)^2            = (1/2) * f_{1,3,1}:
+(sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (-1)^s q^(1 r(r-1)/2 + 3 rs + 1 s(s-1)/2 + 3 r
++ 2 s)
+    [X (10th)(-q)                         class M, in A/B] sum q^(n^2) 1 /
+(q;q^2)_n(-q^2;q^2)_n                             x (q)^1 (q^2)^-1 (q^4)^1 =
+f_{4,6,4}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-1)/2 + 6 rs + 4
+s(s-1)/2 + 3 r + 3 s)
+    [X (10th)(q)                          class M] sum (-1)^n q^(n^2) 1 / (-
+q;q^2)_n(-q^2;q^2)_n                  x (q)^-1 (q^2)^2            = sum_{n>=0}
+sum_{|j|<=n} q^((5 n^2 +3 n - 4 j^2 +2 j)/2) (1 - q^(1(2n+1)))
+    [chi (10th)(-q)                       class M] sum q^(n^2+2n) 1 / (-
+q^2;q^2)_n(q;q^2)_{n+1}                   x (q)^1 (q^2)^-1 (q^4)^1 = f_{4,6,4}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-1)/2 + 6 rs + 4 s(s-1)/2 + 5 r
++ 5 s)
+    [chi (10th)(q)                        class M] sum (-1)^n q^(n^2+2n) 1 / (-
+q^2;q^2)_n(-q;q^2)_{n+1}           x (q)^-1 (q^2)^2            = f_{4,6,4}:
+(sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (+1)^s q^(4 r(r-1)/2 + 6 rs + 4 s(s-1)/2 + 5 r
++ 5 s)
+    [companion q^(2n^2+2n)/(-q;q)_{2n+1}(-q) class M] sum q^(2n^2+2n) 1 / (-
+q^2;q^2)_n(q;q^2)_{n+1}                  x (q^2)^1                   = (-1) *
+sum_{n>=0} sum_{|j|<=n} (-1)^n q^((8 n^2 -6 n - 2 j^2 +0 j)/2) (1 + q^(7(2n+1)))
+    [companion q^(2n^2+2n)/(-q;q)_{2n+1}(q) class M] sum q^(2n^2+2n) 1 / (-
+q^2;q^2)_n(-q;q^2)_{n+1}                 x (q^2)^1                   = (-1) *
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((8 n^2 -6 n - 2 j^2 +0 j)/2) (1 - q^(7(2n+1)))
+    [f (3rd)(q)                           class M, in A/B] sum q^(n^2) 1 / (-
+q;q)_n(-q;q)_n                                  x (q)^1                  = 2 sum_{n
+in Z} (-1)^n q^((3 n^2 +1 n)/2) / (1 + q^(1n+0))
+    [f (3rd)(q^2)                         class M, in A/B] sum q^(2n^2) 1 / (-
+q^2;q^2)_n(-q^2;q^2)_n                      x (q^2)^1                   = 2 sum_{n in
+Z} (-1)^n q^((6 n^2 +2 n)/2) / (1 + q^(2n+0))
+    [f0 (5th)(q)                          class M, in A/B] sum q^(n^2) 1 / (-
+q;q)_n                                          x (q)^1                  = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((5 n^2 +1 n - 2 j^2 +0 j)/2) (1 - q^(2(2n+1)))
+    [f0 (5th)(q^2)                        class M, in A/B] sum q^(2n^2) 1 / (-
+q^2;q^2)_n                                  x (q^2)^1                   = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((10 n^2 +2 n - 4 j^2 +0 j)/2) (1 - q^(4(2n+1)))
+    [f1 (5th)(q)                          class M, in A/B] sum q^(n^2+n) 1 / (-
+q;q)_n                                     x (q)^1                     = (-1) *
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((5 n^2 -3 n - 2 j^2 +0 j)/2) (1 - q^(4(2n+1)))
+    [f1 (5th)(q^2)                        class M, in A/B] sum q^(2n^2+2n) 1 / (-
+q^2;q^2)_n                               x (q^2)^1                   = (-1) *
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((10 n^2 -6 n - 4 j^2 +0 j)/2) (1 - q^(8(2n+1)))
+    [mu (2nd)(-q)                            class M] sum q^(n^2) (-q;q^2)_n / (-
+q^2;q^2)_n(-q^2;q^2)_n                 x (q)^-1 (q^2)^2               = 2 sum_{n in Z}
+q^((1 n^2 +1 n)/2) / (1 + q^(2n+0))
+    [mu (2nd)(q)                             class M] sum (-1)^n q^(n^2) (q;q^2)_n /
+(-q^2;q^2)_n(-q^2;q^2)_n           x (q)^-1 (q^2)^2             = 2 sum_{n in Z} q^((4
+n^2 +2 n)/2) / (1 + q^(2n+0))
+    [nu (3rd)(-q)                            class M] sum q^(n^2+n) 1 / (q;q^2)_{n+1}
+x (q^2)^2 (q^4)^-1         = (-1) * sum_{n>=0} sum_{|j|<=n} (-1)^n q^((6 n^2 -4 n -
+2 j^2 +0 j)/2) (1 + q^(5(2n+1)))
+    [nu (3rd)(-q^2)                          class M] sum q^(2n^2+2n) 1 /
+(q;q^2)_{n+1}(-q;q^2)_{n+1}                      x (q^2)^2 (q^4)^-1          = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((12 n^2 +8 n - 8 j^2 +0 j)/2) (1 - q^(2(2n+1)))
+    [nu (3rd)(q)                             class M] sum q^(n^2+n) 1 / (-
+q;q^2)_{n+1}                                     x (q)^1                     = (1/2) * 2
+sum_{n in Z} (-1)^n q^((3 n^2 +3 n)/2) / (1 + q^(2n+1))
+    [omega (3rd)(-q)                         class M] sum q^(2n^2) 1 / (-q;q^2)_n(-
+q;q^2)_{n+1}                         x (q^2)^1                    = (1/2) * 2 sum_{n in
+Z} (-1)^n q^((6 n^2 +2 n)/2) / (1 + q^(2n+1))
+    [omega (3rd)(-q)                         class M] sum q^(2n^2+2n) 1 / (-
+q;q^2)_{n+1}(-q;q^2)_{n+1}                  x (q^2)^1                      = (1/2) * 2
+sum_{n in Z} (-1)^n q^((6 n^2 +6 n)/2) / (1 + q^(2n+1))
+    [omega (3rd)(q)                          class M] sum q^(2n^2) 1 /
+(q;q^2)_n(q;q^2)_{n+1}                              x (q^2)^1                   = (1/2) * 2
+sum_{n in Z} (-1)^n q^((6 n^2 +2 n)/2) / (1 - q^(2n+1))
+    [omega (3rd)(q)                          class M] sum q^(2n^2+2n) 1 /
+(q;q^2)_{n+1}(q;q^2)_{n+1}                       x (q^2)^1                   = (1/2) * 2
+sum_{n in Z} (-1)^n q^((6 n^2 +6 n)/2) / (1 - q^(2n+1))
+    [phi (10th)(q)                           class M] sum q^(n(n+1)/2) 1 /
+(q;q^2)_{n+1}                                x (q)^2 (q^2)^-1               = (-1) *
+f_{2,3,2}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(2 r(r-1)/2 + 3 rs + 2
+s(s-1)/2 + 0 r + 0 s)
+    [phi (10th)(q^2)                         class M] sum q^(n^2+n) 1 / (q;q^2)_{n+1}
+(-q;q^2)_{n+1}                     x (q^2)^2 (q^4)^-1           = (-1) * f_{4,6,4}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-1)/2 + 6 rs + 4 s(s-1)/2 + 0 r
++ 0 s)
+    [phi (3rd)(-q)                           class M] sum (-1)^n q^(n^2) 1 / (-
+q^2;q^2)_n                               x (q)^-1 (q^2)^2               = sum_{n>=0}
+sum_{|j|<=n} q^((6 n^2 +2 n - 2 j^2 +0 j)/2) (1 - q^(2(2n+1)))
+    [phi (3rd)(q)                            class M, in A/B] sum q^(n^2) 1 / (-
+q^2;q^2)_n                                         x (q)^1                     = (-1) * 2
+sum_{n in Z} (-1)^n q^((3 n^2 -3 n)/2) / (1 + q^(2n+0))
+    [phi (6th)(-q)                           class M] sum q^(n^2) (-q;q^2)_n /
+(q;q^2)_n(-q^2;q^2)_n                    x (q)^1 (q^2)^-1 (q^4)^1 = sum_{n>=0}
+sum_{|j|<=n} (-1)^n q^((6 n^2 +2 n - 2 j^2 +0 j)/2) (1 + q^(2(2n+1)))
+    [phi (6th)(q)                            class M] sum (-1)^n q^(n^2) (q;q^2)_n /
+(-q;q^2)_n(-q^2;q^2)_n            x (q)^-1 (q^2)^2         = sum_{n>=0} sum_{|j|<=n}
+q^((4 n^2 +2 n - 3 j^2 +1 j)/2) (1 - q^(1(2n+1)))
+    [phi0 (5th)(-q)                         class M] sum (-1)^n q^(n^2) (q;q^2)_n
+x (q)^-1 (q^2)^2          = sum_{n>=0} sum_{|j|<=n} (-1)^(n+j) q^((10 n^2 +4 n - 6
+j^2 +2 j)/2) (1 + q^(3(2n+1)))
+    [phi0 (5th)(-q)                         class M] sum (-1)^n q^(n^2+2n)
+(q;q^2)_{n+1}                              x (q^2)^1                = f_{6,4,1}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(6 r(r-1)/2 + 4 rs + 1 s(s-1)/2 + 8 r
++ 2 s)
+    [phi0 (5th)(q)                          class M, in A/B] sum q^(n^2) (-q;q^2)_n
+x (q)^1 (q^2)^-1 (q^4)^1 = sum_{n>=0} sum_{|j|<=n} (-1)^j q^((10 n^2 +4 n - 6 j^2
++2 j)/2) (1 - q^(3(2n+1)))
+    [phi1/q (5th)(-q)                       class M] sum (-1)^n q^(n^2+2n) (q;q^2)_n
+x (q)^-1 (q^2)^2          = sum_{n>=0} sum_{|j|<=n} (-1)^(n+j) q^((10 n^2 +8 n - 6
+j^2 +2 j)/2) (1 + q^(1(2n+1)))
+    [phi1/q (5th)(-q)                       class M] sum (-1)^n q^(n^2)
+(q;q^2)_{n+1}(-q;q^2)_{n+1} / (-q;q^2)_n      x (q^2)^1                   = f_{6,4,1}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(6 r(r-1)/2 + 4 rs + 1 s(s-1)/2 + 2 r
++ 1 s)
+    [phi1/q (5th)(q)                        class M, in A/B] sum q^(n^2+2n) (-
+q;q^2)_n                                        x (q)^1 (q^2)^-1 (q^4)^1 =
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((10 n^2 +8 n - 6 j^2 +2 j)/2) (1 - q^(1(2n+1)))
+    [psi (10th)(q)                          class M, in A/B] sum q^(n(n+1)/2) 1 /
+(q;q^2)_n                                   x (q)^2 (q^2)^-1         = f_{2,3,2}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(2 r(r-1)/2 + 3 rs + 2 s(s-1)/2 + 2 r
++ 1 s)
+    [psi (10th)(q)                          class M] sum q^(n(n+3)/2) 1 /
+(q;q^2)_{n+1}                               x (q)^2 (q^2)^-1         = f_{2,3,2}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(2 r(r-1)/2 + 3 rs + 2 s(s-1)/2 + 3 r
++ 3 s)
+    [psi (10th)(q^2)                        class M, in A/B] sum q^(n^2+n) 1 /
+(q;q^2)_n(-q;q^2)_n                            x (q^2)^2 (q^4)^-1          = f_{4,6,4}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-1)/2 + 6 rs + 4 s(s-1)/2 + 4 r
++ 2 s)
+    [psi (6th)(-q)                          class M] sum q^(n^2+2n) (-q;q^2)_n / (-
+q^2;q^2)_n(q;q^2)_{n+1}            x (q)^1 (q^2)^-1 (q^4)^1 = f_{4,8,4}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-1)/2 + 8 rs + 4 s(s-1)/2 + 5 r
++ 5 s)
+    [psi (6th)(q)                           class M] sum (-1)^n q^(n^2+2n) (q;q^2)_n
+/ (-q^2;q^2)_n(-q;q^2)_{n+1}     x (q)^-1 (q^2)^2         = (1/2) * f_{1,2,1}:
+(sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (-1)^s q^(1 r(r-1)/2 + 2 rs + 1 s(s-1)/2 + 2 r
++ 2 s)
+    [psi0/q (5th)(q)                        class M, in A/B] sum q^(n(n+3)/2) (-
+q;q)_n                                        x (q)^1                     = f_{3,4,2}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(3 r(r-1)/2 + 4 rs + 2 s(s-1)/2 + 4 r
++ 4 s)
+    [psi1 (5th)(q)                             class M, in A/B] sum q^(n(n+1)/2) (-
+q;q)_n                                           x (q)^2 (q^2)^-1            = sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((5 n^2 +3 n - 3 j^2 +1 j)/2) (1 - q^(1(2n+1)))
+    [psi1 (5th)(q^2)                           class M, in A/B] sum q^(n^2+n) (-
+q^2;q^2)_n                                          x (q^2)^2 (q^4)^-1             =
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((10 n^2 +6 n - 6 j^2 +2 j)/2) (1 - q^(2(2n+1)))
+    [rho (6th)(q)                              class M] sum q^(n(n+1)/2) (-q;q)_n /
+(q;q^2)_{n+1}                        x (q)^1                        = sum_{n>=0} sum_{|j|
+<=n} (-1)^n q^((6 n^2 +4 n - 3 j^2 +1 j)/2) (1 + q^(1(2n+1)))
+    [rho (6th)(q^2)                            class M] sum q^(n^2+n) (-q^2;q^2)_n /
+(q;q^2)_{n+1}(-q;q^2)_{n+1}         x (q^2)^1                   = sum_{n>=0} sum_{|j|
+<=n} (-1)^n q^((12 n^2 +8 n - 6 j^2 +2 j)/2) (1 + q^(2(2n+1)))
+    [sigma (6th)(q)                            class M] sum q^(n(n+3)/2) (-q;q)_n /
+(q;q^2)_{n+1}                        x (q)^2 (q^2)^-1               = f_{2,4,2}:
+(sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(2 r(r-1)/2 + 4 rs + 2 s(s-1)/2 + 4 r
++ 3 s)
+
+
+  partial theta functions times a theta quotient: 7
+    sum q^(n^2) 1                                                          x (q^2)^-1
+(q^4)^2         = (1/2) * 2 sum_{n in Z} q^((8 n^2 +4 n)/2) / (1 - q^(4n+1))
+    sum (-1)^n q^(n^2) 1                                                   x (q^2)^-1
+(q^4)^2         = (1/2) * 2 sum_{n in Z} q^((8 n^2 +4 n)/2) / (1 + q^(4n+1))
+    sum q^(n^2+2n) 1                                                       x (q)^1
+(q^2)^-1 (q^4)^1 = f_{4,4,2}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-
+1)/2 + 4 rs + 2 s(s-1)/2 + 5 r + 4 s)
+    sum (-1)^n q^(n^2+2n) 1                                                x (q)^-1
+(q^2)^2           = f_{4,6,1}: (sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (-1)^s q^(4 r(r-
+1)/2 + 6 rs + 1 s(s-1)/2 + 5 r + 5 s)
+    sum q^(2n^2) 1                                                         x (q)^-1
+(q^2)^2           = (1/2) * 2 sum_{n in Z} q^((4 n^2 +2 n)/2) / (1 - q^(4n+1))
+    sum (-1)^n q^(2n^2) 1                                                  x (q^2)^-1
+(q^4)^2         = sum_{n>=0} sum_{|j|<=n} q^((16 n^2 +8 n - 8 j^2 +4 j)/2) (1 -
+q^(4(2n+1)))
+    sum q^(3n^2) 1                                                         x (q)^1
+= f_{3,3,1}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(3 r(r-1)/2 + 3 rs + 1
+s(s-1)/2 + 2 r + 1 s)
+
+
+  eta-quotient multiples of labelled functions (same right-hand side, different
+multiplier): 12
+    [same RHS as 1+psi (3rd)(-q)                   x (q)^-1 (q^2)^2 (q^4)^0] sum
+q^(n^2) (-q^2;q^2)_n / (q;q^2)_n(q^2;q^2)_n                     x (q)^1 (q^2)^-1
+(q^4)^1 = f_{4,8,4}: (sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (+1)^s q^(4 r(r-1)/2 + 8
+rs + 4 s(s-1)/2 + 5 r + 3 s)
+    [same RHS as 1+psi (3rd)(-q)                   x (q)^-1 (q^2)^2 (q^4)^0] sum
+q^(n^2+2n) (-q^2;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}              x (q)^1 (q^2)^-1
+(q^4)^1 = f_{4,8,4}: (sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (+1)^s q^(4 r(r-1)/2 + 8
+rs + 4 s(s-1)/2 + 7 r + 5 s)
+    [same RHS as 1+psi (3rd)(q)                  x (q)^2 (q^2)^-1 (q^4)^0] sum (-1)^n
+q^(n^2) (-q^2;q^2)_n / (-q;q^2)_n(q^2;q^2)_n           x (q^2)^2 (q^4)^-1            =
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((6 n^2 +2 n - 4 j^2 +2 j)/2) (1 - q^(2(2n+1)))
+    [same RHS as 1+psi (3rd)(q)                  x (q)^1 (q^2)^-1 (q^4)^1] sum (-1)^n
+q^(n^2+2n) (-q^2;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1} x (q)^-1 (q^2)^2                 =
+f_{4,8,4}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s q^(4 r(r-1)/2 + 8 rs + 4
+s(s-1)/2 + 7 r + 5 s)
+    [same RHS as nu (3rd)(-q)                    x (q)^0 (q^2)^2 (q^4)^-1] sum (-1)^n
+q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n        x (q)^-1 (q^2)^2              =
+(-1) * sum_{n>=0} sum_{|j|<=n} (-1)^n q^((6 n^2 -4 n - 2 j^2 +0 j)/2) (1 +
+q^(5(2n+1)))
+    [same RHS as nu (3rd)(q)                     x (q)^0 (q^2)^2 (q^4)^-1] sum
+q^(n^2+2n) (q;q^2)_n / (q^2;q^2)_n(-q^2;q^2)_n                  x (q)^1 (q^2)^-1
+(q^4)^1 = (-1) * sum_{n>=0} sum_{|j|<=n} (-1)^j q^((6 n^2 -4 n - 2 j^2 +0 j)/2) (1
+- q^(5(2n+1)))
+    [same RHS as omega (3rd)(-q)                 x (q)^0 (q^2)^1 (q^4)^0] sum q^(n^2)
+(-q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}                x (q)^1 (q^2)^-1 (q^4)^1 =
+(1/2) * 2 sum_{n in Z} (-1)^n q^((6 n^2 +2 n)/2) / (1 + q^(2n+1))
+    [same RHS as omega (3rd)(-q)                 x (q)^0 (q^2)^1 (q^4)^0] sum
+q^(n^2+2n) (-q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}               x (q)^1 (q^2)^-1
+(q^4)^1 = (1/2) * 2 sum_{n in Z} (-1)^n q^((6 n^2 +6 n)/2) / (1 + q^(2n+1))
+    [same RHS as omega (3rd)(q)                  x (q)^0 (q^2)^1 (q^4)^0] sum (-1)^n
+q^(n^2) (q;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}           x (q)^-1 (q^2)^2              =
+(1/2) * 2 sum_{n in Z} (-1)^n q^((6 n^2 +2 n)/2) / (1 - q^(2n+1))
+    [same RHS as omega (3rd)(q)                  x (q)^0 (q^2)^1 (q^4)^0] sum (-1)^n
+q^(n^2+2n) (q;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}        x (q)^-1 (q^2)^2              =
+(1/2) * 2 sum_{n in Z} (-1)^n q^((6 n^2 +6 n)/2) / (1 - q^(2n+1))
+    [same RHS as phi (3rd)(-q)                   x (q)^-1 (q^2)^2 (q^4)^0] sum
+q^(n^2+n) (-q;q^2)_n / (q;q^2)_n(q^2;q^2)_n                     x (q^2)^2 (q^4)^-1
+= sum_{n>=0} sum_{|j|<=n} q^((6 n^2 +2 n - 2 j^2 +0 j)/2) (1 - q^(2(2n+1)))
+    [same RHS as phi (3rd)(q)                    x (q)^0 (q^2)^-1 (q^4)^2] sum
+q^(n^2+n) (q;q^2)_n / (-q;q^2)_n(q^2;q^2)_n                     x (q)^-1 (q^2)^2
+= sum_{n>=0} sum_{|j|<=n} (-1)^(n+j) q^((6 n^2 +4 n - 4 j^2 +2 j)/2) (1 +
+q^(1(2n+1)))
+
+
+  RESIDUAL: 24 series (24 groups by shared right-hand side).       Exact to q^600; not
+products; not reducible, by the two label tests above,
+  to any labelled function.     8 of them are of false-theta type (the inner j-sum
+telescopes), 16 are genuinely of indefinite / Appell-Lerch type.
+  Novelty relative to the literature is NOT established.
+    R1    [class M] sum q^(2n^2) 1 / (q^2;q^2)_n(q;q^2)_{n+1}                            x
+(q^2)^1                  = (1/2) * 2 sum_{n in Z} q^((8 n^2 +2 n)/2) / (1 -
+q^(2n+1))
+    R2    [class M] sum q^(2n^2) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}                           x
+(q^2)^1                  = (1/2) * 2 sum_{n in Z} (-1)^n q^((8 n^2 +2 n)/2) / (1 +
+q^(2n+1))
+    R3    [class M] sum q^(2n^2) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}             x
+(q^2)^1                   = (1/2) * 2 sum_{n in Z} (-1)^n q^((7 n^2 +1 n)/2) / (1 +
+q^(2n+1))
+    R4    [class M, in grammar A/B] sum q^(2n^2+n) 1 / (q;q^2)_n(q^2;q^2)_n
+x (q)^1 (q^2)^-2 (q^4)^2 = (1/2) * 2 sum_{n in Z} q^((8 n^2 +4 n)/2) / (1 +
+q^(4n+1))
+    R5    [class M] sum (-1)^n q^(2n^2+n) 1 / (-q;q^2)_n(q^2;q^2)_n                    x
+(q)^-1 (q^2)^1 (q^4)^1 = (1/2) * 2 sum_{n in Z} q^((8 n^2 +4 n)/2) / (1 -
+q^(4n+1))
+    R6    [class M] sum q^(2n^2-n) 1 / (q^2;q^2)_n(q;q^2)_{n+1}                        x
+(q^2)^1                   = (1/2) * 2 sum_{n in Z} q^((4 n^2 -2 n)/2) / (1 -
+q^(2n+1))
+    R7    [class M] sum (-1)^n q^(2n^2-n) 1 / (q^2;q^2)_n(-q;q^2)_{n+1}                x
+(q^2)^1                   = (1/2) * 2 sum_{n in Z} (-1)^n q^((4 n^2 -2 n)/2) / (1 +
+q^(2n+1))
+    R8    [class M] sum (-1)^n q^(3n^2) 1 / (q^2;q^2)_n(-q^2;q^2)_n(-q;q^2)_{n+1}      x
+(q^2)^1                   = (1/2) * 2 sum_{n in Z} (-1)^n q^((5 n^2 -1 n)/2) / (1 +
+q^(2n+1))
+    R9    [class M] sum q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(-q^2;q^2)_n               x
+(q^4)^1                   = (1/2) * 2 sum_{n in Z} q^((3 n^2 -1 n)/2) / (1 -
+q^(2n+1))
+    R10 [class M] sum q^(n^2) (-q;q^2)_n / (q^2;q^2)_n(q;q^2)_{n+1}                    x
+(q)^1 (q^2)^-1 (q^4)^1 = (1/2) * 2 sum_{n in Z} q^((6 n^2 +2 n)/2) / (1 -
+q^(2n+1))
+    R11 [class J] sum (-1)^n q^(n^2) (q;q^2)_n / (q^2;q^2)_n(-q;q^2)_{n+1}             x
+(q)^-1 (q^2)^2            = (1/2) * 2 sum_{n in Z} q^((6 n^2 +2 n)/2) / (1 +
+q^(2n+1))
+    R12 [class M] sum q^(n^2+n) (-q;q^2)_{n+1} / (q^2;q^2)_n(q;q^2)_{n+1}              x
+(q^2)^2 (q^4)^-1          = sum_{n>=0} sum_{|j|<=n} q^((6 n^2 -2 n - 2 j^2 +0 j)/2)
+(1 - q^(4(2n+1)))
+    R13 [class J] sum q^(n^2+n) (q;q^2)_{n+1} / (q^2;q^2)_n(-q;q^2)_{n+1}              x
+(q^2)^2 (q^4)^-1          = sum_{n>=0} sum_{|j|<=n} (-1)^j q^((6 n^2 -2 n - 2 j^2 +0
+j)/2) (1 - q^(4(2n+1)))
+    R14 [class M] sum q^(n^2) (-q;q)_n / (q;q)_n(q;q^2)_n                              x
+(q)^1                     = f_{3,5,3}: (sum_{r,s>=0} - sum_{r,s<0}) (+1)^r (+1)^s
+q^(3 r(r-1)/2 + 5 rs + 3 s(s-1)/2 + 3 r + 2 s)
+    R15 [class M] sum (-1)^n q^(n^2) (-q;q^2)_{n+1} / (q^2;q^2)_n(-q^2;q^2)_n          x
+(q^4)^1                   = f_{3,5,3}: (sum_{r,s>=0} - sum_{r,s<0}) (-1)^r (-1)^s
+q^(3 r(r-1)/2 + 5 rs + 3 s(s-1)/2 + 5 r + 2 s)
+    R16 [class M] sum q^(n^2+2n) (-q;q)_n / (q;q)_n(q;q^2)_{n+1}                       x
+(q)^1                     = (1/2) * f_{3,2,1}: (sum_{r,s>=0} - sum_{r,s<0}) (+1)^r
+(-1)^s q^(3 r(r-1)/2 + 2 rs + 1 s(s-1)/2 + 4 r + 2 s)
+    R17 [false-theta type, class M, in grammar A/B] sum q^(2n^2+2n) 1 /
+(q^2;q^2)_n(q^2;q^2)_n                        x (q^2)^1                = 1 + (-1/2) *
+sum_{n>=0} sum_{|j|<=n} (-1)^j q^((3 n^2 -1 n - 1 j^2 +1 j)/2) (1 + q^(2(2n+1)))
+    R18 [false-theta type, class J] sum q^(n(n+1)/2) (-q;q)_n / (q;q)_n(q;q)_n
+x (q)^2 (q^2)^-1         = 2 + (-1) * sum_{n>=0} sum_{|j|<=n} (-1)^(n+j) q^((4 n^2
++0 n - 1 j^2 +1 j)/2) (1 - q^(2(2n+1)))
+    R19 [false-theta type, class J] sum q^(n^2) (-q;q^2)_{n+1} /
+(q^2;q^2)_n(q^2;q^2)_n             x (q)^1 (q^2)^-1 (q^4)^1 = 1 + q^1 * sum_{n>=0}
+sum_{|j|<=n} (-1)^(n+j) q^((7 n^2 +5 n - 1 j^2 +1 j)/2) (1 - q^(1(2n+1)))
+    R20 [false-theta type, class J] sum (-1)^n q^(n^2) (q;q^2)_{n+1} /
+(q^2;q^2)_n(q^2;q^2)_n       x (q)^-1 (q^2)^2              = 1 + (-1) * q^1 * sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((7 n^2 +5 n - 1 j^2 +1 j)/2) (1 + q^(1(2n+1)))
+    R21 [false-theta type, class J] sum q^(n^2+2n) (-q;q^2)_n /
+(q^2;q^2)_n(q^2;q^2)_n              x (q)^1 (q^2)^-1 (q^4)^1 = 2 + (-1) *
+sum_{n>=0} sum_{|j|<=n} (-1)^(n+j) q^((7 n^2 -3 n - 1 j^2 +1 j)/2) (1 -
+q^(5(2n+1)))
+    R22 [false-theta type, class J] sum (-1)^n q^(n^2+2n) (q;q^2)_n /
+(q^2;q^2)_n(q^2;q^2)_n        x (q)^-1 (q^2)^2              = 2 + (-1) * sum_{n>=0}
+sum_{|j|<=n} (-1)^j q^((7 n^2 -3 n - 1 j^2 +1 j)/2) (1 + q^(5(2n+1)))
+    R23 [false-theta type, class M, in grammar A/B] sum q^(n^2+n) 1 /
+(q;q)_n(q;q)_n                                   x (q)^1                    = 1 + (-1/2)
+* sum_{n>=0} sum_{|j|<=n} (-1)^j q^((2 n^2 +0 n - 1 j^2 +1 j)/2) (1 + q^(1(2n+1)))
+    R24 [false-theta type, class J] sum q^(n^2+n) (-q^2;q^2)_n /
+(q^2;q^2)_n(q^2;q^2)_n             x (q^2)^2 (q^4)^-1            = 2 + (-1) * sum_{n>=0}
+sum_{|j|<=n} (-1)^(n+j) q^((7 n^2 -1 n - 1 j^2 +1 j)/2) (1 - q^(4(2n+1)))
+
+
+== H3' : sign-flip neighbours of product identities (grammars A and B, 630
+distinct series, 30 of them product-type) ==
+  distinct neighbours: 38;   their stage-1 classes: {'T0': 2, 'M': 13, 'J': 17,
+'P': 6}
+  labelled mock theta series inside A/B: 25;      generated as a sign-flip neighbour
+of a product: 13
+     generated: Andrews 2012 (1.14)(-q), Andrews 2012 (1.14)(q), F0 (7th)(q), S0
+(8th)(q), S1 (8th)(q), X (10th)(-q), f (3rd)(q), f (3rd)(q^2), f0 (5th)(q), f0
+(5th)(q^2), f1 (5th)(q), f1 (5th)(q^2), phi (3rd)(q)
+     not generated: (1+V0)/2 (8th)(q), 1+psi (3rd)(q), 1+psi (3rd)(q^2), F0 (5th)
+(-q), F0 (5th)(q), phi0 (5th)(q), phi1/q (5th)(q), psi (10th)(q), psi (10th)(q^2),
+psi0/q (5th)(q), psi1 (5th)(q), psi1 (5th)(q^2)
+  for comparison, enumerate-and-triage (H3): class M holds 146 series of A/B, 25
+of them labelled
+  neighbours that are also in class M: 13, of which labelled: 13
+
+
+== H3' out of sample: grammar X minus A/B, sign +: 10556 series; classes {'P': 56,
+'T0': 965, 'M': 1612, 'J': 7923}    (84s) ==
+  sign-flip neighbours of the product-type series: 123;        of these in class M: 29
+  class-M series with an exact stage-4 representation:         neighbours of a product:
+14 / 29;   all other class-M series: 34 / 1583
+     labels among the neighbours with a representation: F0 (7th), F1/q (7th), F2
+(7th), chi (10th), companion q^(2n^2+2n)/(-q;q)_{2n+1}, mu (2nd), phi (6th), psi
+(6th), rho (6th), unlabelled
+
+
+  total 84s
+

@@ -1,0 +1,2 @@
+# Pure standard library only. No dependencies to install.
+# Python 3.11+ recommended.
