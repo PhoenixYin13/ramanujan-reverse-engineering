@@ -1,0 +1,633 @@
+2026-12-07T13:01:08Z  ====================================================================================================
+2026-12-07T13:01:08Z  START  Task 3 ablation  python 3.13.18  pid 302
+2026-12-07T13:01:08Z  sha256 25c07664ec5657519a8e5b3fd84ade4c1825bcac37298656d1d9ef58fc886ced  PRE_REG_TASK2.md
+2026-12-07T13:01:08Z  sha256 c064aa6e1e918137c845a3c2f3211f2f9c7ba82569ea3c630db49f98efd231dc  ramanujan_second_family_ablation.py
+2026-12-07T13:01:08Z  sha256 85c763f4031e64ab9e470fa86232819d6cdf80abf10a4e88765ebdfc908c8285  ramanujan_second_family.py
+2026-12-07T13:01:08Z  sha256 59e25c48e651f984c66ee914f01e245a8278bd0347b0af66f00265f7755754cf  ramanujan_hypotheses.py
+2026-12-07T13:01:08Z  sha256 9a48b9fe0d4ddeae3d5fc43fcd215a2b073d29d8d6846a0c41ddf64d96271181  ramanujan_second_family_results.txt
+2026-12-07T13:01:08Z  parameters: 480 expressions; hold-out 30; triage = stage1 (N = 400), classes P and M; cusp filter = cusp_filter of ramanujan_second_family.py; 'rejects' = FAIL or RULED OUT; reduction degrees <= 12, checked on q^45..q^579; Bailey inverse n <= 8, 19 splittings, 75 normalisations
+2026-12-07T13:01:09Z    1/480  P  sum q^((1 n^2 - 1 n)/2) / (q;q)_n                  triage M  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, -1/2) in base q^1
+2026-12-07T13:01:10Z    2/480  P  sum q^((1 n^2 + 1 n)/2) / (q;q)_n                  triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, 1/2) in base q^1
+2026-12-07T13:01:10Z    3/480  P  sum q^((2 n^2 - 2 n)/2) / (q;q)_n                  triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:12Z    4/480  P  sum q^((2 n^2 + 0 n)/2) / (q;q)_n                  triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 0) in base q^1
+2026-12-07T13:01:14Z    5/480  P  sum q^((2 n^2 + 2 n)/2) / (q;q)_n                  triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 1) in base q^1
+2026-12-07T13:01:14Z    6/480  P  sum q^((2 n^2 + 4 n)/2) / (q;q)_n                  triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:14Z    7/480  P  sum q^((3 n^2 - 3 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z    8/480  P  sum q^((3 n^2 - 1 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z    9/480  P  sum q^((3 n^2 + 1 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   10/480  P  sum q^((3 n^2 + 3 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   11/480  P  sum q^((3 n^2 + 5 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   12/480  P  sum q^((4 n^2 - 4 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   13/480  P  sum q^((4 n^2 - 2 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   14/480  P  sum q^((4 n^2 + 0 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   15/480  P  sum q^((4 n^2 + 2 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   16/480  P  sum q^((4 n^2 + 4 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   17/480  P  sum q^((4 n^2 + 6 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   18/480  P  sum q^((4 n^2 + 8 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   19/480  P  sum q^((5 n^2 - 5 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   20/480  P  sum q^((5 n^2 - 3 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   21/480  P  sum q^((5 n^2 - 1 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   22/480  P  sum q^((5 n^2 + 1 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   23/480  P  sum q^((5 n^2 + 3 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   24/480  P  sum q^((5 n^2 + 5 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   25/480  P  sum q^((5 n^2 + 7 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   26/480  P  sum q^((5 n^2 + 9 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   27/480  P  sum q^((6 n^2 - 6 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   28/480  P  sum q^((6 n^2 - 4 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   29/480  P  sum q^((6 n^2 - 2 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   30/480  P  sum q^((6 n^2 + 0 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   31/480  P  sum q^((6 n^2 + 2 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   32/480  P  sum q^((6 n^2 + 4 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   33/480  P  sum q^((6 n^2 + 6 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   34/480  P  sum q^((6 n^2 + 8 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   35/480  P  sum q^((6 n^2 + 10 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   36/480  P  sum q^((6 n^2 + 12 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   37/480  P  sum q^((7 n^2 - 7 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   38/480  P  sum q^((7 n^2 - 5 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   39/480  P  sum q^((7 n^2 - 3 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   40/480  P  sum q^((7 n^2 - 1 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   41/480  P  sum q^((7 n^2 + 1 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   42/480  P  sum q^((7 n^2 + 3 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   43/480  P  sum q^((7 n^2 + 5 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   44/480  P  sum q^((7 n^2 + 7 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   45/480  P  sum q^((7 n^2 + 9 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   46/480  P  sum q^((7 n^2 + 11 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   47/480  P  sum q^((7 n^2 + 13 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   48/480  P  sum q^((8 n^2 - 8 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   49/480  P  sum q^((8 n^2 - 6 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   50/480  P  sum q^((8 n^2 - 4 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   51/480  P  sum q^((8 n^2 - 2 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   52/480  P  sum q^((8 n^2 + 0 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   53/480  P  sum q^((8 n^2 + 2 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   54/480  P  sum q^((8 n^2 + 4 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   55/480  P  sum q^((8 n^2 + 6 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   56/480  P  sum q^((8 n^2 + 8 n)/2) / (q;q)_n                  triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   57/480  P  sum q^((8 n^2 + 10 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   58/480  P  sum q^((8 n^2 + 12 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   59/480  P  sum q^((8 n^2 + 14 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   60/480  P  sum q^((8 n^2 + 16 n)/2) / (q;q)_n                 triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:14Z   61/480  P  sum q^((1 n^2 - 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:14Z   62/480  P  sum q^((1 n^2 + 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:16Z   63/480  P  sum q^((2 n^2 - 2 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, -1/2) in base q^2
+2026-12-07T13:01:18Z   64/480  P  sum q^((2 n^2 + 0 n)/2) / (q^2;q^2)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, 0) in base q^2
+2026-12-07T13:01:20Z   65/480  P  sum q^((2 n^2 + 2 n)/2) / (q^2;q^2)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, 1/2) in base q^2
+2026-12-07T13:01:20Z   66/480  P  sum q^((2 n^2 + 4 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:20Z   67/480  P  sum q^((3 n^2 - 3 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:20Z   68/480  P  sum q^((3 n^2 - 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:20Z   69/480  P  sum q^((3 n^2 + 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:20Z   70/480  P  sum q^((3 n^2 + 3 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:20Z   71/480  P  sum q^((3 n^2 + 5 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:20Z   72/480  P  sum q^((4 n^2 - 4 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:20Z   73/480  P  sum q^((4 n^2 - 2 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:22Z   74/480  P  sum q^((4 n^2 + 0 n)/2) / (q^2;q^2)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 0) in base q^2
+2026-12-07T13:01:22Z   75/480  P  sum q^((4 n^2 + 2 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:23Z   76/480  P  sum q^((4 n^2 + 4 n)/2) / (q^2;q^2)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 1) in base q^2
+2026-12-07T13:01:23Z   77/480  P  sum q^((4 n^2 + 6 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:23Z   78/480  P  sum q^((4 n^2 + 8 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:23Z   79/480  P  sum q^((5 n^2 - 5 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   80/480  P  sum q^((5 n^2 - 3 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   81/480  P  sum q^((5 n^2 - 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   82/480  P  sum q^((5 n^2 + 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   83/480  P  sum q^((5 n^2 + 3 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   84/480  P  sum q^((5 n^2 + 5 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   85/480  P  sum q^((5 n^2 + 7 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   86/480  P  sum q^((5 n^2 + 9 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   87/480  P  sum q^((6 n^2 - 6 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:23Z   88/480  P  sum q^((6 n^2 - 4 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   89/480  P  sum q^((6 n^2 - 2 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:23Z   90/480  P  sum q^((6 n^2 + 0 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   91/480  P  sum q^((6 n^2 + 2 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:23Z   92/480  P  sum q^((6 n^2 + 4 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   93/480  P  sum q^((6 n^2 + 6 n)/2) / (q^2;q^2)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:23Z   94/480  P  sum q^((6 n^2 + 8 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   95/480  P  sum q^((6 n^2 + 10 n)/2) / (q^2;q^2)_n             triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:23Z   96/480  P  sum q^((6 n^2 + 12 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   97/480  P  sum q^((7 n^2 - 7 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   98/480  P  sum q^((7 n^2 - 5 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z   99/480  P  sum q^((7 n^2 - 3 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  100/480  P  sum q^((7 n^2 - 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  101/480  P  sum q^((7 n^2 + 1 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  102/480  P  sum q^((7 n^2 + 3 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  103/480  P  sum q^((7 n^2 + 5 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  104/480  P  sum q^((7 n^2 + 7 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  105/480  P  sum q^((7 n^2 + 9 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  106/480  P  sum q^((7 n^2 + 11 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  107/480  P  sum q^((7 n^2 + 13 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  108/480  P  sum q^((8 n^2 - 8 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  109/480  P  sum q^((8 n^2 - 6 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  110/480  P  sum q^((8 n^2 - 4 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  111/480  P  sum q^((8 n^2 - 2 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  112/480  P  sum q^((8 n^2 + 0 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  113/480  P  sum q^((8 n^2 + 2 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  114/480  P  sum q^((8 n^2 + 4 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  115/480  P  sum q^((8 n^2 + 6 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  116/480  P  sum q^((8 n^2 + 8 n)/2) / (q^2;q^2)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  117/480  P  sum q^((8 n^2 + 10 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  118/480  P  sum q^((8 n^2 + 12 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  119/480  P  sum q^((8 n^2 + 14 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  120/480  P  sum q^((8 n^2 + 16 n)/2) / (q^2;q^2)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  121/480  P  sum q^((1 n^2 - 1 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  122/480  P  sum q^((1 n^2 + 1 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:23Z  123/480  P  sum q^((2 n^2 - 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  124/480  P  sum q^((2 n^2 + 0 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  125/480  P  sum q^((2 n^2 + 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  126/480  P  sum q^((2 n^2 + 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  127/480  P  sum q^((3 n^2 - 3 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered PASS         Nahm (A, B) = (1, -1/2) in base q^3
+2026-12-07T13:01:24Z  128/480  P  sum q^((3 n^2 - 1 n)/2) / (q^3;q^3)_n              triage P  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:24Z  129/480  P  sum q^((3 n^2 + 1 n)/2) / (q^3;q^3)_n              triage P  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:24Z  130/480  P  sum q^((3 n^2 + 3 n)/2) / (q^3;q^3)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, 1/2) in base q^3
+2026-12-07T13:01:24Z  131/480  P  sum q^((3 n^2 + 5 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:24Z  132/480  P  sum q^((4 n^2 - 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  133/480  P  sum q^((4 n^2 - 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  134/480  P  sum q^((4 n^2 + 0 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  135/480  P  sum q^((4 n^2 + 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  136/480  P  sum q^((4 n^2 + 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  137/480  P  sum q^((4 n^2 + 6 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  138/480  P  sum q^((4 n^2 + 8 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  139/480  P  sum q^((5 n^2 - 5 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  140/480  P  sum q^((5 n^2 - 3 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  141/480  P  sum q^((5 n^2 - 1 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  142/480  P  sum q^((5 n^2 + 1 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  143/480  P  sum q^((5 n^2 + 3 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  144/480  P  sum q^((5 n^2 + 5 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  145/480  P  sum q^((5 n^2 + 7 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  146/480  P  sum q^((5 n^2 + 9 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:24Z  147/480  P  sum q^((6 n^2 - 6 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:24Z  148/480  P  sum q^((6 n^2 - 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:24Z  149/480  P  sum q^((6 n^2 - 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:25Z  150/480  P  sum q^((6 n^2 + 0 n)/2) / (q^3;q^3)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 0) in base q^3
+2026-12-07T13:01:25Z  151/480  P  sum q^((6 n^2 + 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:25Z  152/480  P  sum q^((6 n^2 + 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:26Z  153/480  P  sum q^((6 n^2 + 6 n)/2) / (q^3;q^3)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 1) in base q^3
+2026-12-07T13:01:26Z  154/480  P  sum q^((6 n^2 + 8 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:26Z  155/480  P  sum q^((6 n^2 + 10 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:26Z  156/480  P  sum q^((6 n^2 + 12 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:26Z  157/480  P  sum q^((7 n^2 - 7 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  158/480  P  sum q^((7 n^2 - 5 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  159/480  P  sum q^((7 n^2 - 3 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  160/480  P  sum q^((7 n^2 - 1 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  161/480  P  sum q^((7 n^2 + 1 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  162/480  P  sum q^((7 n^2 + 3 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  163/480  P  sum q^((7 n^2 + 5 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  164/480  P  sum q^((7 n^2 + 7 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  165/480  P  sum q^((7 n^2 + 9 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  166/480  P  sum q^((7 n^2 + 11 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  167/480  P  sum q^((7 n^2 + 13 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  168/480  P  sum q^((8 n^2 - 8 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  169/480  P  sum q^((8 n^2 - 6 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  170/480  P  sum q^((8 n^2 - 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  171/480  P  sum q^((8 n^2 - 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  172/480  P  sum q^((8 n^2 + 0 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  173/480  P  sum q^((8 n^2 + 2 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  174/480  P  sum q^((8 n^2 + 4 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  175/480  P  sum q^((8 n^2 + 6 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  176/480  P  sum q^((8 n^2 + 8 n)/2) / (q^3;q^3)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  177/480  P  sum q^((8 n^2 + 10 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  178/480  P  sum q^((8 n^2 + 12 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  179/480  P  sum q^((8 n^2 + 14 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  180/480  P  sum q^((8 n^2 + 16 n)/2) / (q^3;q^3)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  181/480  P  sum q^((1 n^2 - 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  182/480  P  sum q^((1 n^2 + 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:26Z  183/480  P  sum q^((2 n^2 - 2 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:28Z  184/480  P  sum q^((2 n^2 + 0 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1/2, 0) in base q^4
+2026-12-07T13:01:28Z  185/480  P  sum q^((2 n^2 + 2 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:30Z  186/480  P  sum q^((2 n^2 + 4 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1/2, 1/2) in base q^4
+2026-12-07T13:01:30Z  187/480  P  sum q^((3 n^2 - 3 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:30Z  188/480  P  sum q^((3 n^2 - 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:30Z  189/480  P  sum q^((3 n^2 + 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:30Z  190/480  P  sum q^((3 n^2 + 3 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:30Z  191/480  P  sum q^((3 n^2 + 5 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:31Z  192/480  P  sum q^((4 n^2 - 4 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, -1/2) in base q^4
+2026-12-07T13:01:31Z  193/480  P  sum q^((4 n^2 - 2 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:34Z  194/480  P  sum q^((4 n^2 + 0 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, 0) in base q^4
+2026-12-07T13:01:34Z  195/480  P  sum q^((4 n^2 + 2 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:35Z  196/480  P  sum q^((4 n^2 + 4 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (1, 1/2) in base q^4
+2026-12-07T13:01:35Z  197/480  P  sum q^((4 n^2 + 6 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:35Z  198/480  P  sum q^((4 n^2 + 8 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:35Z  199/480  P  sum q^((5 n^2 - 5 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  200/480  P  sum q^((5 n^2 - 3 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  201/480  P  sum q^((5 n^2 - 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  202/480  P  sum q^((5 n^2 + 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  203/480  P  sum q^((5 n^2 + 3 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  204/480  P  sum q^((5 n^2 + 5 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  205/480  P  sum q^((5 n^2 + 7 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  206/480  P  sum q^((5 n^2 + 9 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  207/480  P  sum q^((6 n^2 - 6 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  208/480  P  sum q^((6 n^2 - 4 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:35Z  209/480  P  sum q^((6 n^2 - 2 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  210/480  P  sum q^((6 n^2 + 0 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:35Z  211/480  P  sum q^((6 n^2 + 2 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  212/480  P  sum q^((6 n^2 + 4 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:35Z  213/480  P  sum q^((6 n^2 + 6 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  214/480  P  sum q^((6 n^2 + 8 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:35Z  215/480  P  sum q^((6 n^2 + 10 n)/2) / (q^4;q^4)_n             triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  216/480  P  sum q^((6 n^2 + 12 n)/2) / (q^4;q^4)_n             triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:35Z  217/480  P  sum q^((7 n^2 - 7 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  218/480  P  sum q^((7 n^2 - 5 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  219/480  P  sum q^((7 n^2 - 3 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:35Z  220/480  P  sum q^((7 n^2 - 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:36Z  221/480  P  sum q^((7 n^2 + 1 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:36Z  222/480  P  sum q^((7 n^2 + 3 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:36Z  223/480  P  sum q^((7 n^2 + 5 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:36Z  224/480  P  sum q^((7 n^2 + 7 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:36Z  225/480  P  sum q^((7 n^2 + 9 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered RULED OUT    
+2026-12-07T13:01:36Z  226/480  P  sum q^((7 n^2 + 11 n)/2) / (q^4;q^4)_n             triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:36Z  227/480  P  sum q^((7 n^2 + 13 n)/2) / (q^4;q^4)_n             triage M  accepts   cusp RULED OUT    registered RULED OUT    
+2026-12-07T13:01:36Z  228/480  P  sum q^((8 n^2 - 8 n)/2) / (q^4;q^4)_n              triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:36Z  229/480  P  sum q^((8 n^2 - 6 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:36Z  230/480  P  sum q^((8 n^2 - 4 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:36Z  231/480  P  sum q^((8 n^2 - 2 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:37Z  232/480  P  sum q^((8 n^2 + 0 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 0) in base q^4
+2026-12-07T13:01:37Z  233/480  P  sum q^((8 n^2 + 2 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:37Z  234/480  P  sum q^((8 n^2 + 4 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:37Z  235/480  P  sum q^((8 n^2 + 6 n)/2) / (q^4;q^4)_n              triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:39Z  236/480  P  sum q^((8 n^2 + 8 n)/2) / (q^4;q^4)_n              triage P  accepts   cusp PASS         registered PASS         Nahm (A, B) = (2, 1) in base q^4
+2026-12-07T13:01:39Z  237/480  P  sum q^((8 n^2 + 10 n)/2) / (q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:39Z  238/480  P  sum q^((8 n^2 + 12 n)/2) / (q^4;q^4)_n             triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:01:39Z  239/480  P  sum q^((8 n^2 + 14 n)/2) / (q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:39Z  240/480  P  sum q^((8 n^2 + 16 n)/2) / (q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:39Z  241/480  M  sum q^((1 n^2 - 1 n)/2) / (-q;q)_n                 triage P  accepts   cusp -            registered DEGENERATE   
+2026-12-07T13:01:39Z  242/480  M  sum q^((1 n^2 + 1 n)/2) / (-q;q)_n                 triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:01:39Z  243/480  M  sum q^((2 n^2 - 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:42Z  244/480  M  sum q^((2 n^2 + 0 n)/2) / (-q;q)_n                 triage M  accepts   cusp PASS         registered PASS         f0(q^1), fifth order
+2026-12-07T13:01:44Z  245/480  M  sum q^((2 n^2 + 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp PASS         registered PASS         f1(q^1), fifth order
+2026-12-07T13:01:44Z  246/480  M  sum q^((2 n^2 + 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:44Z  247/480  M  sum q^((3 n^2 - 3 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:44Z  248/480  M  sum q^((3 n^2 - 1 n)/2) / (-q;q)_n                 triage J  rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:01:44Z  249/480  M  sum q^((3 n^2 + 1 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:44Z  250/480  M  sum q^((3 n^2 + 3 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:44Z  251/480  M  sum q^((3 n^2 + 5 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:44Z  252/480  M  sum q^((4 n^2 - 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:44Z  253/480  M  sum q^((4 n^2 - 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:44Z  254/480  M  sum q^((4 n^2 + 0 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:45Z  255/480  M  sum q^((4 n^2 + 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:45Z  256/480  M  sum q^((4 n^2 + 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:45Z  257/480  M  sum q^((4 n^2 + 6 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:45Z  258/480  M  sum q^((4 n^2 + 8 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:45Z  259/480  M  sum q^((5 n^2 - 5 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:45Z  260/480  M  sum q^((5 n^2 - 3 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:45Z  261/480  M  sum q^((5 n^2 - 1 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:45Z  262/480  M  sum q^((5 n^2 + 1 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:45Z  263/480  M  sum q^((5 n^2 + 3 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:46Z  264/480  M  sum q^((5 n^2 + 5 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:46Z  265/480  M  sum q^((5 n^2 + 7 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:46Z  266/480  M  sum q^((5 n^2 + 9 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:46Z  267/480  M  sum q^((6 n^2 - 6 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:46Z  268/480  M  sum q^((6 n^2 - 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:46Z  269/480  M  sum q^((6 n^2 - 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:46Z  270/480  M  sum q^((6 n^2 + 0 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  271/480  M  sum q^((6 n^2 + 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  272/480  M  sum q^((6 n^2 + 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  273/480  M  sum q^((6 n^2 + 6 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  274/480  M  sum q^((6 n^2 + 8 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  275/480  M  sum q^((6 n^2 + 10 n)/2) / (-q;q)_n                triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  276/480  M  sum q^((6 n^2 + 12 n)/2) / (-q;q)_n                triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:47Z  277/480  M  sum q^((7 n^2 - 7 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  278/480  M  sum q^((7 n^2 - 5 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  279/480  M  sum q^((7 n^2 - 3 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  280/480  M  sum q^((7 n^2 - 1 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  281/480  M  sum q^((7 n^2 + 1 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  282/480  M  sum q^((7 n^2 + 3 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  283/480  M  sum q^((7 n^2 + 5 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  284/480  M  sum q^((7 n^2 + 7 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  285/480  M  sum q^((7 n^2 + 9 n)/2) / (-q;q)_n                 triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  286/480  M  sum q^((7 n^2 + 11 n)/2) / (-q;q)_n                triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:47Z  287/480  M  sum q^((7 n^2 + 13 n)/2) / (-q;q)_n                triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:48Z  288/480  M  sum q^((8 n^2 - 8 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  289/480  M  sum q^((8 n^2 - 6 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  290/480  M  sum q^((8 n^2 - 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  291/480  M  sum q^((8 n^2 - 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  292/480  M  sum q^((8 n^2 + 0 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  293/480  M  sum q^((8 n^2 + 2 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  294/480  M  sum q^((8 n^2 + 4 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  295/480  M  sum q^((8 n^2 + 6 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  296/480  M  sum q^((8 n^2 + 8 n)/2) / (-q;q)_n                 triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:48Z  297/480  M  sum q^((8 n^2 + 10 n)/2) / (-q;q)_n                triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:49Z  298/480  M  sum q^((8 n^2 + 12 n)/2) / (-q;q)_n                triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:49Z  299/480  M  sum q^((8 n^2 + 14 n)/2) / (-q;q)_n                triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:49Z  300/480  M  sum q^((8 n^2 + 16 n)/2) / (-q;q)_n                triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:49Z  301/480  M  sum q^((1 n^2 - 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:50Z  302/480  M  sum q^((1 n^2 + 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:50Z  303/480  M  sum q^((2 n^2 - 2 n)/2) / (-q^2;q^2)_n             triage P  accepts   cusp -            registered DEGENERATE   
+2026-12-07T13:01:52Z  304/480  M  sum q^((2 n^2 + 0 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp PASS         registered PASS         phi(q), third order
+2026-12-07T13:01:52Z  305/480  M  sum q^((2 n^2 + 2 n)/2) / (-q^2;q^2)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:01:52Z  306/480  M  sum q^((2 n^2 + 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:53Z  307/480  M  sum q^((3 n^2 - 3 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:54Z  308/480  M  sum q^((3 n^2 - 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:55Z  309/480  M  sum q^((3 n^2 + 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:56Z  310/480  M  sum q^((3 n^2 + 3 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:57Z  311/480  M  sum q^((3 n^2 + 5 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:57Z  312/480  M  sum q^((4 n^2 - 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:01:57Z  313/480  M  sum q^((4 n^2 - 2 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:58Z  314/480  M  sum q^((4 n^2 + 0 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp PASS         registered PASS         f0(q^2), fifth order
+2026-12-07T13:01:58Z  315/480  M  sum q^((4 n^2 + 2 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:01:59Z  316/480  M  sum q^((4 n^2 + 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp PASS         registered PASS         f1(q^2), fifth order
+2026-12-07T13:01:59Z  317/480  M  sum q^((4 n^2 + 6 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:00Z  318/480  M  sum q^((4 n^2 + 8 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:00Z  319/480  M  sum q^((5 n^2 - 5 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:01Z  320/480  M  sum q^((5 n^2 - 3 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:02Z  321/480  M  sum q^((5 n^2 - 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:03Z  322/480  M  sum q^((5 n^2 + 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:04Z  323/480  M  sum q^((5 n^2 + 3 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:04Z  324/480  M  sum q^((5 n^2 + 5 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:05Z  325/480  M  sum q^((5 n^2 + 7 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:06Z  326/480  M  sum q^((5 n^2 + 9 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:06Z  327/480  M  sum q^((6 n^2 - 6 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:06Z  328/480  M  sum q^((6 n^2 - 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:06Z  329/480  M  sum q^((6 n^2 - 2 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:06Z  330/480  M  sum q^((6 n^2 + 0 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:06Z  331/480  M  sum q^((6 n^2 + 2 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:07Z  332/480  M  sum q^((6 n^2 + 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:07Z  333/480  M  sum q^((6 n^2 + 6 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:07Z  334/480  M  sum q^((6 n^2 + 8 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:07Z  335/480  M  sum q^((6 n^2 + 10 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:07Z  336/480  M  sum q^((6 n^2 + 12 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:08Z  337/480  M  sum q^((7 n^2 - 7 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:09Z  338/480  M  sum q^((7 n^2 - 5 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:09Z  339/480  M  sum q^((7 n^2 - 3 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:10Z  340/480  M  sum q^((7 n^2 - 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:11Z  341/480  M  sum q^((7 n^2 + 1 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:11Z  342/480  M  sum q^((7 n^2 + 3 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:12Z  343/480  M  sum q^((7 n^2 + 5 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:13Z  344/480  M  sum q^((7 n^2 + 7 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:13Z  345/480  M  sum q^((7 n^2 + 9 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:14Z  346/480  M  sum q^((7 n^2 + 11 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:15Z  347/480  M  sum q^((7 n^2 + 13 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:15Z  348/480  M  sum q^((8 n^2 - 8 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:15Z  349/480  M  sum q^((8 n^2 - 6 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:15Z  350/480  M  sum q^((8 n^2 - 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:15Z  351/480  M  sum q^((8 n^2 - 2 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:15Z  352/480  M  sum q^((8 n^2 + 0 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:16Z  353/480  M  sum q^((8 n^2 + 2 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:16Z  354/480  M  sum q^((8 n^2 + 4 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:16Z  355/480  M  sum q^((8 n^2 + 6 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:16Z  356/480  M  sum q^((8 n^2 + 8 n)/2) / (-q^2;q^2)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:16Z  357/480  M  sum q^((8 n^2 + 10 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:16Z  358/480  M  sum q^((8 n^2 + 12 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:16Z  359/480  M  sum q^((8 n^2 + 14 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:16Z  360/480  M  sum q^((8 n^2 + 16 n)/2) / (-q^2;q^2)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:16Z  361/480  M  sum q^((1 n^2 - 1 n)/2) / (-q^3;q^3)_n             triage J  rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:17Z  362/480  M  sum q^((1 n^2 + 1 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:18Z  363/480  M  sum q^((2 n^2 - 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:18Z  364/480  M  sum q^((2 n^2 + 0 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:18Z  365/480  M  sum q^((2 n^2 + 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:18Z  366/480  M  sum q^((2 n^2 + 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:18Z  367/480  M  sum q^((3 n^2 - 3 n)/2) / (-q^3;q^3)_n             triage P  accepts   cusp -            registered DEGENERATE   
+2026-12-07T13:02:19Z  368/480  M  sum q^((3 n^2 - 1 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:20Z  369/480  M  sum q^((3 n^2 + 1 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:20Z  370/480  M  sum q^((3 n^2 + 3 n)/2) / (-q^3;q^3)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:20Z  371/480  M  sum q^((3 n^2 + 5 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:21Z  372/480  M  sum q^((4 n^2 - 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:21Z  373/480  M  sum q^((4 n^2 - 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:21Z  374/480  M  sum q^((4 n^2 + 0 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:21Z  375/480  M  sum q^((4 n^2 + 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:21Z  376/480  M  sum q^((4 n^2 + 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:21Z  377/480  M  sum q^((4 n^2 + 6 n)/2) / (-q^3;q^3)_n             triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:02:21Z  378/480  M  sum q^((4 n^2 + 8 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:22Z  379/480  M  sum q^((5 n^2 - 5 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:22Z  380/480  M  sum q^((5 n^2 - 3 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:23Z  381/480  M  sum q^((5 n^2 - 1 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:23Z  382/480  M  sum q^((5 n^2 + 1 n)/2) / (-q^3;q^3)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:23Z  383/480  M  sum q^((5 n^2 + 3 n)/2) / (-q^3;q^3)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:24Z  384/480  M  sum q^((5 n^2 + 5 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:24Z  385/480  M  sum q^((5 n^2 + 7 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:24Z  386/480  M  sum q^((5 n^2 + 9 n)/2) / (-q^3;q^3)_n             triage J  rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:24Z  387/480  M  sum q^((6 n^2 - 6 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:24Z  388/480  M  sum q^((6 n^2 - 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:25Z  389/480  M  sum q^((6 n^2 - 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:25Z  390/480  M  sum q^((6 n^2 + 0 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp PASS         registered PASS         f0(q^3), fifth order
+2026-12-07T13:02:25Z  391/480  M  sum q^((6 n^2 + 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:26Z  392/480  M  sum q^((6 n^2 + 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:26Z  393/480  M  sum q^((6 n^2 + 6 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp PASS         registered PASS         f1(q^3), fifth order
+2026-12-07T13:02:26Z  394/480  M  sum q^((6 n^2 + 8 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:26Z  395/480  M  sum q^((6 n^2 + 10 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:27Z  396/480  M  sum q^((6 n^2 + 12 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:27Z  397/480  M  sum q^((7 n^2 - 7 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:27Z  398/480  M  sum q^((7 n^2 - 5 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:28Z  399/480  M  sum q^((7 n^2 - 3 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:28Z  400/480  M  sum q^((7 n^2 - 1 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:29Z  401/480  M  sum q^((7 n^2 + 1 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:29Z  402/480  M  sum q^((7 n^2 + 3 n)/2) / (-q^3;q^3)_n             triage J  rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:29Z  403/480  M  sum q^((7 n^2 + 5 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:30Z  404/480  M  sum q^((7 n^2 + 7 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:30Z  405/480  M  sum q^((7 n^2 + 9 n)/2) / (-q^3;q^3)_n             triage J  rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:30Z  406/480  M  sum q^((7 n^2 + 11 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:31Z  407/480  M  sum q^((7 n^2 + 13 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:31Z  408/480  M  sum q^((8 n^2 - 8 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:31Z  409/480  M  sum q^((8 n^2 - 6 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:31Z  410/480  M  sum q^((8 n^2 - 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:31Z  411/480  M  sum q^((8 n^2 - 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:31Z  412/480  M  sum q^((8 n^2 + 0 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:32Z  413/480  M  sum q^((8 n^2 + 2 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:32Z  414/480  M  sum q^((8 n^2 + 4 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:32Z  415/480  M  sum q^((8 n^2 + 6 n)/2) / (-q^3;q^3)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:32Z  416/480  M  sum q^((8 n^2 + 8 n)/2) / (-q^3;q^3)_n             triage J  rejects   cusp -            registered FAIL         
+2026-12-07T13:02:32Z  417/480  M  sum q^((8 n^2 + 10 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:32Z  418/480  M  sum q^((8 n^2 + 12 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:32Z  419/480  M  sum q^((8 n^2 + 14 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:33Z  420/480  M  sum q^((8 n^2 + 16 n)/2) / (-q^3;q^3)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:34Z  421/480  M  sum q^((1 n^2 - 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:35Z  422/480  M  sum q^((1 n^2 + 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:35Z  423/480  M  sum q^((2 n^2 - 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:35Z  424/480  M  sum q^((2 n^2 + 0 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:35Z  425/480  M  sum q^((2 n^2 + 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:35Z  426/480  M  sum q^((2 n^2 + 4 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:36Z  427/480  M  sum q^((3 n^2 - 3 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:36Z  428/480  M  sum q^((3 n^2 - 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:37Z  429/480  M  sum q^((3 n^2 + 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:38Z  430/480  M  sum q^((3 n^2 + 3 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:39Z  431/480  M  sum q^((3 n^2 + 5 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:39Z  432/480  M  sum q^((4 n^2 - 4 n)/2) / (-q^4;q^4)_n             triage P  accepts   cusp -            registered DEGENERATE   
+2026-12-07T13:02:39Z  433/480  M  sum q^((4 n^2 - 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:40Z  434/480  M  sum q^((4 n^2 + 0 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp PASS         registered PASS         phi(q^2), third order
+2026-12-07T13:02:40Z  435/480  M  sum q^((4 n^2 + 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:40Z  436/480  M  sum q^((4 n^2 + 4 n)/2) / (-q^4;q^4)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:41Z  437/480  M  sum q^((4 n^2 + 6 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:41Z  438/480  M  sum q^((4 n^2 + 8 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:42Z  439/480  M  sum q^((5 n^2 - 5 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:42Z  440/480  M  sum q^((5 n^2 - 3 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:43Z  441/480  M  sum q^((5 n^2 - 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:43Z  442/480  M  sum q^((5 n^2 + 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:44Z  443/480  M  sum q^((5 n^2 + 3 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:45Z  444/480  M  sum q^((5 n^2 + 5 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:45Z  445/480  M  sum q^((5 n^2 + 7 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:46Z  446/480  M  sum q^((5 n^2 + 9 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:46Z  447/480  M  sum q^((6 n^2 - 6 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:46Z  448/480  M  sum q^((6 n^2 - 4 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:47Z  449/480  M  sum q^((6 n^2 - 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:47Z  450/480  M  sum q^((6 n^2 + 0 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:48Z  451/480  M  sum q^((6 n^2 + 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:48Z  452/480  M  sum q^((6 n^2 + 4 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:49Z  453/480  M  sum q^((6 n^2 + 6 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:49Z  454/480  M  sum q^((6 n^2 + 8 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:49Z  455/480  M  sum q^((6 n^2 + 10 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:49Z  456/480  M  sum q^((6 n^2 + 12 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:50Z  457/480  M  sum q^((7 n^2 - 7 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:51Z  458/480  M  sum q^((7 n^2 - 5 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:51Z  459/480  M  sum q^((7 n^2 - 3 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:52Z  460/480  M  sum q^((7 n^2 - 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:52Z  461/480  M  sum q^((7 n^2 + 1 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:53Z  462/480  M  sum q^((7 n^2 + 3 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:53Z  463/480  M  sum q^((7 n^2 + 5 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:54Z  464/480  M  sum q^((7 n^2 + 7 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:54Z  465/480  M  sum q^((7 n^2 + 9 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:54Z  466/480  M  sum q^((7 n^2 + 11 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:55Z  467/480  M  sum q^((7 n^2 + 13 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:55Z  468/480  M  sum q^((8 n^2 - 8 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:55Z  469/480  M  sum q^((8 n^2 - 6 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:55Z  470/480  M  sum q^((8 n^2 - 4 n)/2) / (-q^4;q^4)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:55Z  471/480  M  sum q^((8 n^2 - 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:56Z  472/480  M  sum q^((8 n^2 + 0 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp PASS         registered PASS         f0(q^4), fifth order
+2026-12-07T13:02:56Z  473/480  M  sum q^((8 n^2 + 2 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:56Z  474/480  M  sum q^((8 n^2 + 4 n)/2) / (-q^4;q^4)_n             triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:56Z  475/480  M  sum q^((8 n^2 + 6 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:57Z  476/480  M  sum q^((8 n^2 + 8 n)/2) / (-q^4;q^4)_n             triage M  accepts   cusp PASS         registered PASS         f1(q^4), fifth order
+2026-12-07T13:02:57Z  477/480  M  sum q^((8 n^2 + 10 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:57Z  478/480  M  sum q^((8 n^2 + 12 n)/2) / (-q^4;q^4)_n            triage T0 rejects   cusp -            registered NOT TESTABLE 
+2026-12-07T13:02:57Z  479/480  M  sum q^((8 n^2 + 14 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp NOT TESTABLE registered NOT TESTABLE 
+2026-12-07T13:02:57Z  480/480  M  sum q^((8 n^2 + 16 n)/2) / (-q^4;q^4)_n            triage M  accepts   cusp FAIL         registered FAIL         
+2026-12-07T13:02:57Z  ----------------------------------------------------------------------------------------------------
+2026-12-07T13:02:57Z  FINAL COUNTS   (expressions 480; degenerate, excluded 4; scored 476; hold-out 30)
+2026-12-07T13:02:57Z  cusp verdicts recomputed here for the 265 triage-accepted expressions: 0 differ from the registered Task 1 verdicts
+2026-12-07T13:02:57Z  pipeline WITHOUT the cusp test (grammar -> triage):               accepted 265;  R = 29 of 30;  F = 236;  precision 0.109;  recall 0.967;  wall-clock 1.3 s
+2026-12-07T13:02:57Z  pipeline WITH the cusp test    (grammar -> triage -> cusp filter): accepted  29;  R = 29 of 30;  F =   0;  precision 1.000;  recall 0.967;  wall-clock 109.2 s  (triage 1.3 s + cusp filter 107.9 s)
+2026-12-07T13:02:57Z  ABLATION RESULT (Section 10): scored candidates outside the hold-out that the triage accepts and the cusp filter rejects: 113   (FAIL 101, RULED OUT 12)
+2026-12-07T13:02:57Z  beside it:  triage accepts, outside the hold-out, cusp filter abstains (NOT TESTABLE): 123;   triage accepts, outside the hold-out, cusp filter PASS: 0
+2026-12-07T13:02:57Z  beside it:  trivial number with no filter at all (scored candidates minus 30): 446
+2026-12-07T13:02:57Z  hold-out members that the triage itself rejects: 1  [(1, 3, 3, -3)]
+2026-12-07T13:02:57Z      arm P, d = 1:  scored 60;  triage accepts 6 (hold-out 4, others 2);  of the others: rejected by the cusp filter 2, NOT TESTABLE 0, PASS 0
+2026-12-07T13:02:57Z      arm P, d = 2:  scored 60;  triage accepts 13 (hold-out 5, others 8);  of the others: rejected by the cusp filter 8, NOT TESTABLE 0, PASS 0
+2026-12-07T13:02:57Z      arm P, d = 3:  scored 60;  triage accepts 5 (hold-out 3, others 2);  of the others: rejected by the cusp filter 2, NOT TESTABLE 0, PASS 0
+2026-12-07T13:02:57Z      arm P, d = 4:  scored 60;  triage accepts 21 (hold-out 7, others 14);  of the others: rejected by the cusp filter 14, NOT TESTABLE 0, PASS 0
+2026-12-07T13:02:57Z      arm M, d = 1:  scored 59;  triage accepts 57 (hold-out 2, others 55);  of the others: rejected by the cusp filter 32, NOT TESTABLE 23, PASS 0
+2026-12-07T13:02:57Z      arm M, d = 2:  scored 59;  triage accepts 58 (hold-out 3, others 55);  of the others: rejected by the cusp filter 15, NOT TESTABLE 40, PASS 0
+2026-12-07T13:02:57Z      arm M, d = 3:  scored 59;  triage accepts 50 (hold-out 2, others 48);  of the others: rejected by the cusp filter 30, NOT TESTABLE 18, PASS 0
+2026-12-07T13:02:57Z      arm M, d = 4:  scored 59;  triage accepts 55 (hold-out 3, others 52);  of the others: rejected by the cusp filter 10, NOT TESTABLE 42, PASS 0
+2026-12-07T13:02:57Z  triage classes over the scored expressions: P 20, T0 9, M 245, J 202
+2026-12-07T13:02:57Z  ----------------------------------------------------------------------------------------------------
+2026-12-07T13:02:57Z  SURVIVORS THAT THE FILTER DOES NOT REJECT: triage accepts, outside the hold-out, verdict NOT TESTABLE or PASS: 123
+2026-12-07T13:02:58Z    (-1, 1, 3, -3)  sum q^((3 n^2 - 3 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:02:58Z    (-1, 1, 3, 1)  sum q^((3 n^2 + 1 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:02:58Z    (-1, 1, 3, 3)  sum q^((3 n^2 + 3 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:02:59Z    (-1, 1, 3, 5)  sum q^((3 n^2 + 5 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:02:59Z    (-1, 1, 5, -5)  sum q^((5 n^2 - 5 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:02:59Z    (-1, 1, 5, -3)  sum q^((5 n^2 - 3 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:00Z    (-1, 1, 5, -1)  sum q^((5 n^2 - 1 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:00Z    (-1, 1, 5, 1)  sum q^((5 n^2 + 1 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:01Z    (-1, 1, 5, 3)  sum q^((5 n^2 + 3 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:01Z    (-1, 1, 5, 5)  sum q^((5 n^2 + 5 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:01Z    (-1, 1, 5, 7)  sum q^((5 n^2 + 7 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:02Z    (-1, 1, 5, 9)  sum q^((5 n^2 + 9 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:02Z    (-1, 1, 7, -7)  sum q^((7 n^2 - 7 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:03Z    (-1, 1, 7, -5)  sum q^((7 n^2 - 5 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:03Z    (-1, 1, 7, -3)  sum q^((7 n^2 - 3 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:03Z    (-1, 1, 7, -1)  sum q^((7 n^2 - 1 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:04Z    (-1, 1, 7, 1)  sum q^((7 n^2 + 1 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:04Z    (-1, 1, 7, 3)  sum q^((7 n^2 + 3 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:05Z    (-1, 1, 7, 5)  sum q^((7 n^2 + 5 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:05Z    (-1, 1, 7, 7)  sum q^((7 n^2 + 7 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:05Z    (-1, 1, 7, 9)  sum q^((7 n^2 + 9 n)/2) / (-q;q)_n               class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:06Z    (-1, 1, 7, 11)  sum q^((7 n^2 + 11 n)/2) / (-q;q)_n              class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:06Z    (-1, 1, 7, 13)  sum q^((7 n^2 + 13 n)/2) / (-q;q)_n              class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:07Z    (-1, 2, 1, -1)  sum q^((1 n^2 - 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:07Z    (-1, 2, 1, 1)  sum q^((1 n^2 + 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:08Z    (-1, 2, 3, -3)  sum q^((3 n^2 - 3 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:08Z    (-1, 2, 3, -1)  sum q^((3 n^2 - 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:09Z    (-1, 2, 3, 1)  sum q^((3 n^2 + 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:09Z    (-1, 2, 3, 3)  sum q^((3 n^2 + 3 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:09Z    (-1, 2, 3, 5)  sum q^((3 n^2 + 5 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:10Z    (-1, 2, 4, -2)  sum q^((4 n^2 - 2 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:10Z    (-1, 2, 4, 2)  sum q^((4 n^2 + 2 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:11Z    (-1, 2, 4, 6)  sum q^((4 n^2 + 6 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:11Z    (-1, 2, 5, -5)  sum q^((5 n^2 - 5 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:12Z    (-1, 2, 5, -3)  sum q^((5 n^2 - 3 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:12Z    (-1, 2, 5, -1)  sum q^((5 n^2 - 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:12Z    (-1, 2, 5, 1)  sum q^((5 n^2 + 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:13Z    (-1, 2, 5, 3)  sum q^((5 n^2 + 3 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:13Z    (-1, 2, 5, 5)  sum q^((5 n^2 + 5 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:14Z    (-1, 2, 5, 7)  sum q^((5 n^2 + 7 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:14Z    (-1, 2, 5, 9)  sum q^((5 n^2 + 9 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:14Z    (-1, 2, 6, -6)  sum q^((6 n^2 - 6 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:14Z    (-1, 2, 6, -2)  sum q^((6 n^2 - 2 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:15Z    (-1, 2, 6, 2)  sum q^((6 n^2 + 2 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:15Z    (-1, 2, 6, 6)  sum q^((6 n^2 + 6 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:15Z    (-1, 2, 6, 10)  sum q^((6 n^2 + 10 n)/2) / (-q^2;q^2)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:16Z    (-1, 2, 7, -7)  sum q^((7 n^2 - 7 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:16Z    (-1, 2, 7, -5)  sum q^((7 n^2 - 5 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:17Z    (-1, 2, 7, -3)  sum q^((7 n^2 - 3 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:17Z    (-1, 2, 7, -1)  sum q^((7 n^2 - 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:17Z    (-1, 2, 7, 1)  sum q^((7 n^2 + 1 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:18Z    (-1, 2, 7, 3)  sum q^((7 n^2 + 3 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:18Z    (-1, 2, 7, 5)  sum q^((7 n^2 + 5 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:18Z    (-1, 2, 7, 7)  sum q^((7 n^2 + 7 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:19Z    (-1, 2, 7, 9)  sum q^((7 n^2 + 9 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:20Z    (-1, 2, 7, 11)  sum q^((7 n^2 + 11 n)/2) / (-q^2;q^2)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:20Z    (-1, 2, 7, 13)  sum q^((7 n^2 + 13 n)/2) / (-q^2;q^2)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:21Z    (-1, 2, 8, -6)  sum q^((8 n^2 - 6 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:21Z    (-1, 2, 8, -2)  sum q^((8 n^2 - 2 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:21Z    (-1, 2, 8, 2)  sum q^((8 n^2 + 2 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:22Z    (-1, 2, 8, 6)  sum q^((8 n^2 + 6 n)/2) / (-q^2;q^2)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:22Z    (-1, 2, 8, 10)  sum q^((8 n^2 + 10 n)/2) / (-q^2;q^2)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:23Z    (-1, 2, 8, 14)  sum q^((8 n^2 + 14 n)/2) / (-q^2;q^2)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:23Z    (-1, 3, 1, 1)  sum q^((1 n^2 + 1 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:23Z    (-1, 3, 3, -1)  sum q^((3 n^2 - 1 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:24Z    (-1, 3, 3, 1)  sum q^((3 n^2 + 1 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:24Z    (-1, 3, 3, 5)  sum q^((3 n^2 + 5 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:24Z    (-1, 3, 5, -5)  sum q^((5 n^2 - 5 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:25Z    (-1, 3, 5, -3)  sum q^((5 n^2 - 3 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:25Z    (-1, 3, 5, -1)  sum q^((5 n^2 - 1 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:25Z    (-1, 3, 5, 5)  sum q^((5 n^2 + 5 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:26Z    (-1, 3, 5, 7)  sum q^((5 n^2 + 7 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:26Z    (-1, 3, 7, -7)  sum q^((7 n^2 - 7 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:26Z    (-1, 3, 7, -5)  sum q^((7 n^2 - 5 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:27Z    (-1, 3, 7, -3)  sum q^((7 n^2 - 3 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:27Z    (-1, 3, 7, -1)  sum q^((7 n^2 - 1 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:28Z    (-1, 3, 7, 1)  sum q^((7 n^2 + 1 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:28Z    (-1, 3, 7, 5)  sum q^((7 n^2 + 5 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:28Z    (-1, 3, 7, 7)  sum q^((7 n^2 + 7 n)/2) / (-q^3;q^3)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:29Z    (-1, 3, 7, 11)  sum q^((7 n^2 + 11 n)/2) / (-q^3;q^3)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:29Z    (-1, 3, 7, 13)  sum q^((7 n^2 + 13 n)/2) / (-q^3;q^3)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:29Z    (-1, 4, 1, -1)  sum q^((1 n^2 - 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:29Z    (-1, 4, 1, 1)  sum q^((1 n^2 + 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:30Z    (-1, 4, 2, -2)  sum q^((2 n^2 - 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:30Z    (-1, 4, 2, 2)  sum q^((2 n^2 + 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:31Z    (-1, 4, 3, -3)  sum q^((3 n^2 - 3 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:31Z    (-1, 4, 3, -1)  sum q^((3 n^2 - 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:32Z    (-1, 4, 3, 1)  sum q^((3 n^2 + 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:32Z    (-1, 4, 3, 3)  sum q^((3 n^2 + 3 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:33Z    (-1, 4, 3, 5)  sum q^((3 n^2 + 5 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:33Z    (-1, 4, 4, -2)  sum q^((4 n^2 - 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:34Z    (-1, 4, 4, 2)  sum q^((4 n^2 + 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:34Z    (-1, 4, 4, 6)  sum q^((4 n^2 + 6 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:35Z    (-1, 4, 5, -5)  sum q^((5 n^2 - 5 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:35Z    (-1, 4, 5, -3)  sum q^((5 n^2 - 3 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:36Z    (-1, 4, 5, -1)  sum q^((5 n^2 - 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:36Z    (-1, 4, 5, 1)  sum q^((5 n^2 + 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:37Z    (-1, 4, 5, 3)  sum q^((5 n^2 + 3 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:37Z    (-1, 4, 5, 5)  sum q^((5 n^2 + 5 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:37Z    (-1, 4, 5, 7)  sum q^((5 n^2 + 7 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:38Z    (-1, 4, 5, 9)  sum q^((5 n^2 + 9 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:38Z    (-1, 4, 6, -6)  sum q^((6 n^2 - 6 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:38Z    (-1, 4, 6, -2)  sum q^((6 n^2 - 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:39Z    (-1, 4, 6, 2)  sum q^((6 n^2 + 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:39Z    (-1, 4, 6, 6)  sum q^((6 n^2 + 6 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:39Z    (-1, 4, 6, 10)  sum q^((6 n^2 + 10 n)/2) / (-q^4;q^4)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:40Z    (-1, 4, 7, -7)  sum q^((7 n^2 - 7 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:40Z    (-1, 4, 7, -5)  sum q^((7 n^2 - 5 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:41Z    (-1, 4, 7, -3)  sum q^((7 n^2 - 3 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:41Z    (-1, 4, 7, -1)  sum q^((7 n^2 - 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:42Z    (-1, 4, 7, 1)  sum q^((7 n^2 + 1 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:42Z    (-1, 4, 7, 3)  sum q^((7 n^2 + 3 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:42Z    (-1, 4, 7, 5)  sum q^((7 n^2 + 5 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:43Z    (-1, 4, 7, 7)  sum q^((7 n^2 + 7 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:43Z    (-1, 4, 7, 9)  sum q^((7 n^2 + 9 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:44Z    (-1, 4, 7, 11)  sum q^((7 n^2 + 11 n)/2) / (-q^4;q^4)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:44Z    (-1, 4, 7, 13)  sum q^((7 n^2 + 13 n)/2) / (-q^4;q^4)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:45Z    (-1, 4, 8, -6)  sum q^((8 n^2 - 6 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:45Z    (-1, 4, 8, -2)  sum q^((8 n^2 - 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:45Z    (-1, 4, 8, 2)  sum q^((8 n^2 + 2 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:46Z    (-1, 4, 8, 6)  sum q^((8 n^2 + 6 n)/2) / (-q^4;q^4)_n           class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:46Z    (-1, 4, 8, 10)  sum q^((8 n^2 + 10 n)/2) / (-q^4;q^4)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:46Z    (-1, 4, 8, 14)  sum q^((8 n^2 + 14 n)/2) / (-q^4;q^4)_n          class M   not reduced;  Bailey inverse: no short alpha_n in 19 splittings -> no closed-form pair, no proof found
+2026-12-07T13:03:46Z  of these 123 survivors: reduced exactly to known members 0;  not reduced 123, of which with a short Bailey inverse 0
+2026-12-07T13:03:46Z  total wall-clock 158 s;  results written to ramanujan_second_family_ablation_results.txt

@@ -1,0 +1,481 @@
+# s d a b | series | hold-out | scored | cusp verdict (Task 1) | B1 class | B1 info | B1 accepts | B2 label | B2 accepts
+1 1 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q;q)_n | Nahm (A, B) = (1, -1/2) in base q^1 | yes | PASS | M | (1, 1.0, 23) | yes | product(period 2) | yes
+1 1 1 1 | sum q^((1 n^2 + 1 n)/2) / (q;q)_n | Nahm (A, B) = (1, 1/2) in base q^1 | yes | PASS | P | True | yes | product(period 2) | yes
+1 1 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q;q)_n | - | yes | FAIL | M | (1, 1.0, 49) | yes | not a product | no
+1 1 2 0 | sum q^((2 n^2 + 0 n)/2) / (q;q)_n | Nahm (A, B) = (2, 0) in base q^1 | yes | PASS | P | True | yes | product(period 5) | yes
+1 1 2 2 | sum q^((2 n^2 + 2 n)/2) / (q;q)_n | Nahm (A, B) = (2, 1) in base q^1 | yes | PASS | P | True | yes | product(period 5) | yes
+1 1 2 4 | sum q^((2 n^2 + 4 n)/2) / (q;q)_n | - | yes | FAIL | M | (1, 1.0, 48) | yes | not a product | no
+1 1 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 3 1 | sum q^((3 n^2 + 1 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 3 3 | sum q^((3 n^2 + 3 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 3 5 | sum q^((3 n^2 + 5 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 0 | sum q^((4 n^2 + 0 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 2 | sum q^((4 n^2 + 2 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 4 | sum q^((4 n^2 + 4 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 6 | sum q^((4 n^2 + 6 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 4 8 | sum q^((4 n^2 + 8 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 1 | sum q^((5 n^2 + 1 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 3 | sum q^((5 n^2 + 3 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 5 | sum q^((5 n^2 + 5 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 7 | sum q^((5 n^2 + 7 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 5 9 | sum q^((5 n^2 + 9 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 0 | sum q^((6 n^2 + 0 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 2 | sum q^((6 n^2 + 2 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 4 | sum q^((6 n^2 + 4 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 6 | sum q^((6 n^2 + 6 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 8 | sum q^((6 n^2 + 8 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 10 | sum q^((6 n^2 + 10 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 6 12 | sum q^((6 n^2 + 12 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 1 | sum q^((7 n^2 + 1 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 3 | sum q^((7 n^2 + 3 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 5 | sum q^((7 n^2 + 5 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 7 | sum q^((7 n^2 + 7 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 9 | sum q^((7 n^2 + 9 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 11 | sum q^((7 n^2 + 11 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 7 13 | sum q^((7 n^2 + 13 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 0 | sum q^((8 n^2 + 0 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 2 | sum q^((8 n^2 + 2 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 4 | sum q^((8 n^2 + 4 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 6 | sum q^((8 n^2 + 6 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 8 | sum q^((8 n^2 + 8 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 10 | sum q^((8 n^2 + 10 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 12 | sum q^((8 n^2 + 12 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 14 | sum q^((8 n^2 + 14 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 1 8 16 | sum q^((8 n^2 + 16 n)/2) / (q;q)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q^2;q^2)_n | - | yes | FAIL | J | None | no | not a product | no
+1 2 1 1 | sum q^((1 n^2 + 1 n)/2) / (q^2;q^2)_n | - | yes | FAIL | J | None | no | not a product | no
+1 2 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (1, -1/2) in base q^2 | yes | PASS | M | (1, 1.0, 28) | yes | product(period 4) | yes
+1 2 2 0 | sum q^((2 n^2 + 0 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (1, 0) in base q^2 | yes | PASS | P | True | yes | product(period 4) | yes
+1 2 2 2 | sum q^((2 n^2 + 2 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (1, 1/2) in base q^2 | yes | PASS | P | True | yes | product(period 4) | yes
+1 2 2 4 | sum q^((2 n^2 + 4 n)/2) / (q^2;q^2)_n | - | yes | FAIL | M | (1, 1.0, 401) | yes | not a product | no
+1 2 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 3 1 | sum q^((3 n^2 + 1 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 3 3 | sum q^((3 n^2 + 3 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 3 5 | sum q^((3 n^2 + 5 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q^2;q^2)_n | - | yes | FAIL | M | (1, 1.0, 56) | yes | not a product | no
+1 2 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q^2;q^2)_n | - | yes | FAIL | J | None | no | not a product | no
+1 2 4 0 | sum q^((4 n^2 + 0 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (2, 0) in base q^2 | yes | PASS | P | True | yes | product(period 10) | yes
+1 2 4 2 | sum q^((4 n^2 + 2 n)/2) / (q^2;q^2)_n | - | yes | FAIL | J | None | no | not a product | no
+1 2 4 4 | sum q^((4 n^2 + 4 n)/2) / (q^2;q^2)_n | Nahm (A, B) = (2, 1) in base q^2 | yes | PASS | P | True | yes | product(period 10) | yes
+1 2 4 6 | sum q^((4 n^2 + 6 n)/2) / (q^2;q^2)_n | - | yes | FAIL | J | None | no | not a product | no
+1 2 4 8 | sum q^((4 n^2 + 8 n)/2) / (q^2;q^2)_n | - | yes | FAIL | M | (1, 1.0, 54) | yes | not a product | no
+1 2 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 1 | sum q^((5 n^2 + 1 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 3 | sum q^((5 n^2 + 3 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 5 | sum q^((5 n^2 + 5 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 7 | sum q^((5 n^2 + 7 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 5 9 | sum q^((5 n^2 + 9 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | M | (4, 1.5, 145) | yes | not a product | no
+1 2 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | M | (4, 1.6666666666666667, 132) | yes | not a product | no
+1 2 6 0 | sum q^((6 n^2 + 0 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 6 2 | sum q^((6 n^2 + 2 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | M | (2, 2.0, 154) | yes | not a product | no
+1 2 6 4 | sum q^((6 n^2 + 4 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 6 6 | sum q^((6 n^2 + 6 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | M | (4, 2.0, 153) | yes | not a product | no
+1 2 6 8 | sum q^((6 n^2 + 8 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 6 10 | sum q^((6 n^2 + 10 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | M | (2, 2.1666666666666665, 164) | yes | not a product | no
+1 2 6 12 | sum q^((6 n^2 + 12 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 1 | sum q^((7 n^2 + 1 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 3 | sum q^((7 n^2 + 3 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 5 | sum q^((7 n^2 + 5 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 7 | sum q^((7 n^2 + 7 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 9 | sum q^((7 n^2 + 9 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 11 | sum q^((7 n^2 + 11 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 7 13 | sum q^((7 n^2 + 13 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 0 | sum q^((8 n^2 + 0 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 2 | sum q^((8 n^2 + 2 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 4 | sum q^((8 n^2 + 4 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 6 | sum q^((8 n^2 + 6 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 8 | sum q^((8 n^2 + 8 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 10 | sum q^((8 n^2 + 10 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 12 | sum q^((8 n^2 + 12 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 14 | sum q^((8 n^2 + 14 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 2 8 16 | sum q^((8 n^2 + 16 n)/2) / (q^2;q^2)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 1 1 | sum q^((1 n^2 + 1 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 2 0 | sum q^((2 n^2 + 0 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 2 2 | sum q^((2 n^2 + 2 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 2 4 | sum q^((2 n^2 + 4 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (1, -1/2) in base q^3 | yes | PASS | J | None | no | product(period 6) | yes
+1 3 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q^3;q^3)_n | - | yes | FAIL | P | False | yes | product(period 6) | yes
+1 3 3 1 | sum q^((3 n^2 + 1 n)/2) / (q^3;q^3)_n | - | yes | FAIL | P | False | yes | product(period 6) | yes
+1 3 3 3 | sum q^((3 n^2 + 3 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (1, 1/2) in base q^3 | yes | PASS | P | True | yes | product(period 6) | yes
+1 3 3 5 | sum q^((3 n^2 + 5 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 4 0 | sum q^((4 n^2 + 0 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 4 2 | sum q^((4 n^2 + 2 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 4 4 | sum q^((4 n^2 + 4 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 4 6 | sum q^((4 n^2 + 6 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 4 8 | sum q^((4 n^2 + 8 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 1 | sum q^((5 n^2 + 1 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 3 | sum q^((5 n^2 + 3 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 5 | sum q^((5 n^2 + 5 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 7 | sum q^((5 n^2 + 7 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 5 9 | sum q^((5 n^2 + 9 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 0 | sum q^((6 n^2 + 0 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (2, 0) in base q^3 | yes | PASS | P | True | yes | product(period 15) | yes
+1 3 6 2 | sum q^((6 n^2 + 2 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 4 | sum q^((6 n^2 + 4 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 6 | sum q^((6 n^2 + 6 n)/2) / (q^3;q^3)_n | Nahm (A, B) = (2, 1) in base q^3 | yes | PASS | P | True | yes | product(period 15) | yes
+1 3 6 8 | sum q^((6 n^2 + 8 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 10 | sum q^((6 n^2 + 10 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 6 12 | sum q^((6 n^2 + 12 n)/2) / (q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+1 3 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 1 | sum q^((7 n^2 + 1 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 3 | sum q^((7 n^2 + 3 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 5 | sum q^((7 n^2 + 5 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 7 | sum q^((7 n^2 + 7 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 9 | sum q^((7 n^2 + 9 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 11 | sum q^((7 n^2 + 11 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 7 13 | sum q^((7 n^2 + 13 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 0 | sum q^((8 n^2 + 0 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 2 | sum q^((8 n^2 + 2 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 4 | sum q^((8 n^2 + 4 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 6 | sum q^((8 n^2 + 6 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 8 | sum q^((8 n^2 + 8 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 10 | sum q^((8 n^2 + 10 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 12 | sum q^((8 n^2 + 12 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 14 | sum q^((8 n^2 + 14 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 3 8 16 | sum q^((8 n^2 + 16 n)/2) / (q^3;q^3)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 1 -1 | sum q^((1 n^2 - 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 1 1 | sum q^((1 n^2 + 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 2 -2 | sum q^((2 n^2 - 2 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 2 0 | sum q^((2 n^2 + 0 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1/2, 0) in base q^4 | yes | PASS | P | True | yes | product(period 20) | yes
+1 4 2 2 | sum q^((2 n^2 + 2 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 2 4 | sum q^((2 n^2 + 4 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1/2, 1/2) in base q^4 | yes | PASS | P | True | yes | product(period 20) | yes
+1 4 3 -3 | sum q^((3 n^2 - 3 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 3 -1 | sum q^((3 n^2 - 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 3 1 | sum q^((3 n^2 + 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 3 3 | sum q^((3 n^2 + 3 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 3 5 | sum q^((3 n^2 + 5 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 4 -4 | sum q^((4 n^2 - 4 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1, -1/2) in base q^4 | yes | PASS | M | (2, 1.0, 20) | yes | product(period 8) | yes
+1 4 4 -2 | sum q^((4 n^2 - 2 n)/2) / (q^4;q^4)_n | - | yes | FAIL | P | False | yes | product(period 8) | yes
+1 4 4 0 | sum q^((4 n^2 + 0 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1, 0) in base q^4 | yes | PASS | P | True | yes | product(period 8) | yes
+1 4 4 2 | sum q^((4 n^2 + 2 n)/2) / (q^4;q^4)_n | - | yes | FAIL | P | False | yes | product(period 8) | yes
+1 4 4 4 | sum q^((4 n^2 + 4 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (1, 1/2) in base q^4 | yes | PASS | P | True | yes | product(period 8) | yes
+1 4 4 6 | sum q^((4 n^2 + 6 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 4 8 | sum q^((4 n^2 + 8 n)/2) / (q^4;q^4)_n | - | yes | FAIL | M | (2, 1.0, 201) | yes | not a product | no
+1 4 5 -5 | sum q^((5 n^2 - 5 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 -3 | sum q^((5 n^2 - 3 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 -1 | sum q^((5 n^2 - 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 1 | sum q^((5 n^2 + 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 3 | sum q^((5 n^2 + 3 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 5 | sum q^((5 n^2 + 5 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 7 | sum q^((5 n^2 + 7 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 5 9 | sum q^((5 n^2 + 9 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 6 -6 | sum q^((6 n^2 - 6 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 6 -4 | sum q^((6 n^2 - 4 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (4, 2.6, 169) | yes | not a product | no
+1 4 6 -2 | sum q^((6 n^2 - 2 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 6 0 | sum q^((6 n^2 + 0 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (4, 2.6, 175) | yes | not a product | no
+1 4 6 2 | sum q^((6 n^2 + 2 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 6 4 | sum q^((6 n^2 + 4 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (4, 2.6666666666666665, 178) | yes | not a product | no
+1 4 6 6 | sum q^((6 n^2 + 6 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 6 8 | sum q^((6 n^2 + 8 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (2, 2.4444444444444446, 351) | yes | not a product | no
+1 4 6 10 | sum q^((6 n^2 + 10 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 6 12 | sum q^((6 n^2 + 12 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (4, 3.0, 179) | yes | not a product | no
+1 4 7 -7 | sum q^((7 n^2 - 7 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 -5 | sum q^((7 n^2 - 5 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 -3 | sum q^((7 n^2 - 3 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 -1 | sum q^((7 n^2 - 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 1 | sum q^((7 n^2 + 1 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 3 | sum q^((7 n^2 + 3 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 5 | sum q^((7 n^2 + 5 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 7 | sum q^((7 n^2 + 7 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 9 | sum q^((7 n^2 + 9 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | J | None | no | not a product | no
+1 4 7 11 | sum q^((7 n^2 + 11 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (4, 3.1666666666666665, 298) | yes | not a product | no
+1 4 7 13 | sum q^((7 n^2 + 13 n)/2) / (q^4;q^4)_n | - | yes | RULED OUT | M | (4, 3.0, 278) | yes | not a product | no
+1 4 8 -8 | sum q^((8 n^2 - 8 n)/2) / (q^4;q^4)_n | - | yes | FAIL | M | (2, 1.0, 39) | yes | not a product | no
+1 4 8 -6 | sum q^((8 n^2 - 6 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 -4 | sum q^((8 n^2 - 4 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 -2 | sum q^((8 n^2 - 2 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 0 | sum q^((8 n^2 + 0 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (2, 0) in base q^4 | yes | PASS | P | True | yes | product(period 20) | yes
+1 4 8 2 | sum q^((8 n^2 + 2 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 4 | sum q^((8 n^2 + 4 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 6 | sum q^((8 n^2 + 6 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 8 | sum q^((8 n^2 + 8 n)/2) / (q^4;q^4)_n | Nahm (A, B) = (2, 1) in base q^4 | yes | PASS | P | True | yes | product(period 20) | yes
+1 4 8 10 | sum q^((8 n^2 + 10 n)/2) / (q^4;q^4)_n | - | yes | FAIL | M | (4, 3.2, 322) | yes | not a product | no
+1 4 8 12 | sum q^((8 n^2 + 12 n)/2) / (q^4;q^4)_n | - | yes | FAIL | J | None | no | not a product | no
+1 4 8 14 | sum q^((8 n^2 + 14 n)/2) / (q^4;q^4)_n | - | yes | FAIL | M | (4, 3.2, 321) | yes | not a product | no
+1 4 8 16 | sum q^((8 n^2 + 16 n)/2) / (q^4;q^4)_n | - | yes | FAIL | M | (2, 1.0, 37) | yes | not a product | no
+-1 1 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q;q)_n | - | no (degenerate) | DEGENERATE | P | True | no | product(period 1) | no
+-1 1 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 1 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.0, 183) | yes | not a product | no
+-1 1 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q;q)_n | f0(q^1), fifth order | yes | PASS | M | (1, 1.0, 161) | yes | not a product | no
+-1 1 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q;q)_n | f1(q^1), fifth order | yes | PASS | M | (2, 1.25, 110) | yes | not a product | no
+-1 1 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.0, 167) | yes | not a product | no
+-1 1 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.769230769230769, 373) | yes | not a product | no
+-1 1 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | J | None | no | not a product | no
+-1 1 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 3.076923076923077, 368) | yes | not a product | no
+-1 1 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 3.142857142857143, 385) | yes | not a product | no
+-1 1 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.9, 368) | yes | not a product | no
+-1 1 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.6666666666666667, 342) | yes | not a product | no
+-1 1 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.125, 362) | yes | not a product | no
+-1 1 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.5, 325) | yes | not a product | no
+-1 1 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (4, 2.111111111111111, 357) | yes | not a product | no
+-1 1 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.75, 335) | yes | not a product | no
+-1 1 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.0, 353) | yes | not a product | no
+-1 1 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.75, 345) | yes | not a product | no
+-1 1 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.111111111111111, 352) | yes | not a product | no
+-1 1 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.727272727272727, 374) | yes | not a product | no
+-1 1 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 362) | yes | not a product | no
+-1 1 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.272727272727273, 367) | yes | not a product | no
+-1 1 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 1.8, 351) | yes | not a product | no
+-1 1 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 365) | yes | not a product | no
+-1 1 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (1, 2.75, 382) | yes | not a product | no
+-1 1 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 358) | yes | not a product | no
+-1 1 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.6, 363) | yes | not a product | no
+-1 1 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.25, 371) | yes | not a product | no
+-1 1 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.25, 341) | yes | not a product | no
+-1 1 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.0, 367) | yes | not a product | no
+-1 1 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (4, 2.0, 341) | yes | not a product | no
+-1 1 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (4, 2.4545454545454546, 370) | yes | not a product | no
+-1 1 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.1666666666666665, 342) | yes | not a product | no
+-1 1 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.2222222222222223, 369) | yes | not a product | no
+-1 1 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.875, 334) | yes | not a product | no
+-1 1 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.0, 354) | yes | not a product | no
+-1 1 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 1.7777777777777777, 349) | yes | not a product | no
+-1 1 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.111111111111111, 363) | yes | not a product | no
+-1 1 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 1.8571428571428572, 340) | yes | not a product | no
+-1 1 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 1.3333333333333333, 362) | yes | not a product | no
+-1 1 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (1, 2.125, 370) | yes | not a product | no
+-1 1 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 1.6666666666666667, 339) | yes | not a product | no
+-1 1 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 346) | yes | not a product | no
+-1 1 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 1.75, 337) | yes | not a product | no
+-1 1 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (4, 2.125, 352) | yes | not a product | no
+-1 1 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.3333333333333335, 317) | yes | not a product | no
+-1 1 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q;q)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 340) | yes | not a product | no
+-1 1 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.3333333333333335, 336) | yes | not a product | no
+-1 1 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.375, 373) | yes | not a product | no
+-1 1 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.4, 333) | yes | not a product | no
+-1 1 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.375, 364) | yes | not a product | no
+-1 1 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.8571428571428572, 333) | yes | not a product | no
+-1 1 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.3333333333333335, 347) | yes | not a product | no
+-1 1 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.0, 340) | yes | not a product | no
+-1 1 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q;q)_n | - | yes | FAIL | M | (1, 2.2941176470588234, 383) | yes | not a product | no
+-1 1 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 1.75, 324) | yes | not a product | no
+-1 1 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.4285714285714284, 356) | yes | not a product | no
+-1 1 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q;q)_n | - | yes | FAIL | M | (1, 2.0, 366) | yes | not a product | no
+-1 1 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.0, 355) | yes | not a product | no
+-1 1 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q;q)_n | - | yes | FAIL | M | (2, 2.0, 318) | yes | not a product | no
+-1 2 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.4444444444444446, 355) | yes | not a product | no
+-1 2 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.6666666666666665, 358) | yes | not a product | no
+-1 2 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | no (degenerate) | DEGENERATE | P | True | no | product(period 1) | no
+-1 2 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q^2;q^2)_n | phi(q), third order | yes | PASS | M | (1, 1.2222222222222223, 261) | yes | not a product | no
+-1 2 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 2 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (4, 1.25, 312) | yes | not a product | no
+-1 2 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 352) | yes | not a product | no
+-1 2 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.142857142857143, 345) | yes | not a product | no
+-1 2 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (2, 2.142857142857143, 370) | yes | not a product | no
+-1 2 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.4, 318) | yes | not a product | no
+-1 2 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.4, 315) | yes | not a product | no
+-1 2 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (1, 1.0, 286) | yes | not a product | no
+-1 2 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 364) | yes | not a product | no
+-1 2 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q^2;q^2)_n | f0(q^2), fifth order | yes | PASS | M | (1, 1.0, 203) | yes | not a product | no
+-1 2 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.125, 348) | yes | not a product | no
+-1 2 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q^2;q^2)_n | f1(q^2), fifth order | yes | PASS | M | (2, 1.0, 85) | yes | not a product | no
+-1 2 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 339) | yes | not a product | no
+-1 2 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (1, 1.1666666666666667, 253) | yes | not a product | no
+-1 2 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 316) | yes | not a product | no
+-1 2 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 297) | yes | not a product | no
+-1 2 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 297) | yes | not a product | no
+-1 2 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (2, 1.6666666666666667, 348) | yes | not a product | no
+-1 2 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 317) | yes | not a product | no
+-1 2 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (2, 2.25, 339) | yes | not a product | no
+-1 2 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 319) | yes | not a product | no
+-1 2 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6, 306) | yes | not a product | no
+-1 2 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.625, 177) | yes | not a product | no
+-1 2 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (2, 1.3333333333333333, 310) | yes | not a product | no
+-1 2 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.8888888888888888, 183) | yes | not a product | no
+-1 2 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (1, 1.4, 346) | yes | not a product | no
+-1 2 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 177) | yes | not a product | no
+-1 2 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (4, 1.25, 276) | yes | not a product | no
+-1 2 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.8, 187) | yes | not a product | no
+-1 2 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (2, 1.4, 309) | yes | not a product | no
+-1 2 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 172) | yes | not a product | no
+-1 2 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (4, 1.25, 261) | yes | not a product | no
+-1 2 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 352) | yes | not a product | no
+-1 2 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.8, 307) | yes | not a product | no
+-1 2 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.8, 320) | yes | not a product | no
+-1 2 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 322) | yes | not a product | no
+-1 2 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (2, 1.625, 354) | yes | not a product | no
+-1 2 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 303) | yes | not a product | no
+-1 2 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 286) | yes | not a product | no
+-1 2 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 293) | yes | not a product | no
+-1 2 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (2, 1.375, 331) | yes | not a product | no
+-1 2 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6, 293) | yes | not a product | no
+-1 2 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.25, 301) | yes | not a product | no
+-1 2 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (2, 1.1666666666666667, 167) | yes | not a product | no
+-1 2 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 324) | yes | not a product | no
+-1 2 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (2, 1.4285714285714286, 182) | yes | not a product | no
+-1 2 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 314) | yes | not a product | no
+-1 2 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (4, 1.5, 149) | yes | not a product | no
+-1 2 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 310) | yes | not a product | no
+-1 2 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (4, 1.2, 169) | yes | not a product | no
+-1 2 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 309) | yes | not a product | no
+-1 2 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (1, 1.6666666666666667, 346) | yes | not a product | no
+-1 2 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 304) | yes | not a product | no
+-1 2 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (4, 1.5, 163) | yes | not a product | no
+-1 2 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q^2;q^2)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 302) | yes | not a product | no
+-1 2 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q^2;q^2)_n | - | yes | FAIL | M | (1, 1.4285714285714286, 328) | yes | not a product | no
+-1 3 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | J | None | no | not a product | no
+-1 3 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (4, 3.1666666666666665, 379) | yes | not a product | no
+-1 3 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.8, 346) | yes | not a product | no
+-1 3 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.8181818181818181, 352) | yes | not a product | no
+-1 3 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.375, 338) | yes | not a product | no
+-1 3 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 3.1, 363) | yes | not a product | no
+-1 3 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q^3;q^3)_n | - | no (degenerate) | DEGENERATE | P | True | no | product(period 1) | no
+-1 3 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 3.0, 363) | yes | not a product | no
+-1 3 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 2.142857142857143, 371) | yes | not a product | no
+-1 3 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 3 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 2.3636363636363638, 365) | yes | not a product | no
+-1 3 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.3, 361) | yes | not a product | no
+-1 3 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 3.076923076923077, 372) | yes | not a product | no
+-1 3 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (4, 3.0, 373) | yes | not a product | no
+-1 3 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.0, 366) | yes | not a product | no
+-1 3 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.875, 350) | yes | not a product | no
+-1 3 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+-1 3 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.2222222222222223, 335) | yes | not a product | no
+-1 3 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.9, 352) | yes | not a product | no
+-1 3 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 2.375, 368) | yes | not a product | no
+-1 3 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.5, 344) | yes | not a product | no
+-1 3 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 3 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 3 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.5555555555555556, 353) | yes | not a product | no
+-1 3 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.5714285714285714, 342) | yes | not a product | no
+-1 3 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | J | None | no | not a product | no
+-1 3 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.0, 291) | yes | not a product | no
+-1 3 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.3636363636363638, 375) | yes | not a product | no
+-1 3 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.2, 346) | yes | not a product | no
+-1 3 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q^3;q^3)_n | f0(q^3), fifth order | yes | PASS | M | (2, 1.3333333333333333, 232) | yes | not a product | no
+-1 3 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.8, 352) | yes | not a product | no
+-1 3 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.3, 368) | yes | not a product | no
+-1 3 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q^3;q^3)_n | f1(q^3), fifth order | yes | PASS | M | (2, 1.3333333333333333, 227) | yes | not a product | no
+-1 3 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.5, 358) | yes | not a product | no
+-1 3 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.5, 342) | yes | not a product | no
+-1 3 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.0, 265) | yes | not a product | no
+-1 3 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.7142857142857142, 343) | yes | not a product | no
+-1 3 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (4, 2.3333333333333335, 367) | yes | not a product | no
+-1 3 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 334) | yes | not a product | no
+-1 3 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 2.4285714285714284, 340) | yes | not a product | no
+-1 3 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.75, 350) | yes | not a product | no
+-1 3 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | J | None | no | not a product | no
+-1 3 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.6666666666666667, 336) | yes | not a product | no
+-1 3 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (1, 2.5, 370) | yes | not a product | no
+-1 3 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | J | None | no | not a product | no
+-1 3 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 345) | yes | not a product | no
+-1 3 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q^3;q^3)_n | - | yes | NOT TESTABLE | M | (2, 1.75, 325) | yes | not a product | no
+-1 3 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.0, 329) | yes | not a product | no
+-1 3 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.625, 342) | yes | not a product | no
+-1 3 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.4285714285714284, 322) | yes | not a product | no
+-1 3 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.0, 352) | yes | not a product | no
+-1 3 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (4, 1.75, 362) | yes | not a product | no
+-1 3 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.4285714285714284, 347) | yes | not a product | no
+-1 3 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.0, 336) | yes | not a product | no
+-1 3 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 2.0, 346) | yes | not a product | no
+-1 3 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | J | None | no | not a product | no
+-1 3 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 3.0, 328) | yes | not a product | no
+-1 3 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.1666666666666667, 322) | yes | not a product | no
+-1 3 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.75, 338) | yes | not a product | no
+-1 3 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q^3;q^3)_n | - | yes | FAIL | M | (2, 1.75, 311) | yes | not a product | no
+-1 4 1 -1 | sum q^((1 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.5, 361) | yes | not a product | no
+-1 4 1 1 | sum q^((1 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.3, 351) | yes | not a product | no
+-1 4 2 -2 | sum q^((2 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.6, 188) | yes | not a product | no
+-1 4 2 0 | sum q^((2 n^2 + 0 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (4, 1.5714285714285714, 169) | yes | not a product | no
+-1 4 2 2 | sum q^((2 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.076923076923077, 185) | yes | not a product | no
+-1 4 2 4 | sum q^((2 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (4, 2.142857142857143, 169) | yes | not a product | no
+-1 4 3 -3 | sum q^((3 n^2 - 3 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 341) | yes | not a product | no
+-1 4 3 -1 | sum q^((3 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 316) | yes | not a product | no
+-1 4 3 1 | sum q^((3 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 326) | yes | not a product | no
+-1 4 3 3 | sum q^((3 n^2 + 3 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.8571428571428572, 329) | yes | not a product | no
+-1 4 3 5 | sum q^((3 n^2 + 5 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 333) | yes | not a product | no
+-1 4 4 -4 | sum q^((4 n^2 - 4 n)/2) / (-q^4;q^4)_n | - | no (degenerate) | DEGENERATE | P | True | no | product(period 1) | no
+-1 4 4 -2 | sum q^((4 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 349) | yes | not a product | no
+-1 4 4 0 | sum q^((4 n^2 + 0 n)/2) / (-q^4;q^4)_n | phi(q^2), third order | yes | PASS | M | (4, 1.25, 112) | yes | not a product | no
+-1 4 4 2 | sum q^((4 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.142857142857143, 348) | yes | not a product | no
+-1 4 4 4 | sum q^((4 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 4 4 6 | sum q^((4 n^2 + 6 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 327) | yes | not a product | no
+-1 4 4 8 | sum q^((4 n^2 + 8 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (2, 1.25, 201) | yes | not a product | no
+-1 4 5 -5 | sum q^((5 n^2 - 5 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.2857142857142858, 335) | yes | not a product | no
+-1 4 5 -3 | sum q^((5 n^2 - 3 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 322) | yes | not a product | no
+-1 4 5 -1 | sum q^((5 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (2, 2.0, 370) | yes | not a product | no
+-1 4 5 1 | sum q^((5 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.2, 316) | yes | not a product | no
+-1 4 5 3 | sum q^((5 n^2 + 3 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 320) | yes | not a product | no
+-1 4 5 5 | sum q^((5 n^2 + 5 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 302) | yes | not a product | no
+-1 4 5 7 | sum q^((5 n^2 + 7 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (2, 1.7, 350) | yes | not a product | no
+-1 4 5 9 | sum q^((5 n^2 + 9 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 301) | yes | not a product | no
+-1 4 6 -6 | sum q^((6 n^2 - 6 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.8, 183) | yes | not a product | no
+-1 4 6 -4 | sum q^((6 n^2 - 4 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (4, 1.8571428571428572, 181) | yes | not a product | no
+-1 4 6 -2 | sum q^((6 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.8888888888888888, 176) | yes | not a product | no
+-1 4 6 0 | sum q^((6 n^2 + 0 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (2, 1.5, 325) | yes | not a product | no
+-1 4 6 2 | sum q^((6 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 174) | yes | not a product | no
+-1 4 6 4 | sum q^((6 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (2, 1.625, 345) | yes | not a product | no
+-1 4 6 6 | sum q^((6 n^2 + 6 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 167) | yes | not a product | no
+-1 4 6 8 | sum q^((6 n^2 + 8 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (2, 1.7142857142857142, 337) | yes | not a product | no
+-1 4 6 10 | sum q^((6 n^2 + 10 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 173) | yes | not a product | no
+-1 4 6 12 | sum q^((6 n^2 + 12 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (4, 1.5, 170) | yes | not a product | no
+-1 4 7 -7 | sum q^((7 n^2 - 7 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 319) | yes | not a product | no
+-1 4 7 -5 | sum q^((7 n^2 - 5 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 312) | yes | not a product | no
+-1 4 7 -3 | sum q^((7 n^2 - 3 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.8333333333333333, 298) | yes | not a product | no
+-1 4 7 -1 | sum q^((7 n^2 - 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 309) | yes | not a product | no
+-1 4 7 1 | sum q^((7 n^2 + 1 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 307) | yes | not a product | no
+-1 4 7 3 | sum q^((7 n^2 + 3 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.0, 293) | yes | not a product | no
+-1 4 7 5 | sum q^((7 n^2 + 5 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 294) | yes | not a product | no
+-1 4 7 7 | sum q^((7 n^2 + 7 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6, 283) | yes | not a product | no
+-1 4 7 9 | sum q^((7 n^2 + 9 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.25, 303) | yes | not a product | no
+-1 4 7 11 | sum q^((7 n^2 + 11 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.25, 291) | yes | not a product | no
+-1 4 7 13 | sum q^((7 n^2 + 13 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 2.25, 267) | yes | not a product | no
+-1 4 8 -8 | sum q^((8 n^2 - 8 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (2, 1.4, 149) | yes | not a product | no
+-1 4 8 -6 | sum q^((8 n^2 - 6 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.5, 312) | yes | not a product | no
+-1 4 8 -4 | sum q^((8 n^2 - 4 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 4 8 -2 | sum q^((8 n^2 - 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6666666666666667, 312) | yes | not a product | no
+-1 4 8 0 | sum q^((8 n^2 + 0 n)/2) / (-q^4;q^4)_n | f0(q^4), fifth order | yes | PASS | M | (2, 1.2, 109) | yes | not a product | no
+-1 4 8 2 | sum q^((8 n^2 + 2 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.6, 305) | yes | not a product | no
+-1 4 8 4 | sum q^((8 n^2 + 4 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 4 8 6 | sum q^((8 n^2 + 6 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 296) | yes | not a product | no
+-1 4 8 8 | sum q^((8 n^2 + 8 n)/2) / (-q^4;q^4)_n | f1(q^4), fifth order | yes | PASS | M | (4, 1.25, 48) | yes | not a product | no
+-1 4 8 10 | sum q^((8 n^2 + 10 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.4, 285) | yes | not a product | no
+-1 4 8 12 | sum q^((8 n^2 + 12 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | T0 | None | no | not a product | no
+-1 4 8 14 | sum q^((8 n^2 + 14 n)/2) / (-q^4;q^4)_n | - | yes | NOT TESTABLE | M | (4, 1.75, 284) | yes | not a product | no
+-1 4 8 16 | sum q^((8 n^2 + 16 n)/2) / (-q^4;q^4)_n | - | yes | FAIL | M | (4, 1.0, 67) | yes | not a product | no

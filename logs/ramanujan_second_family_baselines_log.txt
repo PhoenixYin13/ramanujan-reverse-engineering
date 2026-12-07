@@ -1,0 +1,94 @@
+2026-12-07T13:00:41Z  ====================================================================================================
+2026-12-07T13:00:41Z  START  Task 2 baselines  python 3.13.18  pid 285
+2026-12-07T13:00:41Z  sha256 25c07664ec5657519a8e5b3fd84ade4c1825bcac37298656d1d9ef58fc886ced  PRE_REG_TASK2.md
+2026-12-07T13:00:41Z  sha256 dfc2bf8f310a254fa61141fe35b28649b76594d30cee084c009a790b3574061d  ramanujan_second_family_baselines.py
+2026-12-07T13:00:41Z  sha256 85c763f4031e64ab9e470fa86232819d6cdf80abf10a4e88765ebdfc908c8285  ramanujan_second_family.py
+2026-12-07T13:00:41Z  sha256 59e25c48e651f984c66ee914f01e245a8278bd0347b0af66f00265f7755754cf  ramanujan_hypotheses.py
+2026-12-07T13:00:41Z  sha256 9a48b9fe0d4ddeae3d5fc43fcd215a2b073d29d8d6846a0c41ddf64d96271181  ramanujan_second_family_results.txt
+2026-12-07T13:00:41Z  parameters: 480 expressions of the Task 1 grammar; hold-out 30; time limit 111 s per method; B1 = stage1 (N = 400), classes P and M; B2 = product_form (period <= 150, q^400) on U / U[0]
+2026-12-07T13:00:41Z  B1: stage-1 triage
+2026-12-07T13:00:43Z  B1 done: 480 evaluated in 1.6 s
+2026-12-07T13:00:43Z  B2: exact periodic-product recognition
+2026-12-07T13:00:46Z  B2 done: 480 evaluated in 2.6 s
+2026-12-07T13:00:46Z  ----------------------------------------------------------------------------------------------------
+2026-12-07T13:00:46Z  FINAL COUNTS   (expressions 480; degenerate, excluded 4; scored 476; hold-out 30)
+2026-12-07T13:00:46Z  CUSP FILTER (registered Task 1 run):  accepted 30;  R = 30 of 30;  F = 0;  precision 1.000;  recall 1.000;  wall-clock 111.0 s  [from the Task 1 log]
+2026-12-07T13:00:46Z      arm P, d = 1:  scored 60;  accepted 4;  hold-out 4, of which accepted 4;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm P, d = 2:  scored 60;  accepted 5;  hold-out 5, of which accepted 5;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm P, d = 3:  scored 60;  accepted 4;  hold-out 4, of which accepted 4;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm P, d = 4:  scored 60;  accepted 7;  hold-out 7, of which accepted 7;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 1:  scored 59;  accepted 2;  hold-out 2, of which accepted 2;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 2:  scored 59;  accepted 3;  hold-out 3, of which accepted 3;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 3:  scored 59;  accepted 2;  hold-out 2, of which accepted 2;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 4:  scored 59;  accepted 3;  hold-out 3, of which accepted 3;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      hold-out members NOT accepted (0): none
+2026-12-07T13:00:46Z      accepted outside the hold-out (0):
+2026-12-07T13:00:46Z      accepted hold-out members (30):
+2026-12-07T13:00:46Z          (+; q^1): (1,-1) (1,1) (2,0) (2,2)
+2026-12-07T13:00:46Z          (+; q^2): (2,-2) (2,0) (2,2) (4,0) (4,4)
+2026-12-07T13:00:46Z          (+; q^3): (3,-3) (3,3) (6,0) (6,6)
+2026-12-07T13:00:46Z          (+; q^4): (2,0) (2,4) (4,-4) (4,0) (4,4) (8,0) (8,8)
+2026-12-07T13:00:46Z          (-; q^1): (2,0) (2,2)
+2026-12-07T13:00:46Z          (-; q^2): (2,0) (4,0) (4,4)
+2026-12-07T13:00:46Z          (-; q^3): (6,0) (6,6)
+2026-12-07T13:00:46Z          (-; q^4): (4,0) (8,0) (8,8)
+2026-12-07T13:00:46Z  B1 (stage-1 triage, classes P and M):  accepted 265;  R = 29 of 30;  F = 236;  precision 0.109;  recall 0.967;  wall-clock 1.6 s
+2026-12-07T13:00:46Z      arm P, d = 1:  scored 60;  accepted 6;  hold-out 4, of which accepted 4;  outside the hold-out accepted 2
+2026-12-07T13:00:46Z      arm P, d = 2:  scored 60;  accepted 13;  hold-out 5, of which accepted 5;  outside the hold-out accepted 8
+2026-12-07T13:00:46Z      arm P, d = 3:  scored 60;  accepted 5;  hold-out 4, of which accepted 3;  outside the hold-out accepted 2
+2026-12-07T13:00:46Z      arm P, d = 4:  scored 60;  accepted 21;  hold-out 7, of which accepted 7;  outside the hold-out accepted 14
+2026-12-07T13:00:46Z      arm M, d = 1:  scored 59;  accepted 57;  hold-out 2, of which accepted 2;  outside the hold-out accepted 55
+2026-12-07T13:00:46Z      arm M, d = 2:  scored 59;  accepted 58;  hold-out 3, of which accepted 3;  outside the hold-out accepted 55
+2026-12-07T13:00:46Z      arm M, d = 3:  scored 59;  accepted 50;  hold-out 2, of which accepted 2;  outside the hold-out accepted 48
+2026-12-07T13:00:46Z      arm M, d = 4:  scored 59;  accepted 55;  hold-out 3, of which accepted 3;  outside the hold-out accepted 52
+2026-12-07T13:00:46Z      hold-out members NOT accepted (1): (+; q^3): (3,-3)
+2026-12-07T13:00:46Z      accepted outside the hold-out (236):
+2026-12-07T13:00:46Z          (+; q^1): (2,-2) (2,4)
+2026-12-07T13:00:46Z          (+; q^2): (2,4) (4,-4) (4,8) (6,-6) (6,-2) (6,2) (6,6) (6,10)
+2026-12-07T13:00:46Z          (+; q^3): (3,-1) (3,1)
+2026-12-07T13:00:46Z          (+; q^4): (4,-2) (4,2) (4,8) (6,-4) (6,0) (6,4) (6,8) (6,12) (7,11) (7,13) (8,-8) (8,10) (8,14) (8,16)
+2026-12-07T13:00:46Z          (-; q^1): (2,-2) (2,4) (3,-3) (3,1) (3,3) (3,5) (4,-4) (4,-2) (4,0) (4,2) (4,4) (4,6) (4,8) (5,-5) (5,-3) (5,-1) (5,1) (5,3) (5,5) (5,7) (5,9) (6,-6) (6,-4) (6,-2) (6,0) (6,2) (6,4) (6,6) (6,8) (6,10) (6,12) (7,-7) (7,-5) (7,-3) (7,-1) (7,1) (7,3) (7,5) (7,7) (7,9) (7,11) (7,13) (8,-8) (8,-6) (8,-4) (8,-2) (8,0) (8,2) (8,4) (8,6) (8,8) (8,10) (8,12) (8,14) (8,16)
+2026-12-07T13:00:46Z          (-; q^2): (1,-1) (1,1) (2,4) (3,-3) (3,-1) (3,1) (3,3) (3,5) (4,-4) (4,-2) (4,2) (4,6) (4,8) (5,-5) (5,-3) (5,-1) (5,1) (5,3) (5,5) (5,7) (5,9) (6,-6) (6,-4) (6,-2) (6,0) (6,2) (6,4) (6,6) (6,8) (6,10) (6,12) (7,-7) (7,-5) (7,-3) (7,-1) (7,1) (7,3) (7,5) (7,7) (7,9) (7,11) (7,13) (8,-8) (8,-6) (8,-4) (8,-2) (8,0) (8,2) (8,4) (8,6) (8,8) (8,10) (8,12) (8,14) (8,16)
+2026-12-07T13:00:46Z          (-; q^3): (1,1) (2,-2) (2,0) (2,2) (2,4) (3,-1) (3,1) (3,5) (4,-4) (4,-2) (4,0) (4,2) (4,4) (4,8) (5,-5) (5,-3) (5,-1) (5,5) (5,7) (6,-6) (6,-4) (6,-2) (6,2) (6,4) (6,8) (6,10) (6,12) (7,-7) (7,-5) (7,-3) (7,-1) (7,1) (7,5) (7,7) (7,11) (7,13) (8,-8) (8,-6) (8,-4) (8,-2) (8,0) (8,2) (8,4) (8,6) (8,10) (8,12) (8,14) (8,16)
+2026-12-07T13:00:46Z          (-; q^4): (1,-1) (1,1) (2,-2) (2,0) (2,2) (2,4) (3,-3) (3,-1) (3,1) (3,3) (3,5) (4,-2) (4,2) (4,6) (4,8) (5,-5) (5,-3) (5,-1) (5,1) (5,3) (5,5) (5,7) (5,9) (6,-6) (6,-4) (6,-2) (6,0) (6,2) (6,4) (6,6) (6,8) (6,10) (6,12) (7,-7) (7,-5) (7,-3) (7,-1) (7,1) (7,3) (7,5) (7,7) (7,9) (7,11) (7,13) (8,-8) (8,-6) (8,-2) (8,2) (8,6) (8,10) (8,14) (8,16)
+2026-12-07T13:00:46Z      accepted hold-out members (29):
+2026-12-07T13:00:46Z          (+; q^1): (1,-1) (1,1) (2,0) (2,2)
+2026-12-07T13:00:46Z          (+; q^2): (2,-2) (2,0) (2,2) (4,0) (4,4)
+2026-12-07T13:00:46Z          (+; q^3): (3,3) (6,0) (6,6)
+2026-12-07T13:00:46Z          (+; q^4): (2,0) (2,4) (4,-4) (4,0) (4,4) (8,0) (8,8)
+2026-12-07T13:00:46Z          (-; q^1): (2,0) (2,2)
+2026-12-07T13:00:46Z          (-; q^2): (2,0) (4,0) (4,4)
+2026-12-07T13:00:46Z          (-; q^3): (6,0) (6,6)
+2026-12-07T13:00:46Z          (-; q^4): (4,0) (8,0) (8,8)
+2026-12-07T13:00:46Z  B2 (exact periodic-product recognition):  accepted 24;  R = 20 of 30;  F = 4;  precision 0.833;  recall 0.667;  wall-clock 2.6 s
+2026-12-07T13:00:46Z      arm P, d = 1:  scored 60;  accepted 4;  hold-out 4, of which accepted 4;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm P, d = 2:  scored 60;  accepted 5;  hold-out 5, of which accepted 5;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm P, d = 3:  scored 60;  accepted 6;  hold-out 4, of which accepted 4;  outside the hold-out accepted 2
+2026-12-07T13:00:46Z      arm P, d = 4:  scored 60;  accepted 9;  hold-out 7, of which accepted 7;  outside the hold-out accepted 2
+2026-12-07T13:00:46Z      arm M, d = 1:  scored 59;  accepted 0;  hold-out 2, of which accepted 0;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 2:  scored 59;  accepted 0;  hold-out 3, of which accepted 0;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 3:  scored 59;  accepted 0;  hold-out 2, of which accepted 0;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      arm M, d = 4:  scored 59;  accepted 0;  hold-out 3, of which accepted 0;  outside the hold-out accepted 0
+2026-12-07T13:00:46Z      hold-out members NOT accepted (10): (-; q^1): (2,0) (2,2); (-; q^2): (2,0) (4,0) (4,4); (-; q^3): (6,0) (6,6); (-; q^4): (4,0) (8,0) (8,8)
+2026-12-07T13:00:46Z      accepted outside the hold-out (4):
+2026-12-07T13:00:46Z          (+; q^3): (3,-1) (3,1)
+2026-12-07T13:00:46Z          (+; q^4): (4,-2) (4,2)
+2026-12-07T13:00:46Z      accepted hold-out members (20):
+2026-12-07T13:00:46Z          (+; q^1): (1,-1) (1,1) (2,0) (2,2)
+2026-12-07T13:00:46Z          (+; q^2): (2,-2) (2,0) (2,2) (4,0) (4,4)
+2026-12-07T13:00:46Z          (+; q^3): (3,-3) (3,3) (6,0) (6,6)
+2026-12-07T13:00:46Z          (+; q^4): (2,0) (2,4) (4,-4) (4,0) (4,4) (8,0) (8,8)
+2026-12-07T13:00:46Z  B1 classes over the 476 scored expressions: P 20, T0 9, M 245, J 202, ERROR 0, NOT EVALUATED 0
+2026-12-07T13:00:46Z  B1 class P: symmetric exponents 16, asymmetric 4   (the flag is recorded, not used)
+2026-12-07T13:00:46Z  B1 class against the cusp verdict of Task 1 (scored expressions; hold-out members in brackets):
+2026-12-07T13:00:46Z      class P :  PASS 16 [16],  FAIL 4 [0],  RULED OUT 0 [0],  NOT TESTABLE 0 [0]
+2026-12-07T13:00:46Z      class T0:  PASS 0 [0],  FAIL 0 [0],  RULED OUT 0 [0],  NOT TESTABLE 9 [0]
+2026-12-07T13:00:46Z      class M :  PASS 13 [13],  FAIL 97 [0],  RULED OUT 12 [0],  NOT TESTABLE 123 [0]
+2026-12-07T13:00:46Z      class J :  PASS 1 [1],  FAIL 26 [0],  RULED OUT 170 [0],  NOT TESTABLE 5 [0]
+2026-12-07T13:00:46Z  B2 against the cusp verdict of Task 1: products with PASS 20, FAIL 4, RULED OUT 0, NOT TESTABLE 0
+2026-12-07T13:00:46Z  accepted by a baseline, outside the hold-out, and NOT rejected by the cusp filter (verdict PASS or NOT TESTABLE):  B1 123,  B2 0
+2026-12-07T13:00:46Z  SUMMARY  method | accepted | R | F | precision | recall | wall-clock
+2026-12-07T13:00:46Z  SUMMARY  cusp filter |  30 | 30 |   0 | 1.000 | 1.000 | 111.0 s
+2026-12-07T13:00:46Z  SUMMARY  B1 triage   | 265 | 29 | 236 | 0.109 | 0.967 | 1.6 s
+2026-12-07T13:00:46Z  SUMMARY  B2 products |  24 | 20 |   4 | 0.833 | 0.667 | 2.6 s
+2026-12-07T13:00:46Z  results written to ramanujan_second_family_baselines_results.txt
