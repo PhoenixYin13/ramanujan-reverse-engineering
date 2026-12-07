@@ -6,6 +6,19 @@ The success criterion is met in the program sense and **not** met in the epistem
 
 Evidence **not** affected by that leak, in three classes: zero-free-parameter censuses; reproduced errors and omissions; objects unknown at the time correctly classified by frozen thresholds. Each is marked in the sections below.
 
+## Update — final results, 2026-12-07 (supersedes the open items in §5–§7)
+
+**No new theorem. Nothing in this repo is claimed to be new.**
+
+- **R1–R24: all 24 are known.** R1 = Slater (38) + (39), termwise, verified to q^1500. R14 traces to Andrews 2012 (1.11) via Mortenson–Sahu. The other 22 reduce to published identities or follow from standard transformations (Heine, Rogers–Fine, q-Gauss). The "16 indefinite-type" residuals in §5 below are therefore resolved, not unchecked.
+- **13 extra 1/π series: all known.** Each is a row of Guillera arXiv:1908.05123, Tables 1–2. H2 regenerated 29/36 convergent rational series in that table (16 Ramanujan 1914 + 13 later), none new.
+- **H3′ pre-1920 re-run: FAILED.** Standard ≥12/17, ≤25 candidates. Result 6/17, 61 candidates. Hits f, f₀, f₁, ℱ₀, ℱ₁, ℱ₂. Sign-flip is not original (Ramanujan's last letter, Bringmann–Ono, Gordon–McIntosh). Confidence for H3′ as the main mechanism: 50% → ~15%; sign-flip was one operation he used: >80%.
+- **Bivariate generator: FAILED.** Main 78 parents, 133 candidates, 15/17. Tightened (one pre-declared k=0 flatness rule): 133 → 99, still 15/17. Euler+Rogers only: 66 → 51, 13/17.
+- **H2 Weber completion: done.** Relations generated for degrees 13, 17, 19, 29 and 79. Predictable from Weber theory; confirms computation, not evidence about Ramanujan.
+- **116 unreduced series: none survives.** "116 NOT REDUCED" should read 86 (two-term rule missed 30 reductions). 30 are published objects in disguise, G61/G02 are the only pair passing the mock-modularity cusp test and are known (M₂-rank, Lovejoy–Osburn), 80 fail a necessary condition for (mock) modularity (36 irrational growth exponent, 44 fail the all-orders cusp expansion), 4 untestable (A24, A30, A31, A37). Bailey proof attempt failed at the first step (A34, 19 weightings, no closed-form α_n). Full report: `docs/116/REPORT_116.md`.
+- **Positive control: 34/34**, not 32. The "all 32 classical named functions" in §5 below is superseded; the log says 34 of 34 labelled functions expressible in grammar X were re-found.
+- **Blind-designer experiment and hand timing: not run.** They remain open, listed in §6 as limitations, not as pending results.
+
 On the earlier comment about unnamed class-M members: there is output, but no object that can be claimed as "new". A threshold-free fourth stage (`ramanujan_hecke_probe.py`) recognised three of the "49 unmatched":
 
 - ℱ₀, 7th order, a function from Ramanujan's letter — my label table had missed it.
@@ -84,16 +97,16 @@ Stage 4 multiplies each series by a weight-1/2 η-quotient and looks it up in th
 | Extended grammar X (15 exponents × ≤3 factors × 8 symbol types × sign bits) | 24,990 formulas, 22,371 distinct series |
 | Series with an explicit representation | 192, 411 identities (1 more rejected at higher order) |
 | of which: periodic products | 70 |
-| labelled mock θ (incl. ±q, q² images) | 79 series, 32 classical functions |
+| labelled mock θ (incl. ±q, q² images) | 79 series, 34 classical functions |
 | partial thetas | 7 |
 | labelled function × η-quotient | 12 |
-| residual | 24 = 8 false-theta type + 16 indefinite type |
+| residual | 24 = 8 false-theta type + 16 indefinite type — **all 24 now known, see Update at the top (2026-12-07)** |
 
-- **Positive control.** All 32 classical named functions expressible in grammar X (orders 2, 3, 5, 6, 7, 8, 10) were re-found. Of the 14 in his letter, definitions were checked against the letter text; the rest were entered from memory [CITATION NEEDED: Gordon–McIntosh survey, Choi, McIntosh].
+- **Positive control.** All 34 labelled functions expressible in grammar X (orders 2, 3, 5, 6, 7, 8, 10) were re-found. [Correction 2026-12-07: the log says 34/34; an earlier prose line said 32.] Of the 14 in his letter, definitions were checked against the letter text; the rest were entered from memory [CITATION NEEDED: Gordon–McIntosh survey, Choi, McIntosh].
 - **Andrews's function.** (q²;q²)_∞·Σ q^{2n²}/(−q;q)_{2n} = Σ_{n≥0} Σ_{|j|≤n} (−1)^j q^{4n²+n−j²}(1−q^{6n+3}), independently verified to q^1500. Mortenson calls this series Andrews's new mock theta function, and records Σ q^{2n²}/(q;q)_{2n} as a product identity; the double sum he quotes matches term by term. Andrews, Proc. Steklov Inst. Math. 276 (2012), 21–32. So it is new relative to my program, not relative to the literature.
 - **ℱ₀.** (q;q)_∞·ℱ₀(q) = f_{3,4,3}(q²,q²;q), verified to q^1500 (f_{a,b,c} notation as in Mortenson). It had been sitting in grammar A's class M as Σ q^{n²}/((−q;q)_n (q;q²)_n); I had not recognised it.
 - **Unscreened stage-1 check.** Stage 4 run on all series, ignoring classification: it flags 25 mock-theta series (17 functions) in old grammar A∪B, all 25 inside the frozen-threshold class M. Only 9 of them took part in tuning the thresholds; 7 I did not know at the time were even in the grammar.
-- **16 indefinite-type residual identities** (11 objects under q → −q). Cleanest family is "Slater-type sums with the linear term changed", e.g. (q²;q²)_∞·Σ q^{2n²}/(q;q)_{2n+1} = Σ_{n∈ℤ} q^{4n²+n}/(1−q^{2n+1}), verified to q^1500; (q²;q²)_∞·Σ q^{2n²−n}/(q;q)_{2n+1} = Σ_{n∈ℤ} q^{2n²−n}/(1−q^{2n+1}). Full table in `ramanujan_hecke_probe_log.txt`, R1–R16. Unproved, novelty unchecked [TODO: RESULT].
+- **16 indefinite-type residual identities** (11 objects under q → −q). Cleanest family is "Slater-type sums with the linear term changed", e.g. (q²;q²)_∞·Σ q^{2n²}/(q;q)_{2n+1} = Σ_{n∈ℤ} q^{4n²+n}/(1−q^{2n+1}), verified to q^1500; (q²;q²)_∞·Σ q^{2n²−n}/(q;q)_{2n+1} = Σ_{n∈ℤ} q^{2n²−n}/(1−q^{2n+1}). Full table in `ramanujan_hecke_probe_log.txt`, R1–R16. **Resolved 2026-12-07: all 24 residuals (R1–R24) are known, see Update at the top; novelty unchecked is no longer the status.**
 - **H3′ on A∪B.** 30 product-type series have 38 sign-flip neighbours, of which the 13 in class M are all labelled mock thetas (f, φ, f₀, f₁, ℱ₀, S₀, S₁, X, Andrews's function and its images). Control: of H3's 146 class-M members only 25 are labelled. H3′ recall is 13 of 25.
 - **H3′ out-of-sample.** Grammar X minus A∪B was unseen before H3′ was proposed. Sign-flip neighbours in class M: 14/29 have an explicit representation, vs 34/1583 for all other class-M series. Independence expectation is 0.9.
 
@@ -116,7 +129,7 @@ Proposition: "this program, or a close variant of it, is the generating mechanis
 | H2 | 65%. Components: fixed-point substitution ~85% (his own §2 does this); integer-trace choice of N ~60%; coefficient comparison for modular equations ~55%; numerical method for a ~30% | Up: a manuscript table of g¹²+g⁻¹² integers, or the 13 extra series. Down: blind-designer experiment fails; notebook degree-31/47/71 equations use other variables |
 | H1 | Partition congruences and HCN regularities ~90%; as a general mechanism ~25% | Up: a notebook table of θ-quotient or R(q) decimal values |
 | H3 | 25% | Down: H3′ reproduces his 17 functions from historically real identity tables with fewer candidates |
-| H3′ | 50% | Up: the experiment above passes (≥12 of 17, ≤25 candidates). Down: he had a mother identity but no corresponding function |
+| H3′ | ~15% as the main mechanism (>80% that sign-flip was one operation he used) | Up: the experiment above passes (≥12 of 17, ≤25 candidates). Down: he had a mother identity but no corresponding function — **the pre-1920 re-run FAILED 6/17, 61 candidates (2026-12-07), so the 50% figure is superseded** |
 
 H1's 25% rests on three error/omission facts:
 

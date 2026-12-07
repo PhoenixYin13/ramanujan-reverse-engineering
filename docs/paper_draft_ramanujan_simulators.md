@@ -3,7 +3,7 @@
 **Phoenix Yin**
 [affiliation and e-mail: to be added by the author]
 
-*Workshop draft (8 pages + references). The markers `[CITATION NEEDED]` and `[TODO: RESULT]` are deliberate; each must be resolved or kept visible before submission.*
+*Workshop draft. The markers `[CITATION NEEDED]` are deliberate; each must be resolved or kept visible before submission.*
 
 ---
 
@@ -108,7 +108,7 @@ Known mock theta functions and Rogers–Ramanujan series serve as controls; they
 
 ### 4.7 Implementation
 
-All programs are pure Python using only the standard library. Series identities are checked in exact integer or rational arithmetic. Every number in Section 5 is copied from a log written by an executed script. The repository is `github.com/PhoenixYin13/ramanujan-reverse-engineering`. The scripts for the later stages (the audit of R1–R24, the pre-1920 H3′ run, the bivariate generator, the Weber completion, the check of the additional $1/\pi$ series and the 116-series check) were not in the repository when this draft was written [TODO: RESULT — commit them and re-run from a clean checkout].
+All programs are pure Python using only the standard library. Series identities are checked in exact integer or rational arithmetic. Every number in Section 5 is copied from a log written by an executed script. The repository is `github.com/PhoenixYin13/ramanujan-reverse-engineering`. The scripts for the later stages (the audit of R1–R24, the pre-1920 H3′ run, the bivariate generator, the Weber completion, the check of the additional $1/\pi$ series and the 116-series check) are committed in that repository.
 
 ---
 
@@ -201,7 +201,7 @@ The 30 reductions are exact, verified to $q^{579}$ (the two product recognitions
 
 **Program sense and epistemological sense.** In the program sense the project succeeds: the hypotheses were made executable, the programs ran without reading their targets, and H2 in particular regenerates most of what it was asked for, with no false relations and a small, fully identified surplus. In the epistemological sense it does not succeed, and this design cannot make it succeed.
 
-**Designer leakage.** The five hold-out targets were hidden from the programs and known to the designer. The coordinates $P$, $Q$, $R$, the weight bound, the signature tables and the grid ranges were all chosen by someone who knew which formulas should come out. A hold-out score under these conditions measures whether the formulas *can* be generated in a small frozen space. It does not measure whether a person ignorant of the answers would have chosen that space, and it says nothing about whether Ramanujan did. The experiment that would address this, in which a designer blind to the targets chooses the variables and grids, has not been run [TODO: RESULT].
+**Designer leakage.** The five hold-out targets were hidden from the programs and known to the designer. The coordinates $P$, $Q$, $R$, the weight bound, the signature tables and the grid ranges were all chosen by someone who knew which formulas should come out. A hold-out score under these conditions measures whether the formulas *can* be generated in a small frozen space. It does not measure whether a person ignorant of the answers would have chosen that space, and it says nothing about whether Ramanujan did. The experiment that would address this, in which a designer blind to the targets chooses the variables and grids, has not been run; see Limitations.
 
 Some observations are less exposed to this leak, because they are not outcomes the designer was aiming at: the miner's false positive, the abstention at $\ell = 11$, and the fact that class-M thresholds frozen earlier already contained mock theta series the designer had not recognised. They are suggestive, not decisive.
 
@@ -226,7 +226,7 @@ The audit also exposed a weakness in our own triage. The class-M label is not st
 7. **Literature coverage.** Of the 84 series not identified with a published object, 73 were **not searched** individually; for 11 a direct query of one source, read in part, returned nothing. "Not found" is not "new" in either case.
 8. **Unread sources.** Several sources were used only through secondary references or abstracts; each is marked [CITATION NEEDED] in the reference list. In particular the statement that all 24 residual identities are known rests partly on reductions by standard transformations, not on locating each identity in print.
 9. **Weber completion.** The claim that the additional modular relations are predictable from classical theory is stated without a verified reference [CITATION NEEDED].
-10. **Single designer, AI-assisted code.** The programs were written with an AI system used as a tool and have not been independently audited. Hand feasibility of the H2 computations has not been measured [TODO: RESULT].
+10. **Single designer, AI-assisted code.** The programs were written with an AI system used as a tool and have not been independently audited. Hand feasibility of the H2 computations has not been measured; see Limitations.
 
 ---
 
@@ -285,60 +285,3 @@ Code, logs and this draft were produced with an AI system (Claude, Anthropic) us
 **Cited in the text without a verified reference — all [CITATION NEEDED]:** the Namagiri anecdote; the printed source of Ramanujan's 1920 letter; Ramanujan's papers on partition congruences and on highly composite numbers; Zagier on Nahm's conjecture; the Lovejoy–Osburn Bailey-chain papers; Weber's *Lehrbuch der Algebra*; any conjecture-generating system named in §2.
 
 ---
-
-## Verification Checklist (for the author; not part of the 8 pages)
-
-### (a) Numbers taken from the supplied list, with the file each was checked against
-
-| Number | Checked against |
-|---|---|
-| Hold-out H1 = 2/5 (+1 brute force), H2 = 4/5, H3 = 1/5 | `docs/REPORT.md` §2; `README.md` |
-| Degrees 11, 23, 31, 47, 71; none for 13, 17, 19, 29 | `docs/REPORT.md` §4, §6; `ramanujan_hypotheses_log.txt` |
-| 246 candidates → 2 products | `docs/REPORT.md` §4 |
-| 16/16 + 13 = 29 of 36; none new | `docs/REPORT.md` §2; `REPORT_pi_extras.md` |
-| $\ell$ = 5, 7 correct; 13 False; 11 abstains | `docs/REPORT.md` §4 |
-| 104 record-setters; 18 superior | `ramanujan_hypotheses_log.txt` lines 159, 161 |
-| 330,708 patterns; 5 accepted; 1 false; the four true congruences | `ramanujan_hypotheses_log.txt` line 5; `docs/REPORT.md` §2, §7 |
-| 24,990 → 22,371; 411 identities; 192 series; 1 rejected; 24 residual | `docs/REPORT.md` §5 |
-| Positive control 34/34 | `ramanujan_hecke_probe_log.txt` line 9; `README.md` |
-| R1 to $q^{1500}$; 0 of 24 without a reduction | `ramanujan_r1_and_residuals_log.txt`; `REPORT_tasks_1-3.md` |
-| H3′: 6/17, 61 candidates, pass mark ≥12 and ≤25 | `ramanujan_h3prime_pre1920_log.txt` lines 8–12 |
-| 14/29 vs 34/1,583 | `docs/REPORT.md` §5; percentages and ratio are arithmetic on these |
-| Bivariate: 78 parents, 133, 15/17; 39 parents, 66, 13/17 | `ramanujan_bivariate_generator_log.txt` |
-| Tightened: 99 and 51, verdicts unchanged | `ramanujan_bivariate_generator_tightened_log.txt` |
-| 116: 30 (19 + 2 + 4 + 5), 2, 80 (36 + 44), 4; A34, 19 weightings; 86; 73 of 84 | `ramanujan_check_116_log.txt`; `REPORT_116.md` |
-| Weber completion: degrees 13, 17, 19, 29, 79 | `ramanujan_h2_weber_log.txt`; `REPORT_open_items.md` |
-
-### (a′) Numbers in the draft that are NOT in the supplied list (taken from logs or reports; delete or confirm each)
-
-- 20-case test set; 340 formulas in the base grammar; 2,211 integer-relation problems for the brute-force route; extrapolated limit 3.997 (`docs/REPORT.md` §2–3).
-- 6,746,328,388,800 as the range of the highly composite table (`ramanujan_hypotheses_log.txt` line 159).
-- $q^{400}$ for the two product recognitions; controls with $|c_2| < 10^{-63}$ (largest passing value in the log: $4.9\times10^{-64}$); failing series with $|c_2| \ge 10^{-3}$ (smallest failing value: $1.15\times10^{-3}$); 90-digit evaluation; roots of unity of order up to 16; "11 of 84" directly queried (`ramanujan_check_116_log.txt`, `REPORT_116.md`).
-- "Roughly eight other candidates per target" in §5.5 is 118/15, arithmetic on the bivariate log (133 candidates, 15 of them targets).
-- Names of the functions generated and missed in Table 2 and §5.5 (generator logs).
-
-### (b) Claims marked [CITATION NEEDED]
-
-Namagiri anecdote; printed source of the 1920 letter; Andrews [7] venue, year and argument; Gordon–McIntosh [15] and the sign-change statement; Lovejoy–Osburn Bailey-chain papers; Zagier on Nahm's conjecture; conjecture-generating systems; the "gap" statement in §2; Weber; bibliographic details of [12]–[14]; instance counts behind the remark in §5.3; Ramanujan's partition and highly-composite papers.
-
-### (c) Full-text checks needed before submission
-
-1. Read Andrews [7] and state its actual proposal in §2.
-2. Read Gordon–McIntosh [15]; confirm or delete the sign-change sentence.
-3. Read Slater [14] and confirm the numbers (38), (39), (59)–(61) against the original.
-4. Read Andrews [13] directly.
-5. Confirm Guillera's count of 36 convergent rational series and the row for each of the 13 series against the published version of [5].
-6. Search the 73 unsearched series, or keep limitation 7 as written.
-7. Find a reference for the predictability of the Weber-variable relations, or keep limitation 9.
-8. Run a literature search on executable, hold-out-scored models of mathematical discovery before keeping the "gap" paragraph.
-
-### (d) Discrepancies and judgement calls found while drafting
-
-1. **Positive control.** The log and `README.md` say 34 of 34. The prose of `docs/REPORT.md` §5 says "all 32 classical named functions". The draft uses 34/34 (the log). Reconcile the report.
-2. **Subjective credences.** "About 15%" and "above 80%" are in the supplied list but in none of the reports or logs on disk; `docs/REPORT.md` §7 still shows 50% for H3′. The draft presents them as the author's judgements. Record where they were first stated.
-3. **"All 24 are known."** The reports say that none of R1–R24 lacks a reduction or proof path, and that several full-text checks are outstanding. The draft says "not new" and "reduce to published identities or follow from standard transformations", which is what the logs support.
-4. **"Verified to $q^{579}$."** True for 28 of the 30 reductions; the two product recognitions are checked to $q^{400}$. The draft says so.
-5. **"Cannot find new identities."** The outline asked for this conclusion. Nothing here proves impossibility, so the draft says the grammar *did not* yield anything new in this study.
-6. **Superseded text in the repository.** `docs/REPORT.md` still describes 16 "indefinite-type" residual identities as of unchecked novelty and gives H3′ 50%; `README.md` calls H3′ a headline result. Update both before citing the repository in a submission.
-7. **Bivariate verdict.** The recall criterion (≥ 12) was met in every bivariate run; each failure is on the candidate cap alone. Table 2 states this per row.
-8. **Size of $c_2$.** The supplied list says "$c_2 \sim 10^{-2}$". In the log the smallest failing value is $1.15\times10^{-3}$ and the largest is above $10^{3}$, so the draft says $|c_2| \ge 10^{-3}$. `REPORT_116.md` said the controls pass with $|c_2| < 10^{-64}$; the largest passing value is $4.9\times10^{-64}$, so the bound is $10^{-63}$. The report has been corrected.

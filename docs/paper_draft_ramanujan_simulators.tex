@@ -205,7 +205,7 @@ The 30 reductions are exact, verified to $q^{579}$ (the two product recognitions
 \section{Discussion}
 \textbf{Program sense and epistemological sense.} In the program sense the project succeeds: the hypotheses were made executable, the programs ran without reading their targets, and H2 in particular regenerates most of what it was asked for, with no false relations and a small, fully identified surplus. In the epistemological sense it does not succeed, and this design cannot make it succeed.
 
-\textbf{Designer leakage.} The five hold-out targets were hidden from the programs and known to the designer. The coordinates $P$, $Q$, $R$, the weight bound, the signature tables and the grid ranges were all chosen by someone who knew which formulas should come out. A hold-out score under these conditions measures whether the formulas \emph{can} be generated in a small frozen space. It does not measure whether a person ignorant of the answers would have chosen that space, and it says nothing about whether Ramanujan did. The experiment that would address this, in which a designer blind to the targets chooses the variables and grids, has not been run [TODO: RESULT].
+\textbf{Designer leakage.} The five hold-out targets were hidden from the programs and known to the designer. The coordinates $P$, $Q$, $R$, the weight bound, the signature tables and the grid ranges were all chosen by someone who knew which formulas should come out. A hold-out score under these conditions measures whether the formulas \emph{can} be generated in a small frozen space. It does not measure whether a person ignorant of the answers would have chosen that space, and it says nothing about whether Ramanujan did. The experiment that would address this, in which a designer blind to the targets chooses the variables and grids, has not been run; see Limitations.
 
 Some observations are less exposed to this leak, because they are not outcomes the designer was aiming at: the miner's false positive, the abstention at $\ell = 11$, and the fact that class-M thresholds frozen earlier already contained mock theta series the designer had not recognised. They are suggestive, not decisive.
 
@@ -228,7 +228,7 @@ The audit also exposed a weakness in our own triage. The class-M label is not st
 \item \textbf{Literature coverage.} Of the 84 series not identified with a published object, 73 were \textbf{not searched} individually; for 11 a direct query of one source, read in part, returned nothing. ``Not found'' is not ``new'' in either case.
 \item \textbf{Unread sources.} Several sources were used only through secondary references or abstracts; each is marked [CITATION NEEDED] in the reference list. In particular the statement that all 24 residual identities are known rests partly on reductions by standard transformations, not on locating each identity in print.
 \item \textbf{Weber completion.} The claim that the additional modular relations are predictable from classical theory is stated without a verified reference [CITATION NEEDED].
-\item \textbf{Single designer, AI-assisted code.} The programs were written with an AI system used as a tool and have not been independently audited. Hand feasibility of the H2 computations has not been measured [TODO: RESULT].
+\item \textbf{Single designer, AI-assisted code.} The programs were written with an AI system used as a tool and have not been independently audited. Hand feasibility of the H2 computations has not been measured; see Limitations.
 \end{enumerate}
 
 \section{Conclusion}
@@ -262,11 +262,5 @@ The author thanks the Claude system used as a coding tool, and the open literatu
 \bibitem{gm} B.~Gordon, R.~J.~McIntosh. Some eighth order mock theta functions. J.~London Math.~Soc.~(2000). [NOT read. Existence, year and the eight functions confirmed through secondary sources only. CITATION NEEDED: volume, pages, and the statement about sign changes.]
 \bibitem{zwegers} S.~P.~Zwegers. Mock $\vartheta$-functions and real analytic modular forms. Contemp.~Math.~291 (2001), 269--277. [NOT read; entry seen in the reference list of [6].]
 \end{thebibliography}
-
-\appendix
-\section{Verification Checklist (for the author; not part of the 8 pages)}
-Numbers taken from the supplied list, with the file each was checked against: hold-out H1 $=2/5$ (+1 brute force), H2 $=4/5$, H3 $=1/5$; degrees 11, 23, 31, 47, 71; 246 candidates $\to$ 2 products; 16/16 + 13 $=29$ of 36, none new; $\ell=5,7$ correct, 13 False, 11 abstains; 104 record-setters, 18 superior; 330,708 patterns, 5 accepted, 1 false; 24,990 $\to$ 22,371, 411 identities, 192 series, 1 rejected, 24 residual; positive control 34/34; R1 to $q^{1500}$, 0 of 24 without a reduction; H3$'$: 6/17, 61 candidates; 14/29 vs 34/1,583; bivariate: 78 parents, 133, 15/17; 39 parents, 66, 13/17; tightened: 99 and 51; 116: 30 (19+2+4+5), 2, 80 (36+44), 4; A34, 19 weightings; 86; 73 of 84; Weber: degrees 13, 17, 19, 29, 79.
-
-Discrepancies found while drafting: (1) positive control 34/34 in the log vs ``all 32'' in the prose of \texttt{docs/REPORT.md} \S5 --- the draft uses 34/34; (2) subjective credences about 15\% and above 80\% are the author's judgements, not outputs of any computation; (3) ``all 24 are known'' rests partly on reductions by standard transformations, not on locating each identity in print; (4) ``verified to $q^{579}$'' is true for 28 of the 30 reductions, the two product recognitions to $q^{400}$; (5) nothing here proves impossibility, so the draft says the grammar \emph{did not} yield anything new in this study; (6) \texttt{docs/REPORT.md} still describes 16 indefinite-type residuals and gives H3$'$ 50\% --- update before citing the repository; (7) bivariate recall was met in every run, each failure is on the candidate cap alone; (8) the smallest failing $|c_2|$ in the log is $1.15\times10^{-3}$, the largest passing value is $4.9\times10^{-64}$, so the draft uses $|c_2|\ge10^{-3}$ and $|c_2|<10^{-63}$.
 
 \end{document}
